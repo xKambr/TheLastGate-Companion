@@ -1,0 +1,108 @@
+{
+ "source": "gendefs.h MSN_*, CFL_*",
+ "data": {
+  "objectives": [
+   "Defeat all enemies!",
+   "Defeat all divine enemies!",
+   "Defeat all cruel enemies!",
+   "Find the artifact!",
+   "Find all the shrines!",
+   "Find all the chests!",
+   "Touch all the pentagrams!",
+   "Defeat the timid enemy!",
+   "Defeat the unique enemy!",
+   "Find the exit!"
+  ],
+  "positive": [
+   "Area has X additional chests",
+   "Area has X additional shrines",
+   "Exit grants X% more exp",
+   "Exit grants X% of exp as luck",
+   "Exit grants X% of exp as stronghold pts",
+   "Exit grants X% of exp as Osiris pts",
+   "Players earn X% more exp from enemies",
+   "Enemies grant X% of exp as stronghold pts",
+   "Enemies grant X% of exp as Osiris pts",
+   "Enemies drop X% of exp as gold",
+   "Area contains some piles of gold",
+   "Area contains some discarded equipment",
+   "Area contains some discarded potions",
+   "X enemies drop an additional huge gem",
+   "Contract rank is increased by X"
+  ],
+  "negative": [
+   "Area has X additional enemy spawns",
+   "Area has X additional divine enemy spawns",
+   "X% of area is underwater",
+   "Enemies are X% undead",
+   "Exit is guarded by X cruel enemies",
+   "Enemies roam X% farther",
+   "Enemies are X% more resistant",
+   "Enemies are X% more skillful",
+   "Enemies have X% more weapon value",
+   "Enemies have X% more armor value",
+   "Enemies are X% faster",
+   "Enemies have X% more spellmod",
+   "Players are debilitated (-X% attributes)",
+   "Players are fragile (-X% WV and AV)",
+   "Players are stigmatic (-X% perception)",
+   "Players are hyperthermic (-X en/s & mp/s)",
+   "Enemies use some tarot cards.",
+   "Area contains some spike traps",
+   "Area contains some hidden dart traps",
+   "Area contains some open flames"
+  ],
+  "unique": [
+   {
+    "name": "of Forging",
+    "drawback": "Enemies use magic weapons and armor.",
+    "bonus": "Enemies drop additional smithing stones."
+   },
+   {
+    "name": "of Monarchy",
+    "drawback": "Players and non-Divine enemies are Oppressed.",
+    "bonus": "Divine enemies award additional Contract Pts."
+   },
+   {
+    "name": "of Survival",
+    "drawback": "Players and non-Cruel enemies have frostbite.",
+    "bonus": "Area contains additional chests."
+   },
+   {
+    "name": "of Darkness",
+    "drawback": "Area is choked by darkness.",
+    "bonus": "Artifact is highly valuable."
+   },
+   {
+    "name": "of Zealotry",
+    "drawback": "Area contains additional rogue enemies.",
+    "bonus": "Area contains a Shrine of Augmentation."
+   },
+   {
+    "name": "of Curios",
+    "drawback": "All shrines are converted into chests.",
+    "bonus": "Chests contain a selection of unusual items."
+   },
+   {
+    "name": "of Demons",
+    "drawback": "Area has no enemies.",
+    "bonus": "Area has additional high-value pentagrams."
+   },
+   {
+    "name": "of Rifts",
+    "drawback": "Area contains an additional timid enemy.",
+    "bonus": "Timid enemies drop unusual portals."
+   },
+   {
+    "name": "of Reflection",
+    "drawback": "Unique enemy is a copy of the signer.",
+    "bonus": "Unique enemy drops an additional scroll."
+   },
+   {
+    "name": "of Anticipation",
+    "drawback": "Area has no enemies.",
+    "bonus": "Area has additional traps."
+   }
+  ]
+ }
+}

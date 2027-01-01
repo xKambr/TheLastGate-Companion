@@ -1,0 +1,977 @@
+{
+ "source": "helper.c npc_class[]",
+ "data": [
+  {
+   "id": 1,
+   "name": "Weak Thief"
+  },
+  {
+   "id": 2,
+   "name": "Crawler"
+  },
+  {
+   "id": 3,
+   "name": "Weak Skeleton"
+  },
+  {
+   "id": 4,
+   "name": "Weak Harakim"
+  },
+  {
+   "id": 5,
+   "name": "Weak Outlaw"
+  },
+  {
+   "id": 6,
+   "name": "Skeleton"
+  },
+  {
+   "id": 7,
+   "name": "Weak Ghost"
+  },
+  {
+   "id": 8,
+   "name": "Outlaw"
+  },
+  {
+   "id": 9,
+   "name": "Thief"
+  },
+  {
+   "id": 10,
+   "name": "Creeper"
+  },
+  {
+   "id": 11,
+   "name": "Weak Spider"
+  },
+  {
+   "id": 12,
+   "name": "Spider"
+  },
+  {
+   "id": 13,
+   "name": "Strong Spider"
+  },
+  {
+   "id": 14,
+   "name": "Ghost"
+  },
+  {
+   "id": 15,
+   "name": "Bandit"
+  },
+  {
+   "id": 16,
+   "name": "Arachnid"
+  },
+  {
+   "id": 17,
+   "name": "Templar"
+  },
+  {
+   "id": 18,
+   "name": "Strong Skeleton"
+  },
+  {
+   "id": 19,
+   "name": "Tarantula"
+  },
+  {
+   "id": 20,
+   "name": "Strong Templar"
+  },
+  {
+   "id": 21,
+   "name": "Strong Harakim"
+  },
+  {
+   "id": 22,
+   "name": "First Lieu. Grolm"
+  },
+  {
+   "id": 23,
+   "name": "First Lieu. Seagrel"
+  },
+  {
+   "id": 24,
+   "name": "Robber"
+  },
+  {
+   "id": 25,
+   "name": "Very Strong Skeleton"
+  },
+  {
+   "id": 26,
+   "name": "Strong Bandit"
+  },
+  {
+   "id": 27,
+   "name": "Mud Golem"
+  },
+  {
+   "id": 28,
+   "name": "Spectre"
+  },
+  {
+   "id": 29,
+   "name": "Grudge"
+  },
+  {
+   "id": 30,
+   "name": "Swamp Lizard"
+  },
+  {
+   "id": 31,
+   "name": "Viking"
+  },
+  {
+   "id": 32,
+   "name": "Wraith"
+  },
+  {
+   "id": 33,
+   "name": "Wight"
+  },
+  {
+   "id": 34,
+   "name": "Lt.Colonel Ice Gargoyle"
+  },
+  {
+   "id": 35,
+   "name": "Strong Undead"
+  },
+  {
+   "id": 36,
+   "name": "Living Flame"
+  },
+  {
+   "id": 37,
+   "name": "Colonel Ice Gargoyle"
+  },
+  {
+   "id": 38,
+   "name": "Gargoyle Knight"
+  },
+  {
+   "id": 39,
+   "name": "Gargoyle Mage"
+  },
+  {
+   "id": 40,
+   "name": "Xecko"
+  },
+  {
+   "id": 41,
+   "name": "Thug"
+  },
+  {
+   "id": 42,
+   "name": "Cultist"
+  },
+  {
+   "id": 43,
+   "name": "Strider"
+  },
+  {
+   "id": 44,
+   "name": "Lycanthrope"
+  },
+  {
+   "id": 45,
+   "name": "Lizard Guard"
+  },
+  {
+   "id": 46,
+   "name": "Lizard Monk"
+  },
+  {
+   "id": 47,
+   "name": "Lizard Priest"
+  },
+  {
+   "id": 48,
+   "name": "Lizard Bandit"
+  },
+  {
+   "id": 49,
+   "name": "Lizard Dweller"
+  },
+  {
+   "id": 50,
+   "name": "Lizard Retainer"
+  },
+  {
+   "id": 51,
+   "name": "Lizard Archmage"
+  },
+  {
+   "id": 52,
+   "name": "Lizard Archknight"
+  },
+  {
+   "id": 53,
+   "name": "Emerald Golem"
+  },
+  {
+   "id": 54,
+   "name": "Gargoyle Queen"
+  },
+  {
+   "id": 55,
+   "name": "Brig. Gen Ice Gargoyle"
+  },
+  {
+   "id": 56,
+   "name": "Major Gen Ice Gargoyle"
+  },
+  {
+   "id": 57,
+   "name": "Lieu. Gen Ice Gargoyle"
+  },
+  {
+   "id": 58,
+   "name": "General Ice Gargoyle"
+  },
+  {
+   "id": 59,
+   "name": "Ice Gargoyle Queen"
+  },
+  {
+   "id": 60,
+   "name": "Second Lieu. Thrall"
+  },
+  {
+   "id": 61,
+   "name": "First Lieu. Thrall"
+  },
+  {
+   "id": 62,
+   "name": "Captain Thrall"
+  },
+  {
+   "id": 63,
+   "name": "Major Thrall"
+  },
+  {
+   "id": 64,
+   "name": "Lt.Colonel Thrall"
+  },
+  {
+   "id": 65,
+   "name": "Colonel Vampire"
+  },
+  {
+   "id": 66,
+   "name": "Brig. General Vampire"
+  },
+  {
+   "id": 67,
+   "name": "Major General Vampire"
+  },
+  {
+   "id": 68,
+   "name": "Lieu. General Vampire"
+  },
+  {
+   "id": 69,
+   "name": "General Vampire"
+  },
+  {
+   "id": 70,
+   "name": "F.Marshal Vampire"
+  },
+  {
+   "id": 71,
+   "name": "Weak Skeleton Miner"
+  },
+  {
+   "id": 72,
+   "name": "Skeleton Miner"
+  },
+  {
+   "id": 73,
+   "name": "Silver Golem"
+  },
+  {
+   "id": 74,
+   "name": "Magma Gargoyle"
+  },
+  {
+   "id": 75,
+   "name": "Marble Golem"
+  },
+  {
+   "id": 76,
+   "name": "Grolm Soldier"
+  },
+  {
+   "id": 77,
+   "name": "Grolm Mage"
+  },
+  {
+   "id": 78,
+   "name": "Grolm King"
+  },
+  {
+   "id": 79,
+   "name": "Lizard Youth"
+  },
+  {
+   "id": 80,
+   "name": "Lizard Worker"
+  },
+  {
+   "id": 81,
+   "name": "Lizard Seer"
+  },
+  {
+   "id": 82,
+   "name": "Undead"
+  },
+  {
+   "id": 83,
+   "name": "Reptite"
+  },
+  {
+   "id": 84,
+   "name": "Spellcaster"
+  },
+  {
+   "id": 85,
+   "name": "Puppeteer"
+  },
+  {
+   "id": 86,
+   "name": "Mad Knight"
+  },
+  {
+   "id": 87,
+   "name": "Old Bones"
+  },
+  {
+   "id": 88,
+   "name": "Sand Golem"
+  },
+  {
+   "id": 89,
+   "name": "Pharoh"
+  },
+  {
+   "id": 90,
+   "name": "Undead King"
+  },
+  {
+   "id": 91,
+   "name": "Stone Golem"
+  },
+  {
+   "id": 92,
+   "name": "Librarian"
+  },
+  {
+   "id": 93,
+   "name": "Golemancer"
+  },
+  {
+   "id": 94,
+   "name": "Grolm Trapper"
+  },
+  {
+   "id": 95,
+   "name": "Weaver"
+  },
+  {
+   "id": 96,
+   "name": "Iguana"
+  },
+  {
+   "id": 97,
+   "name": "Wood Golem"
+  },
+  {
+   "id": 98,
+   "name": "Sculpture"
+  },
+  {
+   "id": 99,
+   "name": "Barbarian"
+  },
+  {
+   "id": 100,
+   "name": "Magmaling"
+  },
+  {
+   "id": 101,
+   "name": "Ratling"
+  },
+  {
+   "id": 102,
+   "name": "Ratling Fighter"
+  },
+  {
+   "id": 103,
+   "name": "Ratling Warrior"
+  },
+  {
+   "id": 104,
+   "name": "Ratling Knight"
+  },
+  {
+   "id": 105,
+   "name": "Ratling Baron"
+  },
+  {
+   "id": 106,
+   "name": "Ratling Count"
+  },
+  {
+   "id": 107,
+   "name": "Ratling Duke"
+  },
+  {
+   "id": 108,
+   "name": "Ratling Prince"
+  },
+  {
+   "id": 109,
+   "name": "Ratling King"
+  },
+  {
+   "id": 110,
+   "name": "Ratling Guard"
+  },
+  {
+   "id": 111,
+   "name": "Greenling"
+  },
+  {
+   "id": 112,
+   "name": "Greenling Fighter"
+  },
+  {
+   "id": 113,
+   "name": "Greenling Warrior"
+  },
+  {
+   "id": 114,
+   "name": "Greenling Knight"
+  },
+  {
+   "id": 115,
+   "name": "Greenling Baron"
+  },
+  {
+   "id": 116,
+   "name": "Greenling Count"
+  },
+  {
+   "id": 117,
+   "name": "Greenling Duke"
+  },
+  {
+   "id": 118,
+   "name": "Greenling Prince"
+  },
+  {
+   "id": 119,
+   "name": "Greenling King"
+  },
+  {
+   "id": 120,
+   "name": "Greenling Veteran"
+  },
+  {
+   "id": 121,
+   "name": "Sogling"
+  },
+  {
+   "id": 122,
+   "name": "Sogling Fighter"
+  },
+  {
+   "id": 123,
+   "name": "Sogling Warrior"
+  },
+  {
+   "id": 124,
+   "name": "Sogling Knight"
+  },
+  {
+   "id": 125,
+   "name": "Sogling Baron"
+  },
+  {
+   "id": 126,
+   "name": "Sogling Count"
+  },
+  {
+   "id": 127,
+   "name": "Sogling Duke"
+  },
+  {
+   "id": 128,
+   "name": "Sogling Prince"
+  },
+  {
+   "id": 129,
+   "name": "Sogling King"
+  },
+  {
+   "id": 130,
+   "name": "Sogling Archmage"
+  },
+  {
+   "id": 131,
+   "name": "Private Grolm"
+  },
+  {
+   "id": 132,
+   "name": "PFC Grolm"
+  },
+  {
+   "id": 133,
+   "name": "Lance Corporal Grolm"
+  },
+  {
+   "id": 134,
+   "name": "Corporal Grolm"
+  },
+  {
+   "id": 135,
+   "name": "Sergeant Grolm"
+  },
+  {
+   "id": 136,
+   "name": "Staff Sergeant Grolm"
+  },
+  {
+   "id": 137,
+   "name": "Master Sergeant Grolm"
+  },
+  {
+   "id": 138,
+   "name": "First Sergeant Grolm"
+  },
+  {
+   "id": 139,
+   "name": "Sergeant Major Grolm"
+  },
+  {
+   "id": 140,
+   "name": "Second Lieu. Grolm"
+  },
+  {
+   "id": 141,
+   "name": "Second Lieu. Gargoyle"
+  },
+  {
+   "id": 142,
+   "name": "First Lieu. Gargoyle"
+  },
+  {
+   "id": 143,
+   "name": "Captain Gargoyle"
+  },
+  {
+   "id": 144,
+   "name": "Major Gargoyle"
+  },
+  {
+   "id": 145,
+   "name": "Lt.Colonel Gargoyle"
+  },
+  {
+   "id": 146,
+   "name": "Colonel Gargoyle"
+  },
+  {
+   "id": 147,
+   "name": "Brig. General Gargoyle"
+  },
+  {
+   "id": 148,
+   "name": "Brig. General Grulge"
+  },
+  {
+   "id": 149,
+   "name": "Major General Grulge"
+  },
+  {
+   "id": 150,
+   "name": "Lieu. General Grulge"
+  },
+  {
+   "id": 151,
+   "name": "General Grulge"
+  },
+  {
+   "id": 152,
+   "name": "F.Marshal Grulge"
+  },
+  {
+   "id": 153,
+   "name": "F.Marshal Ice Gargoyle"
+  },
+  {
+   "id": 154,
+   "name": "Knight Ice Gargoyle"
+  },
+  {
+   "id": 155,
+   "name": "Baron Ice Gargoyle"
+  },
+  {
+   "id": 156,
+   "name": "Baron Seagrel"
+  },
+  {
+   "id": 157,
+   "name": "Earl Seagrel"
+  },
+  {
+   "id": 158,
+   "name": "Earl Onyx Gargoyle"
+  },
+  {
+   "id": 159,
+   "name": "Marquess Onyx Gargoyle"
+  },
+  {
+   "id": 160,
+   "name": "Draugr"
+  },
+  {
+   "id": 161,
+   "name": "Banshee"
+  },
+  {
+   "id": 162,
+   "name": "Revenant"
+  },
+  {
+   "id": 163,
+   "name": "Hellfire"
+  },
+  {
+   "id": 164,
+   "name": "Knight Onyx Gargoyle"
+  },
+  {
+   "id": 165,
+   "name": "Baron Onyx Gargoyle"
+  },
+  {
+   "id": 166,
+   "name": "Onyx Gargoyle Queen"
+  },
+  {
+   "id": 167,
+   "name": "Fallen"
+  },
+  {
+   "id": 168,
+   "name": "Undead Knight"
+  },
+  {
+   "id": 169,
+   "name": "Coal Golem"
+  },
+  {
+   "id": 170,
+   "name": "Gargoyle Archmage"
+  },
+  {
+   "id": 171,
+   "name": "Gargoyle Archknight"
+  },
+  {
+   "id": 172,
+   "name": "Ice Gargoyle Knight"
+  },
+  {
+   "id": 173,
+   "name": "Ice Gargoyle Mage"
+  },
+  {
+   "id": 174,
+   "name": "Drider"
+  },
+  {
+   "id": 175,
+   "name": "Despair"
+  },
+  {
+   "id": 176,
+   "name": "Ice Gargoyle Archknight"
+  },
+  {
+   "id": 177,
+   "name": "Ice Gargoyle Archmage"
+  },
+  {
+   "id": 178,
+   "name": "Minotaur"
+  },
+  {
+   "id": 179,
+   "name": "Dullahan"
+  },
+  {
+   "id": 180,
+   "name": "Charred"
+  },
+  {
+   "id": 181,
+   "name": "Basalt Golem"
+  },
+  {
+   "id": 182,
+   "name": "Marauder"
+  },
+  {
+   "id": 183,
+   "name": "Ash Golem"
+  },
+  {
+   "id": 184,
+   "name": "Volcan"
+  },
+  {
+   "id": 185,
+   "name": "Ignis"
+  },
+  {
+   "id": 186,
+   "name": "Lesser Scorpion"
+  },
+  {
+   "id": 187,
+   "name": "Scorpion"
+  },
+  {
+   "id": 188,
+   "name": "Greater Scorpion"
+  },
+  {
+   "id": 189,
+   "name": "Dire Rat"
+  },
+  {
+   "id": 190,
+   "name": "Ancient Gargoyle"
+  },
+  {
+   "id": 191,
+   "name": "Dweller"
+  },
+  {
+   "id": 192,
+   "name": "Widow"
+  },
+  {
+   "id": 193,
+   "name": "Experiment"
+  },
+  {
+   "id": 194,
+   "name": "Abomination"
+  },
+  {
+   "id": 195,
+   "name": "Forsaken"
+  },
+  {
+   "id": 196,
+   "name": "Ninja"
+  },
+  {
+   "id": 197,
+   "name": "Assassin"
+  },
+  {
+   "id": 198,
+   "name": "Mahaha"
+  },
+  {
+   "id": 199,
+   "name": "Ijiraq"
+  },
+  {
+   "id": 200,
+   "name": "Smuggler"
+  },
+  {
+   "id": 201,
+   "name": "Ashling"
+  },
+  {
+   "id": 202,
+   "name": "Devil"
+  },
+  {
+   "id": 203,
+   "name": "Glass Gargoyle"
+  },
+  {
+   "id": 204,
+   "name": "Mummy"
+  },
+  {
+   "id": 205,
+   "name": "Toxic Grulge"
+  },
+  {
+   "id": 206,
+   "name": "Kelpie"
+  },
+  {
+   "id": 207,
+   "name": "General Onyx Gargoyle"
+  },
+  {
+   "id": 208,
+   "name": "F.Marshal Onyx Gargoyle"
+  },
+  {
+   "id": 209,
+   "name": "Cryskull"
+  },
+  {
+   "id": 210,
+   "name": "Snow Gargoyle"
+  },
+  {
+   "id": 211,
+   "name": "Dwarf"
+  },
+  {
+   "id": 212,
+   "name": "Pirate"
+  },
+  {
+   "id": 213,
+   "name": "F.Marshal Gargoyle"
+  },
+  {
+   "id": 214,
+   "name": "Enforcer"
+  },
+  {
+   "id": 215,
+   "name": "Scaleling"
+  },
+  {
+   "id": 216,
+   "name": "Dragon"
+  },
+  {
+   "id": 217,
+   "name": "Dimling"
+  },
+  {
+   "id": 218,
+   "name": "Dimling Pawn"
+  },
+  {
+   "id": 219,
+   "name": "Dimling Rook"
+  },
+  {
+   "id": 220,
+   "name": "Dimling Jack"
+  },
+  {
+   "id": 221,
+   "name": "Dimling Queen"
+  },
+  {
+   "id": 222,
+   "name": "Toxic Gargoyle"
+  },
+  {
+   "id": 223,
+   "name": "Vileling"
+  },
+  {
+   "id": 224,
+   "name": "Living Armor"
+  },
+  {
+   "id": 225,
+   "name": "Skyfire"
+  },
+  {
+   "id": 226,
+   "name": "Knight Antediluvian"
+  },
+  {
+   "id": 227,
+   "name": "Baron Antediluvian"
+  },
+  {
+   "id": 228,
+   "name": "Earl Antediluvian"
+  },
+  {
+   "id": 229,
+   "name": "Marquess Antediluvian"
+  },
+  {
+   "id": 230,
+   "name": "Lizard Bones"
+  },
+  {
+   "id": 231,
+   "name": "Island Lizard"
+  },
+  {
+   "id": 232,
+   "name": "Island Shaman"
+  },
+  {
+   "id": 233,
+   "name": "Frostling"
+  },
+  {
+   "id": 234,
+   "name": "Tundrake"
+  },
+  {
+   "id": 235,
+   "name": "Deathlock"
+  },
+  {
+   "id": 236,
+   "name": "Shade"
+  },
+  {
+   "id": 237,
+   "name": "Demon"
+  },
+  {
+   "id": 238,
+   "name": "Barnacle"
+  },
+  {
+   "id": 239,
+   "name": "Sea Gargoyle"
+  },
+  {
+   "id": 240,
+   "name": "Sea Golem"
+  },
+  {
+   "id": 241,
+   "name": "Buccaneer"
+  },
+  {
+   "id": 242,
+   "name": "Haunt"
+  },
+  {
+   "id": 243,
+   "name": "Auroros"
+  }
+ ]
+}

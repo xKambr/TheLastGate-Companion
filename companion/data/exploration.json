@@ -1,0 +1,854 @@
+{
+ "source": "svr_do.c do_showpoles, do_showkwai",
+ "data": {
+  "poles": [
+   {
+    "area": "Thieves House Cellar",
+    "exp": [
+     250
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Den of Soot",
+    "exp": [
+     750
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Novice Pentagram Quest",
+    "exp": [
+     1000,
+     2000,
+     3000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Weeping Woods",
+    "exp": [
+     2000,
+     2000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Spider's Den",
+    "exp": [
+     4000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Old Manor",
+    "exp": [
+     4000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Earth Pentagram Quest",
+    "exp": [
+     4000,
+     6000,
+     8000,
+     10000,
+     12000,
+     15000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Underground I",
+    "exp": [
+     6000,
+     6500,
+     7000,
+     7500,
+     8000,
+     10000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab I, Grolm Gorge",
+    "exp": [
+     6125,
+     6125,
+     6125
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Arachnid Den",
+    "exp": [
+     7000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Butler's Mansion",
+    "exp": [
+     7750
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Azrael's Throne Room",
+    "exp": [
+     8000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Bell House Basement",
+    "exp": [
+     8750
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab II, Lizard Gorge",
+    "exp": [
+     8750,
+     8750,
+     8750
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Stronghold, North",
+    "exp": [
+     10000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab III, Undead Gorge",
+    "exp": [
+     12000,
+     12000,
+     12000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Strange Forest",
+    "exp": [
+     13250,
+     13250
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab IV, Caster Gorge",
+    "exp": [
+     16750,
+     16750,
+     16750
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Fire Pentagram Quest",
+    "exp": [
+     18000,
+     21000,
+     24000,
+     28000,
+     32000,
+     36000,
+     40000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Autumn Meadow",
+    "exp": [
+     18250,
+     18250
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Webbed Bush",
+    "exp": [
+     18500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Forgotten Canyon",
+    "exp": [
+     20000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Gargoyle Nest",
+    "exp": [
+     20000,
+     30500,
+     40500,
+     50000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab V, Knight Gorge",
+    "exp": [
+     20625,
+     20625,
+     20625
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "The Mad Hermit's House",
+    "exp": [
+     21500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Underground II",
+    "exp": [
+     24000,
+     26000,
+     28000,
+     30000,
+     32000,
+     40000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Astonia Penitentiary",
+    "exp": [
+     26000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Aston Mines, Level II",
+    "exp": [
+     27000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab VI, Desert Gorge",
+    "exp": [
+     27250,
+     27250,
+     27250
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Abandoned Archives",
+    "exp": [
+     31000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab VII, Light/Dark Gorge",
+    "exp": [
+     33250,
+     33250,
+     33250
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Jagged Pass Cellar",
+    "exp": [
+     34500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Dimling's Den",
+    "exp": [
+     36000,
+     44000,
+     60000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Lavender Lakebed",
+    "exp": [
+     38500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab VIII, Underwater Gorge",
+    "exp": [
+     42000,
+     42000,
+     42000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Grolm Laboratory",
+    "exp": [
+     45000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Beryl Jungle",
+    "exp": [
+     45000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Basalt Desert",
+    "exp": [
+     45000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Jungle Pentagram Quest",
+    "exp": [
+     45000,
+     50000,
+     55000,
+     60000,
+     66000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Crumbling Cathedral",
+    "exp": [
+     46000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Old Well",
+    "exp": [
+     48000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Underground III",
+    "exp": [
+     48000,
+     52000,
+     56000,
+     60000,
+     64000,
+     80000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Winding Valley",
+    "exp": [
+     49000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Black Stronghold",
+    "exp": [
+     50000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Scorpion Burrow",
+    "exp": [
+     52500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab IX, Riddle Gorge",
+    "exp": [
+     54000,
+     54000,
+     54000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Skitter Hatchery",
+    "exp": [
+     57000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab X, Forest Gorge",
+    "exp": [
+     63250,
+     63250,
+     63250
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Violet Bog",
+    "exp": [
+     63750
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Sadem Ridge",
+    "exp": [
+     64000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Southern Swamp",
+    "exp": [
+     65000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Thug's Camp",
+    "exp": [
+     67000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Thug's Hideaway",
+    "exp": [
+     69000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Ice Pentagram Quest",
+    "exp": [
+     72000,
+     78000,
+     84000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab XI, Seasons Gorge",
+    "exp": [
+     78250,
+     78250,
+     78250
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Buried Brush",
+    "exp": [
+     79000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Ice Gargoyle Nest",
+    "exp": [
+     82000,
+     86000,
+     90000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Tower X",
+    "exp": [
+     82500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Hollow Trench",
+    "exp": [
+     83750
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Southern Shore",
+    "exp": [
+     83750
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Scorpion Hive",
+    "exp": [
+     87500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lizard Temple",
+    "exp": [
+     89000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Aston Mines, Level III",
+    "exp": [
+     90000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Stronghold, South",
+    "exp": [
+     90000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Northern Mountains",
+    "exp": [
+     91000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab XII, Ascent Gorge",
+    "exp": [
+     91500,
+     91500,
+     91500
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Sea Pentagram Quest",
+    "exp": [
+     92000,
+     100000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Untainted Isle",
+    "exp": [
+     97500,
+     97500
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Outset Den",
+    "exp": [
+     105000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Onyx Gargoyle Nest",
+    "exp": [
+     105000,
+     120000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Northern Tundra",
+    "exp": [
+     106250
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab XIV, Miner's Gorge",
+    "exp": [
+     106875,
+     106875,
+     106875
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Onyx Pentagram Quest",
+    "exp": [
+     110000,
+     120000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "The Basalt Ziggurat",
+    "exp": [
+     112500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "The Emerald Cavern",
+    "exp": [
+     121250,
+     121250
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Forbidden Tomes",
+    "exp": [
+     127500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "The Volcano",
+    "exp": [
+     127500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab XV, Vantablack Gorge",
+    "exp": [
+     127500,
+     127500,
+     127500
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Thaumaterge's Hut",
+    "exp": [
+     130000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Smuggler's Hovel",
+    "exp": [
+     140000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Violet Thicket",
+    "exp": [
+     142500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab XVI, Pirate's Gorge",
+    "exp": [
+     148750,
+     148750,
+     148750
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Merlin's Laboratory",
+    "exp": [
+     150000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Emerald Catacomb",
+    "exp": [
+     150000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Tower XX",
+    "exp": [
+     162500
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Wellspring Chasm",
+    "exp": [
+     167500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab XVII, Gargoyle's Gorge",
+    "exp": [
+     168750,
+     168750,
+     168750
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Coastal Cave",
+    "exp": [
+     170000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "The Emerald Palace",
+    "exp": [
+     170000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Platinum Mines II",
+    "exp": [
+     175000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Pirate's Galleon",
+    "exp": [
+     177500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab XVIII, Commandment Gorge",
+    "exp": [
+     185000,
+     185000,
+     185000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "The Widow's Nest",
+    "exp": [
+     187500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Cold Cavern",
+    "exp": [
+     192500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Lab XIX, Divinity Gorge",
+    "exp": [
+     195625,
+     195625,
+     195625
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "The Aqueduct",
+    "exp": [
+     200000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Seppuku House",
+    "exp": [
+     210000
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Temple in the Sky",
+    "exp": [
+     215000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Seagrel King's Quarters",
+    "exp": [
+     222500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "Edge of the World",
+    "exp": [
+     230000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Desolate Peak",
+    "exp": [
+     232500
+    ],
+    "rebirthPoles": 0
+   },
+   {
+    "area": "The Obsidian Fortress",
+    "exp": [
+     235000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Black Stronghold Basement",
+    "exp": [
+     240000
+    ],
+    "rebirthPoles": 1
+   },
+   {
+    "area": "Abyss X",
+    "exp": [
+     247500
+    ],
+    "rebirthPoles": 1
+   }
+  ],
+  "shrinesOfKwai": [
+   "Cursed Tomb",
+   "Magic Maze",
+   "Novice Pentagram Quest",
+   "Lab I, Grolm Gorge",
+   "Earth Pentagram Quest",
+   "Lab II, Lizard Gorge",
+   "Lab III, Undead Gorge",
+   "Underground I",
+   "Lab IV, Caster Gorge",
+   "Lab V, Knight Gorge",
+   "Stronghold, North",
+   "Lab VI, Desert Gorge",
+   "Lab VII, Light/Dark Gorge",
+   "Damor's Magic Shop",
+   "Winding Valley",
+   "Lab VIII, Underwater Gorge",
+   "Lab IX, Riddle Gorge",
+   "Underground II",
+   "Lab X, Forest Gorge",
+   "Lab XI, Seasons Gorge",
+   "Gargoyle Nest",
+   "Lab XII, Ascent Gorge",
+   "Black Stronghold",
+   "Northern Mountains",
+   "Empty Outset",
+   "Stronghold, South",
+   "Underground III",
+   "The Emerald Cavern",
+   "Ice Gargoyle Nest",
+   "Jungle Pentagram Quest",
+   "Cold Cavern",
+   "Onyx Gargoyle Nest"
+  ]
+ }
+}

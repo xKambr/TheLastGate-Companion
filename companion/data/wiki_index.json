@@ -1,0 +1,1455 @@
+{
+ "source": "thelastgate.miraheze.org page export",
+ "data": [
+  {
+   "title": "Agility",
+   "url": "https://thelastgate.miraheze.org/wiki/Agility",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Attributes"
+   ],
+   "images": 0,
+   "textLength": 226
+  },
+  {
+   "title": "Ancient Archives",
+   "url": "https://thelastgate.miraheze.org/wiki/Ancient_Archives",
+   "lastEdited": "2023-02-01",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Arachnid Den",
+   "url": "https://thelastgate.miraheze.org/wiki/Arachnid_Den",
+   "lastEdited": "2023-02-04",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Arch-Harakim",
+   "url": "https://thelastgate.miraheze.org/wiki/Arch-Harakim",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 359
+  },
+  {
+   "title": "Arch-Templar",
+   "url": "https://thelastgate.miraheze.org/wiki/Arch-Templar",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 394
+  },
+  {
+   "title": "Aria",
+   "url": "https://thelastgate.miraheze.org/wiki/Aria",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 210
+  },
+  {
+   "title": "Axe",
+   "url": "https://thelastgate.miraheze.org/wiki/Axe",
+   "lastEdited": "2026-08-23",
+   "categories": [
+    "Skills",
+    "Passive Weapon Skills"
+   ],
+   "images": 0,
+   "textLength": 254
+  },
+  {
+   "title": "Bartering",
+   "url": "https://thelastgate.miraheze.org/wiki/Bartering",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 291
+  },
+  {
+   "title": "Black Stronghold",
+   "url": "https://thelastgate.miraheze.org/wiki/Black_Stronghold",
+   "lastEdited": "2022-06-04",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 68
+  },
+  {
+   "title": "Black Stronghold Basement",
+   "url": "https://thelastgate.miraheze.org/wiki/Black_Stronghold_Basement",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Blacksmith",
+   "url": "https://thelastgate.miraheze.org/wiki/Blacksmith",
+   "lastEdited": "2024-08-18",
+   "categories": [],
+   "images": 0,
+   "textLength": 131
+  },
+  {
+   "title": "Blacksmithing",
+   "url": "https://thelastgate.miraheze.org/wiki/Blacksmithing",
+   "lastEdited": "2024-08-18",
+   "categories": [],
+   "images": 0,
+   "textLength": 1785
+  },
+  {
+   "title": "Blast",
+   "url": "https://thelastgate.miraheze.org/wiki/Blast",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 2376
+  },
+  {
+   "title": "Bless",
+   "url": "https://thelastgate.miraheze.org/wiki/Bless",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 654
+  },
+  {
+   "title": "Blind",
+   "url": "https://thelastgate.miraheze.org/wiki/Blind",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Active Endurance Skills"
+   ],
+   "images": 0,
+   "textLength": 183
+  },
+  {
+   "title": "Braveness",
+   "url": "https://thelastgate.miraheze.org/wiki/Braveness",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Attributes"
+   ],
+   "images": 0,
+   "textLength": 165
+  },
+  {
+   "title": "Braver",
+   "url": "https://thelastgate.miraheze.org/wiki/Braver",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 597
+  },
+  {
+   "title": "Classes",
+   "url": "https://thelastgate.miraheze.org/wiki/Classes",
+   "lastEdited": "2022-04-19",
+   "categories": [],
+   "images": 0,
+   "textLength": 6693
+  },
+  {
+   "title": "Cleave",
+   "url": "https://thelastgate.miraheze.org/wiki/Cleave",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Active Endurance Skills"
+   ],
+   "images": 0,
+   "textLength": 280
+  },
+  {
+   "title": "Companion Mastery",
+   "url": "https://thelastgate.miraheze.org/wiki/Companion_Mastery",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 189
+  },
+  {
+   "title": "Concentrate",
+   "url": "https://thelastgate.miraheze.org/wiki/Concentrate",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 113
+  },
+  {
+   "title": "Contracts",
+   "url": "https://thelastgate.miraheze.org/wiki/Contracts",
+   "lastEdited": "2024-01-01",
+   "categories": [],
+   "images": 3,
+   "textLength": 1598
+  },
+  {
+   "title": "Corruptions",
+   "url": "https://thelastgate.miraheze.org/wiki/Corruptions",
+   "lastEdited": "2024-09-10",
+   "categories": [],
+   "images": 0,
+   "textLength": 7383
+  },
+  {
+   "title": "Crumbling Cathedral",
+   "url": "https://thelastgate.miraheze.org/wiki/Crumbling_Cathedral",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Curse",
+   "url": "https://thelastgate.miraheze.org/wiki/Curse",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 3386
+  },
+  {
+   "title": "Curse (Greater)",
+   "url": "https://thelastgate.miraheze.org/wiki/Curse_(Greater)",
+   "lastEdited": "2022-04-22",
+   "categories": [],
+   "images": 0,
+   "textLength": 2649
+  },
+  {
+   "title": "Dagger",
+   "url": "https://thelastgate.miraheze.org/wiki/Dagger",
+   "lastEdited": "2026-08-23",
+   "categories": [
+    "Skills",
+    "Passive Weapon Skills"
+   ],
+   "images": 0,
+   "textLength": 249
+  },
+  {
+   "title": "Dimling's Den",
+   "url": "https://thelastgate.miraheze.org/wiki/Dimling's_Den",
+   "lastEdited": "2024-08-12",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 320
+  },
+  {
+   "title": "Dispel",
+   "url": "https://thelastgate.miraheze.org/wiki/Dispel",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 1873
+  },
+  {
+   "title": "Dispel (Enemy)",
+   "url": "https://thelastgate.miraheze.org/wiki/Dispel_(Enemy)",
+   "lastEdited": "2022-04-22",
+   "categories": [],
+   "images": 0,
+   "textLength": 1494
+  },
+  {
+   "title": "Dual Wield",
+   "url": "https://thelastgate.miraheze.org/wiki/Dual_Wield",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Passive Weapon Skills"
+   ],
+   "images": 0,
+   "textLength": 137
+  },
+  {
+   "title": "Emerald Cavern",
+   "url": "https://thelastgate.miraheze.org/wiki/Emerald_Cavern",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Emerald Palace",
+   "url": "https://thelastgate.miraheze.org/wiki/Emerald_Palace",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Enchants",
+   "url": "https://thelastgate.miraheze.org/wiki/Enchants",
+   "lastEdited": "2026-12-01",
+   "categories": [],
+   "images": 111,
+   "textLength": 10481
+  },
+  {
+   "title": "Enhance",
+   "url": "https://thelastgate.miraheze.org/wiki/Enhance",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 925
+  },
+  {
+   "title": "Forgotten Canyon",
+   "url": "https://thelastgate.miraheze.org/wiki/Forgotten_Canyon",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Garg Nest",
+   "url": "https://thelastgate.miraheze.org/wiki/Garg_Nest",
+   "lastEdited": "2024-07-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Gear Mastery",
+   "url": "https://thelastgate.miraheze.org/wiki/Gear_Mastery",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 121
+  },
+  {
+   "title": "Ghost Companion",
+   "url": "https://thelastgate.miraheze.org/wiki/Ghost_Companion",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 651
+  },
+  {
+   "title": "Greater Skills",
+   "url": "https://thelastgate.miraheze.org/wiki/Greater_Skills",
+   "lastEdited": "2025-07-25",
+   "categories": [],
+   "images": 0,
+   "textLength": 280
+  },
+  {
+   "title": "Hand to Hand",
+   "url": "https://thelastgate.miraheze.org/wiki/Hand_to_Hand",
+   "lastEdited": "2026-08-23",
+   "categories": [
+    "Skills",
+    "Passive Weapon Skills"
+   ],
+   "images": 0,
+   "textLength": 144
+  },
+  {
+   "title": "Harakim",
+   "url": "https://thelastgate.miraheze.org/wiki/Harakim",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 855
+  },
+  {
+   "title": "Haste",
+   "url": "https://thelastgate.miraheze.org/wiki/Haste",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 669
+  },
+  {
+   "title": "Heal",
+   "url": "https://thelastgate.miraheze.org/wiki/Heal",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 830
+  },
+  {
+   "title": "Heal (Regen)",
+   "url": "https://thelastgate.miraheze.org/wiki/Heal_(Regen)",
+   "lastEdited": "2022-04-22",
+   "categories": [],
+   "images": 0,
+   "textLength": 540
+  },
+  {
+   "title": "Hidden Village",
+   "url": "https://thelastgate.miraheze.org/wiki/Hidden_Village",
+   "lastEdited": "2025-01-10",
+   "categories": [
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 119
+  },
+  {
+   "title": "Ice Nest",
+   "url": "https://thelastgate.miraheze.org/wiki/Ice_Nest",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Identify",
+   "url": "https://thelastgate.miraheze.org/wiki/Identify",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 1604
+  },
+  {
+   "title": "Immunity",
+   "url": "https://thelastgate.miraheze.org/wiki/Immunity",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 129
+  },
+  {
+   "title": "Intuition",
+   "url": "https://thelastgate.miraheze.org/wiki/Intuition",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Attributes"
+   ],
+   "images": 0,
+   "textLength": 259
+  },
+  {
+   "title": "Lab 1",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_1",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps",
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 10",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_10",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps",
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 11",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_11",
+   "lastEdited": "2025-01-19",
+   "categories": [
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 59
+  },
+  {
+   "title": "Lab 12",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_12",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps",
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 13",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_13",
+   "lastEdited": "2024-08-11",
+   "categories": [
+    "Labs"
+   ],
+   "images": 0,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 14",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_14",
+   "lastEdited": "2025-01-13",
+   "categories": [
+    "Areas",
+    "Maps",
+    "Labs"
+   ],
+   "images": 2,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 15",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_15",
+   "lastEdited": "2024-09-10",
+   "categories": [
+    "Areas",
+    "Maps",
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 16",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_16",
+   "lastEdited": "2025-01-14",
+   "categories": [
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 17",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_17",
+   "lastEdited": "2025-01-15",
+   "categories": [
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 18",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_18",
+   "lastEdited": "2024-08-11",
+   "categories": [
+    "Labs"
+   ],
+   "images": 0,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 19",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_19",
+   "lastEdited": "2025-01-18",
+   "categories": [
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 153
+  },
+  {
+   "title": "Lab 2",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_2",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps",
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 20",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_20",
+   "lastEdited": "2024-08-11",
+   "categories": [
+    "Labs"
+   ],
+   "images": 0,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 3",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_3",
+   "lastEdited": "2024-08-11",
+   "categories": [
+    "Labs"
+   ],
+   "images": 0,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 4",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_4",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps",
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 5",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_5",
+   "lastEdited": "2024-08-11",
+   "categories": [
+    "Labs"
+   ],
+   "images": 0,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 6",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_6",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps",
+    "Labs"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 7",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_7",
+   "lastEdited": "2024-08-11",
+   "categories": [
+    "Labs"
+   ],
+   "images": 0,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 8",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_8",
+   "lastEdited": "2024-08-11",
+   "categories": [
+    "Labs"
+   ],
+   "images": 0,
+   "textLength": 0
+  },
+  {
+   "title": "Lab 9",
+   "url": "https://thelastgate.miraheze.org/wiki/Lab_9",
+   "lastEdited": "2025-01-26",
+   "categories": [
+    "Labs"
+   ],
+   "images": 0,
+   "textLength": 6305
+  },
+  {
+   "title": "Leap",
+   "url": "https://thelastgate.miraheze.org/wiki/Leap",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Active Endurance Skills"
+   ],
+   "images": 0,
+   "textLength": 375
+  },
+  {
+   "title": "Lethargy",
+   "url": "https://thelastgate.miraheze.org/wiki/Lethargy",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 766
+  },
+  {
+   "title": "Lizard Temple",
+   "url": "https://thelastgate.miraheze.org/wiki/Lizard_Temple",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Lynbore",
+   "url": "https://thelastgate.miraheze.org/wiki/Lynbore",
+   "lastEdited": "2025-01-07",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 2,
+   "textLength": 169
+  },
+  {
+   "title": "Magic Shell",
+   "url": "https://thelastgate.miraheze.org/wiki/Magic_Shell",
+   "lastEdited": "2022-04-22",
+   "categories": [],
+   "images": 0,
+   "textLength": 740
+  },
+  {
+   "title": "Magic Shield",
+   "url": "https://thelastgate.miraheze.org/wiki/Magic_Shield",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 1090
+  },
+  {
+   "title": "Main Page",
+   "url": "https://thelastgate.miraheze.org/wiki/Main_Page",
+   "lastEdited": "2026-08-24",
+   "categories": [],
+   "images": 0,
+   "textLength": 2091
+  },
+  {
+   "title": "Maps",
+   "url": "https://thelastgate.miraheze.org/wiki/Maps",
+   "lastEdited": "2025-11-27",
+   "categories": [],
+   "images": 0,
+   "textLength": 797
+  },
+  {
+   "title": "Mechanics",
+   "url": "https://thelastgate.miraheze.org/wiki/Mechanics",
+   "lastEdited": "2024-08-25",
+   "categories": [],
+   "images": 0,
+   "textLength": 16563
+  },
+  {
+   "title": "Meditate",
+   "url": "https://thelastgate.miraheze.org/wiki/Meditate",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills"
+   ],
+   "images": 0,
+   "textLength": 181
+  },
+  {
+   "title": "Mercenary",
+   "url": "https://thelastgate.miraheze.org/wiki/Mercenary",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 945
+  },
+  {
+   "title": "Mine 2",
+   "url": "https://thelastgate.miraheze.org/wiki/Mine_2",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Mine 3",
+   "url": "https://thelastgate.miraheze.org/wiki/Mine_3",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Neiseer",
+   "url": "https://thelastgate.miraheze.org/wiki/Neiseer",
+   "lastEdited": "2024-08-18",
+   "categories": [],
+   "images": 0,
+   "textLength": 55
+  },
+  {
+   "title": "Neiseer Quests",
+   "url": "https://thelastgate.miraheze.org/wiki/Neiseer_Quests",
+   "lastEdited": "2025-11-27",
+   "categories": [],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Northern Mountains",
+   "url": "https://thelastgate.miraheze.org/wiki/Northern_Mountains",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Northern Tundra",
+   "url": "https://thelastgate.miraheze.org/wiki/Northern_Tundra",
+   "lastEdited": "2024-12-26",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Onyx Nest",
+   "url": "https://thelastgate.miraheze.org/wiki/Onyx_Nest",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Pandium (The Archon's Trial)",
+   "url": "https://thelastgate.miraheze.org/wiki/Pandium_(The_Archon's_Trial)",
+   "lastEdited": "2025-10-24",
+   "categories": [],
+   "images": 0,
+   "textLength": 4295
+  },
+  {
+   "title": "Perception",
+   "url": "https://thelastgate.miraheze.org/wiki/Perception",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 230
+  },
+  {
+   "title": "Platinum Mine 2",
+   "url": "https://thelastgate.miraheze.org/wiki/Platinum_Mine_2",
+   "lastEdited": "2022-08-14",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Poison",
+   "url": "https://thelastgate.miraheze.org/wiki/Poison",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 7960
+  },
+  {
+   "title": "Poison (Venom)",
+   "url": "https://thelastgate.miraheze.org/wiki/Poison_(Venom)",
+   "lastEdited": "2022-04-22",
+   "categories": [],
+   "images": 0,
+   "textLength": 10431
+  },
+  {
+   "title": "Precision",
+   "url": "https://thelastgate.miraheze.org/wiki/Precision",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 176
+  },
+  {
+   "title": "Protect",
+   "url": "https://thelastgate.miraheze.org/wiki/Protect",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 924
+  },
+  {
+   "title": "Proximity",
+   "url": "https://thelastgate.miraheze.org/wiki/Proximity",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 179
+  },
+  {
+   "title": "Pulse",
+   "url": "https://thelastgate.miraheze.org/wiki/Pulse",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 1914
+  },
+  {
+   "title": "Rage",
+   "url": "https://thelastgate.miraheze.org/wiki/Rage",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Active Endurance Skills"
+   ],
+   "images": 0,
+   "textLength": 216
+  },
+  {
+   "title": "Rebirth",
+   "url": "https://thelastgate.miraheze.org/wiki/Rebirth",
+   "lastEdited": "2025-10-24",
+   "categories": [],
+   "images": 0,
+   "textLength": 317
+  },
+  {
+   "title": "Regenerate",
+   "url": "https://thelastgate.miraheze.org/wiki/Regenerate",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills"
+   ],
+   "images": 0,
+   "textLength": 186
+  },
+  {
+   "title": "Repair",
+   "url": "https://thelastgate.miraheze.org/wiki/Repair",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Active Endurance Skills"
+   ],
+   "images": 0,
+   "textLength": 221
+  },
+  {
+   "title": "Resistance",
+   "url": "https://thelastgate.miraheze.org/wiki/Resistance",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 188
+  },
+  {
+   "title": "Rest",
+   "url": "https://thelastgate.miraheze.org/wiki/Rest",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills"
+   ],
+   "images": 0,
+   "textLength": 186
+  },
+  {
+   "title": "Safeguard",
+   "url": "https://thelastgate.miraheze.org/wiki/Safeguard",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 142
+  },
+  {
+   "title": "Server Rules",
+   "url": "https://thelastgate.miraheze.org/wiki/Server_Rules",
+   "lastEdited": "2025-10-28",
+   "categories": [],
+   "images": 0,
+   "textLength": 274
+  },
+  {
+   "title": "Seyan'Du",
+   "url": "https://thelastgate.miraheze.org/wiki/Seyan'Du",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 943
+  },
+  {
+   "title": "Shadow Copy",
+   "url": "https://thelastgate.miraheze.org/wiki/Shadow_Copy",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 424
+  },
+  {
+   "title": "Shield",
+   "url": "https://thelastgate.miraheze.org/wiki/Shield",
+   "lastEdited": "2022-04-26",
+   "categories": [
+    "Skills",
+    "Passive Weapon Skills"
+   ],
+   "images": 0,
+   "textLength": 157
+  },
+  {
+   "title": "Skald",
+   "url": "https://thelastgate.miraheze.org/wiki/Skald",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 322
+  },
+  {
+   "title": "Skill Trees",
+   "url": "https://thelastgate.miraheze.org/wiki/Skill_Trees",
+   "lastEdited": "2026-03-20",
+   "categories": [],
+   "images": 108,
+   "textLength": 10020
+  },
+  {
+   "title": "Slow",
+   "url": "https://thelastgate.miraheze.org/wiki/Slow",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 3064
+  },
+  {
+   "title": "Slow (Greater)",
+   "url": "https://thelastgate.miraheze.org/wiki/Slow_(Greater)",
+   "lastEdited": "2022-04-22",
+   "categories": [],
+   "images": 0,
+   "textLength": 2691
+  },
+  {
+   "title": "Sorceror",
+   "url": "https://thelastgate.miraheze.org/wiki/Sorceror",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 361
+  },
+  {
+   "title": "Soul Stones",
+   "url": "https://thelastgate.miraheze.org/wiki/Soul_Stones",
+   "lastEdited": "2025-10-28",
+   "categories": [],
+   "images": 0,
+   "textLength": 2405
+  },
+  {
+   "title": "Staff",
+   "url": "https://thelastgate.miraheze.org/wiki/Staff",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Passive Weapon Skills"
+   ],
+   "images": 0,
+   "textLength": 194
+  },
+  {
+   "title": "Stealth",
+   "url": "https://thelastgate.miraheze.org/wiki/Stealth",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 208
+  },
+  {
+   "title": "Strength",
+   "url": "https://thelastgate.miraheze.org/wiki/Strength",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Attributes"
+   ],
+   "images": 0,
+   "textLength": 252
+  },
+  {
+   "title": "Striders Lair",
+   "url": "https://thelastgate.miraheze.org/wiki/Striders_Lair",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Summoner",
+   "url": "https://thelastgate.miraheze.org/wiki/Summoner",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 365
+  },
+  {
+   "title": "Surround Hit",
+   "url": "https://thelastgate.miraheze.org/wiki/Surround_Hit",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 415
+  },
+  {
+   "title": "Swimming",
+   "url": "https://thelastgate.miraheze.org/wiki/Swimming",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Miscellaneous Passive Skills"
+   ],
+   "images": 0,
+   "textLength": 117
+  },
+  {
+   "title": "Swimming Quest",
+   "url": "https://thelastgate.miraheze.org/wiki/Swimming_Quest",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Sword",
+   "url": "https://thelastgate.miraheze.org/wiki/Sword",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Passive Weapon Skills"
+   ],
+   "images": 0,
+   "textLength": 131
+  },
+  {
+   "title": "Taunt",
+   "url": "https://thelastgate.miraheze.org/wiki/Taunt",
+   "lastEdited": "2022-04-27",
+   "categories": [
+    "Skills",
+    "Active Endurance Skills"
+   ],
+   "images": 0,
+   "textLength": 303
+  },
+  {
+   "title": "Templar",
+   "url": "https://thelastgate.miraheze.org/wiki/Templar",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 912
+  },
+  {
+   "title": "Temple in the Sky",
+   "url": "https://thelastgate.miraheze.org/wiki/Temple_in_the_Sky",
+   "lastEdited": "2024-01-05",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Thug Camp",
+   "url": "https://thelastgate.miraheze.org/wiki/Thug_Camp",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Two-Handed",
+   "url": "https://thelastgate.miraheze.org/wiki/Two-Handed",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Passive Weapon Skills"
+   ],
+   "images": 0,
+   "textLength": 203
+  },
+  {
+   "title": "Underground 1",
+   "url": "https://thelastgate.miraheze.org/wiki/Underground_1",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Underground 2",
+   "url": "https://thelastgate.miraheze.org/wiki/Underground_2",
+   "lastEdited": "2024-08-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 146
+  },
+  {
+   "title": "Underground 3",
+   "url": "https://thelastgate.miraheze.org/wiki/Underground_3",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Untainted Island",
+   "url": "https://thelastgate.miraheze.org/wiki/Untainted_Island",
+   "lastEdited": "2024-12-28",
+   "categories": [
+    "Maps",
+    "Areas"
+   ],
+   "images": 1,
+   "textLength": 119
+  },
+  {
+   "title": "Warcry",
+   "url": "https://thelastgate.miraheze.org/wiki/Warcry",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Active Endurance Skills"
+   ],
+   "images": 0,
+   "textLength": 304
+  },
+  {
+   "title": "Warrior",
+   "url": "https://thelastgate.miraheze.org/wiki/Warrior",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Classes"
+   ],
+   "images": 0,
+   "textLength": 395
+  },
+  {
+   "title": "Weaken",
+   "url": "https://thelastgate.miraheze.org/wiki/Weaken",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Skills",
+    "Active Endurance Skills"
+   ],
+   "images": 0,
+   "textLength": 132
+  },
+  {
+   "title": "Willpower",
+   "url": "https://thelastgate.miraheze.org/wiki/Willpower",
+   "lastEdited": "2022-04-19",
+   "categories": [
+    "Willpower"
+   ],
+   "images": 0,
+   "textLength": 259
+  },
+  {
+   "title": "World Map",
+   "url": "https://thelastgate.miraheze.org/wiki/World_Map",
+   "lastEdited": "2025-07-31",
+   "categories": [
+    "Areas",
+    "Maps"
+   ],
+   "images": 1,
+   "textLength": 0
+  },
+  {
+   "title": "Zephyr",
+   "url": "https://thelastgate.miraheze.org/wiki/Zephyr",
+   "lastEdited": "2022-04-22",
+   "categories": [
+    "Skills",
+    "Spells",
+    "Active Mana Spells"
+   ],
+   "images": 0,
+   "textLength": 3289
+  },
+  {
+   "title": "Zephyr (Thorns)",
+   "url": "https://thelastgate.miraheze.org/wiki/Zephyr_(Thorns)",
+   "lastEdited": "2022-04-22",
+   "categories": [],
+   "images": 0,
+   "textLength": 2915
+  }
+ ]
+}

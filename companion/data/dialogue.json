@@ -1,0 +1,3285 @@
+{
+ "source": "talk.c know[]",
+ "data": [
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where bluebird tavern"
+   ],
+   "answer": "The Bluebird Tavern is located on the west end, nested between First Street, Second Street, and Shore Crescent."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where thief house"
+   ],
+   "answer": "The Thieves House is located on the west end of First Street."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where lynbore park"
+   ],
+   "answer": "The park is located west of the corner of First Street and Silver Avenue."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where cursed tomb"
+   ],
+   "answer": "The Cursed Tomb is located east of the corner of First Street and Silver Avenue."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where lynbore library"
+   ],
+   "answer": "The library is located between First Street and Second Street, on the east end of town."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where joe house"
+   ],
+   "answer": "Joe's house is on Second Street, between Silver Avenue and Rose Lane."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where templar outlaw"
+   ],
+   "answer": "The Templar Outlaws live in a fortified building on the east end of town, off Rose Lane."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where skeleton lord"
+   ],
+   "answer": "The Skeleton Lord may be found on Rose Lane, between Second Street and Castle Way."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where haunted castle"
+   ],
+   "answer": "The Haunted Castle is located in the south-east corner of Lynbore, at the end of Castle Way."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where dungeon door"
+   ],
+   "answer": "The Dungeon of Doors is located to the south on Castle Way."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where magic maze"
+   ],
+   "answer": "The Magic Maze is located on the east end of Shore Crescent where it meets Silver Avenue."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where hedge maze"
+   ],
+   "answer": "The Hedge Maze is located between Second Street and Shore Crescent."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where mine"
+   ],
+   "answer": "You can find the Lynbore Mines on the north end of Silver Avenue."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where weeping woods"
+   ],
+   "answer": "The Weeping Woods are to the east of Lynbore, off the east end of First Street."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where spider den"
+   ],
+   "answer": "You can find a den full of Spiders on the south side of Weeping Woods, a short walk from Lynbore."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where abandoned manor"
+   ],
+   "answer": "The Abandoned Manor is on the south side of Weeping Woods, hiding amongst the trees."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where bank"
+   ],
+   "answer": "There is a bank off the crossroad of Second Street and Silver Avenue."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where shop",
+    "where buy",
+    "where sell"
+   ],
+   "answer": "You can find many shops at the middle of Silver Avenue. There is also a small magic shop in the Lynbore Library."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where shore crescent"
+   ],
+   "answer": "Shore Crescent is on the east end of Lynbore. It travels along the coastline, curving inland."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where first street"
+   ],
+   "answer": "First Street is the northern street in Lynbore. It travels from the coastline to the Weeping Woods."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where second street"
+   ],
+   "answer": "Second Street is in the middle of Lynbore. It travels from the coastline to Rose Lane."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where silver avenue"
+   ],
+   "answer": "Silver Avenue is in the middle of Lynbore, travelling from the northern Mines all the way south to Castle Way."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where castle way"
+   ],
+   "answer": "Castle Way is on the southern end of Lynbore. It travels from the Haunted Castle, toward Silver Avenue and Shore Crescent"
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where rose lane"
+   ],
+   "answer": "Rose Lane is on the eastern side of Lynbore. It travels from the Guard House down toward Castle Way."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where guard house"
+   ],
+   "answer": "You can find the Guard House next to the exit from Lynbore into the Weeping Woods. Many Guards can be found there."
+  },
+  {
+   "area": "LYNBOR",
+   "npcTemplate": null,
+   "keywords": [
+    "where what lynbore"
+   ],
+   "answer": "This town is named Lynbore, the lakeside town of Astonia."
+  },
+  {
+   "area": "THIEF1",
+   "npcTemplate": null,
+   "keywords": [
+    "danger thief house",
+    "tell thief house",
+    "who thief house"
+   ],
+   "answer": "The thieves are a crafty bunch, but not terribly strong."
+  },
+  {
+   "area": "THIEF1",
+   "npcTemplate": null,
+   "keywords": [
+    "what amulet",
+    "tell about amulet"
+   ],
+   "answer": "It's a small golden amulet. It was once my mother's."
+  },
+  {
+   "area": "THIEF1",
+   "npcTemplate": null,
+   "keywords": [
+    "where thief house"
+   ],
+   "answer": "The Thieves House is located on the west end of First Street, right across the road outside."
+  },
+  {
+   "area": "THIEF1",
+   "npcTemplate": null,
+   "keywords": [
+    "why want amulet"
+   ],
+   "answer": "The thieves stole my amulet. I would quite like to have it back, thank you."
+  },
+  {
+   "area": "THIEF1",
+   "npcTemplate": null,
+   "keywords": [
+    "locked door"
+   ],
+   "answer": "There may be a few locked doors in the thieves house. The first key should be easy to find."
+  },
+  {
+   "area": "THIEF1",
+   "npcTemplate": null,
+   "keywords": [
+    "second door"
+   ],
+   "answer": "The second door leads further inside, where stronger thieves hide. You might want to avoid going there..."
+  },
+  {
+   "area": "PARK",
+   "npcTemplate": null,
+   "keywords": [
+    "danger lynbore park",
+    "tell lynbore park",
+    "who lynbore park"
+   ],
+   "answer": "You may find Crawlers in the park; they snuck up on me last I visited. They are disgusting creatures."
+  },
+  {
+   "area": "PARK",
+   "npcTemplate": null,
+   "keywords": [
+    "what dagger",
+    "tell about dagger"
+   ],
+   "answer": "It is a dagger made of stone. It is very old and worn."
+  },
+  {
+   "area": "PARK",
+   "npcTemplate": null,
+   "keywords": [
+    "where lynbore park"
+   ],
+   "answer": "Lynbore Park can be found across the road, at the corner of First Street and Silver Avenue."
+  },
+  {
+   "area": "PARK",
+   "npcTemplate": null,
+   "keywords": [
+    "why want dagger"
+   ],
+   "answer": "I need the stone dagger as a part of my research into the occult."
+  },
+  {
+   "area": "TOMB",
+   "npcTemplate": null,
+   "keywords": [
+    "danger cursed tomb",
+    "tell cursed tomb",
+    "who cursed tomb"
+   ],
+   "answer": "The Cursed Tomb is filled with living skeletons. They're poor fighters but make up for it with numbers."
+  },
+  {
+   "area": "TOMB",
+   "npcTemplate": null,
+   "keywords": [
+    "what ancient weapon",
+    "tell about weapon"
+   ],
+   "answer": "It is a large, serated axe, but primitive in design. A Sereated Slab, to put it a better way."
+  },
+  {
+   "area": "TOMB",
+   "npcTemplate": null,
+   "keywords": [
+    "where cursed tomb"
+   ],
+   "answer": "You can find the Cursed Tomb across the crossroad from here, at the opposite corner of First Street and Silver Avenue."
+  },
+  {
+   "area": "TOMB",
+   "npcTemplate": null,
+   "keywords": [
+    "why want weapon"
+   ],
+   "answer": "I like to collect strange weapons, and this one piqued my interests."
+  },
+  {
+   "area": "TOMB",
+   "npcTemplate": null,
+   "keywords": [
+    "help with tomb",
+    "where ancient weapon"
+   ],
+   "answer": "There may be illusionary walls in the Cursed Tomb. Ones that aren't really there, that you can walk through like air."
+  },
+  {
+   "area": "LIBRY",
+   "npcTemplate": null,
+   "keywords": [
+    "danger lynbore library",
+    "tell lynbore library",
+    "who lynbore library"
+   ],
+   "answer": "The Harakim are weak mages, but crafty. Be wary of their Blast spell."
+  },
+  {
+   "area": "LIBRY",
+   "npcTemplate": null,
+   "keywords": [
+    "what belt",
+    "tell about belt"
+   ],
+   "answer": "It is a golden belt with a magical enchantment."
+  },
+  {
+   "area": "LIBRY",
+   "npcTemplate": null,
+   "keywords": [
+    "where lynbore library"
+   ],
+   "answer": "We're in the library right now, silly. Try one of the two doors side-by-side."
+  },
+  {
+   "area": "LIBRY",
+   "npcTemplate": null,
+   "keywords": [
+    "why want belt"
+   ],
+   "answer": "The belt was a part of my studies. I'm learning about magical items and enchanting."
+  },
+  {
+   "area": "LIBRY",
+   "npcTemplate": null,
+   "keywords": [
+    "locked door"
+   ],
+   "answer": "The harakims may have hidden the key somewhere in the library. Or maybe it's hiding in plain sight?"
+  },
+  {
+   "area": "JOE",
+   "npcTemplate": null,
+   "keywords": [
+    "danger joe house",
+    "tell joe house",
+    "who joe house"
+   ],
+   "answer": "Joe is a coward and often calls his brothers to fight his battles. It may be wise to prevent that."
+  },
+  {
+   "area": "JOE",
+   "npcTemplate": null,
+   "keywords": [
+    "what armor",
+    "tell about armor"
+   ],
+   "answer": "It is a bronze breastplate adorned with a small ruby. It was a gift from my father."
+  },
+  {
+   "area": "JOE",
+   "npcTemplate": null,
+   "keywords": [
+    "where joe house"
+   ],
+   "answer": "Joe's House is next door, here on Second Street."
+  },
+  {
+   "area": "JOE",
+   "npcTemplate": null,
+   "keywords": [
+    "why want armor"
+   ],
+   "answer": "It was a very valuable gift from my father. Joe stole it from me."
+  },
+  {
+   "area": "OUTLAW",
+   "npcTemplate": null,
+   "keywords": [
+    "danger templar outlaws",
+    "tell templar outlaws",
+    "who templar outlaws"
+   ],
+   "answer": "The Templar Outlaws are skilled fighters and may all attack at once. Be careful!"
+  },
+  {
+   "area": "OUTLAW",
+   "npcTemplate": null,
+   "keywords": [
+    "what sword",
+    "tell about sword"
+   ],
+   "answer": "The barbarian sword is an old weapon. It was made by an now extinct race of barbarians."
+  },
+  {
+   "area": "OUTLAW",
+   "npcTemplate": null,
+   "keywords": [
+    "where templar outlaws"
+   ],
+   "answer": "The Templar Outlaws live in a fortified building on the east side of Lynbore, just off of Rose Lane."
+  },
+  {
+   "area": "OUTLAW",
+   "npcTemplate": null,
+   "keywords": [
+    "why want sword"
+   ],
+   "answer": "It's a good weapon. I like it. And the templars are outlaws, taking from them is not stealing..."
+  },
+  {
+   "area": "SKLORD",
+   "npcTemplate": null,
+   "keywords": [
+    "danger skeleton lord",
+    "tell skeleton lord",
+    "who skeleton lord"
+   ],
+   "answer": "The Skeleton Lord was one the lord of Lynbore. After the fire, he and his guards returned to walk his halls."
+  },
+  {
+   "area": "SKLORD",
+   "npcTemplate": null,
+   "keywords": [
+    "what sword",
+    "tell about sword"
+   ],
+   "answer": "The Decorative Sword is a two-handed longsword fitted with... well, decorations."
+  },
+  {
+   "area": "SKLORD",
+   "npcTemplate": null,
+   "keywords": [
+    "where skeleton lord"
+   ],
+   "answer": "The Skeleton Lord hides in a burned building at the middle of Rose Lane. It is covered in a thick grey ash."
+  },
+  {
+   "area": "SKLORD",
+   "npcTemplate": null,
+   "keywords": [
+    "why want sword"
+   ],
+   "answer": "I gifted it to the lord when he was still alive. He has no more use for it now."
+  },
+  {
+   "area": "CASTLE",
+   "npcTemplate": null,
+   "keywords": [
+    "danger haunted castle",
+    "tell haunted castle",
+    "who haunted castle"
+   ],
+   "answer": "The Haunted Castle was once home to Azrael, an old king of Aston. It is filled with ghosts now."
+  },
+  {
+   "area": "CASTLE",
+   "npcTemplate": null,
+   "keywords": [
+    "what sword",
+    "what spikes",
+    "tell about sword",
+    "tell about spikes"
+   ],
+   "answer": "The rusted spikes are a pair of antique bottle openers. They've stood the test of time."
+  },
+  {
+   "area": "CASTLE",
+   "npcTemplate": null,
+   "keywords": [
+    "where haunted castle"
+   ],
+   "answer": "The Haunted Castle can be found at the end of Castle Way. It's where the name comes from, after all!"
+  },
+  {
+   "area": "CASTLE",
+   "npcTemplate": null,
+   "keywords": [
+    "why want sword",
+    "why want spikes"
+   ],
+   "answer": "It seems like something worth collecting to me..."
+  },
+  {
+   "area": "CASTLE",
+   "npcTemplate": null,
+   "keywords": [
+    "locked door"
+   ],
+   "answer": "There are a few locked doors in the Haunted Castle. Perhaps some ghosts hide behind false walls?"
+  },
+  {
+   "area": "CASTLE",
+   "npcTemplate": null,
+   "keywords": [
+    "who azrael",
+    "tell about azrael"
+   ],
+   "answer": "Azrael, the shadow king he was called. He once wore a striking helmet made of black material."
+  },
+  {
+   "area": "CASTLE",
+   "npcTemplate": null,
+   "keywords": [
+    "where azrael"
+   ],
+   "answer": "Azrael's corpse was left in his throne. There may be a way inside, but I'd leave him be if I were you!"
+  },
+  {
+   "area": "CASTLE",
+   "npcTemplate": null,
+   "keywords": [
+    "what helmet",
+    "tell about helmet"
+   ],
+   "answer": "The Shadow Helmet was said to give Azrael terrifying skill with any weapon. Its magic may have faded by now, however."
+  },
+  {
+   "area": "DOORS",
+   "npcTemplate": null,
+   "keywords": [
+    "danger dungeon door",
+    "tell dungeon door",
+    "who dungeon door"
+   ],
+   "answer": "The Dungeon of Doors is full of Mercenary Outlaws. They are quite strong, but their numbers are thin."
+  },
+  {
+   "area": "DOORS",
+   "npcTemplate": null,
+   "keywords": [
+    "what amulet",
+    "tell about amulet"
+   ],
+   "answer": "It is a small amulet made of a magical blue metal."
+  },
+  {
+   "area": "DOORS",
+   "npcTemplate": null,
+   "keywords": [
+    "where dungeon door"
+   ],
+   "answer": "You can find the Dungeon of Doors on the south end of Lynbore, on Castle Way. It is a large, grey building."
+  },
+  {
+   "area": "DOORS",
+   "npcTemplate": null,
+   "keywords": [
+    "why want amulet"
+   ],
+   "answer": "The amulet is quite powerful and useful for preventing curses and hexes. The outlaws have no use for such a thing!"
+  },
+  {
+   "area": "MINE1",
+   "npcTemplate": null,
+   "keywords": [
+    "danger lynbore mine",
+    "tell lynbore mine",
+    "who lynbore mine"
+   ],
+   "answer": "The mines collapsed many years ago. Those who go looking for riches flee from the walking skeletons they find!"
+  },
+  {
+   "area": "MINE1",
+   "npcTemplate": null,
+   "keywords": [
+    "what ring",
+    "tell about ring"
+   ],
+   "answer": "The silver ring adorned with a small ruby? It is a symbol of love for some people."
+  },
+  {
+   "area": "MINE1",
+   "npcTemplate": null,
+   "keywords": [
+    "where lynbore mine"
+   ],
+   "answer": "You can find the Lynbore Mines on the north end of town, at the tip of Silver Avenue."
+  },
+  {
+   "area": "MINE1",
+   "npcTemplate": null,
+   "keywords": [
+    "why want ring"
+   ],
+   "answer": "I am not able to get one myself, but I wanted a ring so I could propose to someone."
+  },
+  {
+   "area": "MINE1",
+   "npcTemplate": null,
+   "keywords": [
+    "how mine walls",
+    "how make ring"
+   ],
+   "answer": "You will need a pick to mine walls. When you find the materials, you can use the ruby on the silver ring to put them together."
+  },
+  {
+   "area": "STONE",
+   "npcTemplate": null,
+   "keywords": [
+    "what sword",
+    "tell about sword"
+   ],
+   "answer": "The sword in that stone on the floor."
+  },
+  {
+   "area": "STONE",
+   "npcTemplate": null,
+   "keywords": [
+    "where stone sword"
+   ],
+   "answer": "Hmm, let me think. Where could it be? Oh, right there on the floor!"
+  },
+  {
+   "area": "STONE",
+   "npcTemplate": null,
+   "keywords": [
+    "why want amulet"
+   ],
+   "answer": "I've been staring at this sword for years. I'd have thrown the stone away and been done with it otherwise!"
+  },
+  {
+   "area": "STONE",
+   "npcTemplate": null,
+   "keywords": [
+    "how get sword",
+    "how take sword",
+    "not strong enough",
+    "too weak"
+   ],
+   "answer": "If you're not strong enough, perhaps some form of enchantment will help. Why not check the magic shop in the library?"
+  },
+  {
+   "area": "THIEF2",
+   "npcTemplate": null,
+   "keywords": [
+    "danger thief house",
+    "tell thief house",
+    "who thief house"
+   ],
+   "answer": "The thieves to the back of the thieves house are stronger than the others."
+  },
+  {
+   "area": "THIEF2",
+   "npcTemplate": null,
+   "keywords": [
+    "what amulet",
+    "tell about amulet"
+   ],
+   "answer": "It's a small golden amulet adorned with a piecs of red agate."
+  },
+  {
+   "area": "THIEF2",
+   "npcTemplate": null,
+   "keywords": [
+    "where thief house"
+   ],
+   "answer": "The Thieves House is located on the west end of First Street, across the road to the north."
+  },
+  {
+   "area": "THIEF2",
+   "npcTemplate": null,
+   "keywords": [
+    "why want amulet"
+   ],
+   "answer": "The thieves stole my amulet from me and are holding for ransom. But I'd much rather take it back."
+  },
+  {
+   "area": "THIEF2",
+   "npcTemplate": null,
+   "keywords": [
+    "locked door"
+   ],
+   "answer": "You will need to use a lock-pick to open the second door in the thieves house. They're very careful with the key."
+  },
+  {
+   "area": "LIPOT",
+   "npcTemplate": null,
+   "keywords": [
+    "what potion",
+    "tell about life potion",
+    "tell about potion life"
+   ],
+   "answer": "The Potion of Life is a powerful restorative potion. It is said to be quite powerful."
+  },
+  {
+   "area": "LIPOT",
+   "npcTemplate": null,
+   "keywords": [
+    "where life potion",
+    "where potion life"
+   ],
+   "answer": "I don't think you can find the potion anywhere. You may need to mix one yourself."
+  },
+  {
+   "area": "LIPOT",
+   "npcTemplate": null,
+   "keywords": [
+    "why want dagger"
+   ],
+   "answer": "I am very ill, {name}. The Potion of Life may be the only cure."
+  },
+  {
+   "area": "LIPOT",
+   "npcTemplate": null,
+   "keywords": [
+    "how make potion",
+    "how mix potion",
+    "how get potion"
+   ],
+   "answer": "You'll need a flask and five different flowers. There's an order you need to mix them, but I'm not sure myself."
+  },
+  {
+   "area": "HEDGE",
+   "npcTemplate": null,
+   "keywords": [
+    "danger hedge maze",
+    "tell hedge maze",
+    "who hedge maze"
+   ],
+   "answer": "The hedge maze is home to a few nasty creepers. They're big insects with pincers."
+  },
+  {
+   "area": "HEDGE",
+   "npcTemplate": null,
+   "keywords": [
+    "what shield",
+    "what buckler",
+    "tell about shield",
+    "tell about buckler"
+   ],
+   "answer": "It's a small buckler made of oak wood. It's light weight and easy to use."
+  },
+  {
+   "area": "HEDGE",
+   "npcTemplate": null,
+   "keywords": [
+    "where hedge maze"
+   ],
+   "answer": "The hedge maze is just next door, between Second Street and Shore Crescent. It's that big wall of bushes."
+  },
+  {
+   "area": "HEDGE",
+   "npcTemplate": null,
+   "keywords": [
+    "why want shield",
+    "why want buckler"
+   ],
+   "answer": "I made it myself a while back, but I lost it in the maze. It was clumsy of me."
+  },
+  {
+   "area": "MMAZE",
+   "npcTemplate": null,
+   "keywords": [
+    "danger magic maze",
+    "tell magic maze",
+    "tell about jane",
+    "who magic maze",
+    "who jane"
+   ],
+   "answer": "The sorceress Jane is a powerful witch. She seeks to be more powerful, and lures unsuspecting adventurers to their doom."
+  },
+  {
+   "area": "MMAZE",
+   "npcTemplate": null,
+   "keywords": [
+    "what staff",
+    "what weapon",
+    "tell about staff",
+    "tell about weapon"
+   ],
+   "answer": "The weapon Jane is making, her 'Obliterator' she calls it, is a powerful sceptre. It enhances the Blast spell."
+  },
+  {
+   "area": "MMAZE",
+   "npcTemplate": null,
+   "keywords": [
+    "where magic maze"
+   ],
+   "answer": "The Magic Maze is across the road, at the east end of Shore Crescent. It's up against the lake shore."
+  },
+  {
+   "area": "MMAZE",
+   "npcTemplate": null,
+   "keywords": [
+    "why want staff",
+    "why want weapon"
+   ],
+   "answer": "I want to stop Jane from hurting any more people. Take that weapon away from her by force!"
+  },
+  {
+   "area": "MMAZE",
+   "npcTemplate": null,
+   "keywords": [
+    "how navigate maze",
+    "how finish maze"
+   ],
+   "answer": "Jane hires other witches to help from time to time. They may have a way to navigate the maze on them."
+  },
+  {
+   "area": "WOODS",
+   "npcTemplate": null,
+   "keywords": [
+    "danger wailing woods",
+    "tell wailing woods",
+    "who wailing woods",
+    "what bandit"
+   ],
+   "answer": "There have been bandit sightings in these woods, lead by their leader Argha. Be careful not to walk into an ambush."
+  },
+  {
+   "area": "WOODS",
+   "npcTemplate": null,
+   "keywords": [
+    "tell argha",
+    "who argha"
+   ],
+   "answer": "The bandit leader Argha has evaded capture for a long time. The Guard Captain in Aston has a reward for proof of his defeat."
+  },
+  {
+   "area": "WOODS",
+   "npcTemplate": null,
+   "keywords": [
+    "what proof",
+    "how prove"
+   ],
+   "answer": "If not the body, Argha has a personally crafted knife like no other. Giving that to the Guard Captain would do."
+  },
+  {
+   "area": "WOODS",
+   "npcTemplate": null,
+   "keywords": [
+    "where aston"
+   ],
+   "answer": "You can find Aston to the north east. It is home to the great Temple of Skua, and is the center of the world."
+  },
+  {
+   "area": "WOODS",
+   "npcTemplate": null,
+   "keywords": [
+    "why want argha"
+   ],
+   "answer": "Argha's inflience is the reason why there are so many thieves and outlaws lately. They emulate him and want fame and fortune."
+  },
+  {
+   "area": "WOODS",
+   "npcTemplate": null,
+   "keywords": [
+    "how get aston"
+   ],
+   "answer": "If you wish to visit Aston, travel straight east. The woods curve northward, after which you'll see Aston on the horizon."
+  },
+  {
+   "area": "ARGHA",
+   "npcTemplate": null,
+   "keywords": [
+    "danger bandit",
+    "tell bandit"
+   ],
+   "answer": "The bandits in the Weeping Woods have been terrorizing and looting travellers. I'm surprised you hadn't encountered them!"
+  },
+  {
+   "area": "ARGHA",
+   "npcTemplate": null,
+   "keywords": [
+    "who argha"
+   ],
+   "answer": "The bandit leader Argha has evaded capture for a long time. I want him dead or alive."
+  },
+  {
+   "area": "ARGHA",
+   "npcTemplate": null,
+   "keywords": [
+    "what reward",
+    "tell about reward"
+   ],
+   "answer": "The reward for Argha's capture is 500 Gold. Proof of his death will yield 100 Gold."
+  },
+  {
+   "area": "ARGHA",
+   "npcTemplate": null,
+   "keywords": [
+    "where argha",
+    "where bandit"
+   ],
+   "answer": "Argha and his bandits can be found south, in the Weeping Woods. Somewhere between here and Lynbore, surely."
+  },
+  {
+   "area": "ARGHA",
+   "npcTemplate": null,
+   "keywords": [
+    "why want argha",
+    "why kill argha"
+   ],
+   "answer": "Argha has stolen from and killed many travellers and merchants. There is a lot of blood on his hands."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where temple skua"
+   ],
+   "answer": "The Temple of Skua is located on Temple Street, to the east of Merchant's Way."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where temple purple"
+   ],
+   "answer": "The Temple of The Purple One is located on Temple Street, to the west of Merchant's Way."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where bank"
+   ],
+   "answer": "There are two banks in Aston. Both can be found on Merchant's Way."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where shop",
+    "where buy",
+    "where sell"
+   ],
+   "answer": "The Merchant's Square and other shops can be found between Merchant's Way and Marble Lane."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where temple street"
+   ],
+   "answer": "Temple Street is in the northern part of Aston. It reaches from the far east to the far west."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where south end"
+   ],
+   "answer": "The South End can be found at the southmost part of Aston."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where rose street"
+   ],
+   "answer": "Rose Street can be found on the east side of Aston."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where marble lane"
+   ],
+   "answer": "Marble Lane can be found in the middle of Aston."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where merchant way"
+   ],
+   "answer": "Merchant's Way can be found in the middle of Aston. It extends between the north and southmost ends."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where bulwark avenue"
+   ],
+   "answer": "Bulwark Avenue can be found on the westmost end of Aston. It follows along the entire eastern wall."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where guard house"
+   ],
+   "answer": "The Guard House in Aston can be found at the southern entrance to Aston."
+  },
+  {
+   "area": "ASTON",
+   "npcTemplate": null,
+   "keywords": [
+    "where what lynbore"
+   ],
+   "answer": "This city is named Aston, the capital of Astonia."
+  },
+  {
+   "area": "ARACH",
+   "npcTemplate": null,
+   "keywords": [
+    "danger aston park",
+    "tell aston park",
+    "who aston park"
+   ],
+   "answer": "There have been sightings of large spiders in the park. Please be cautious!"
+  },
+  {
+   "area": "ARACH",
+   "npcTemplate": null,
+   "keywords": [
+    "what flower",
+    "tell about flower"
+   ],
+   "answer": "It is a small yellow tulip. It is different from other flowers."
+  },
+  {
+   "area": "ARACH",
+   "npcTemplate": null,
+   "keywords": [
+    "where aston park"
+   ],
+   "answer": "Aston Park is just behind my house, south of here. You may find the tulip underground there."
+  },
+  {
+   "area": "ARACH",
+   "npcTemplate": null,
+   "keywords": [
+    "why want flower"
+   ],
+   "answer": "I'm hoping to further my research into making potions."
+  },
+  {
+   "area": "MANSION",
+   "npcTemplate": null,
+   "keywords": [
+    "danger butler mansion",
+    "tell butler mansion",
+    "who butler mansion"
+   ],
+   "answer": "Be careful of the templar guards, and especially careful of the Butler!"
+  },
+  {
+   "area": "MANSION",
+   "npcTemplate": null,
+   "keywords": [
+    "what kite shield",
+    "tell about kite shield"
+   ],
+   "answer": "It is a kite shield made of ruby. It is a lovely shade of red."
+  },
+  {
+   "area": "MANSION",
+   "npcTemplate": null,
+   "keywords": [
+    "where butler mansion"
+   ],
+   "answer": "The mansion can be found behind my house, on Rose Street."
+  },
+  {
+   "area": "MANSION",
+   "npcTemplate": null,
+   "keywords": [
+    "why want kite shield"
+   ],
+   "answer": "The challenge and excitement, my friend!"
+  },
+  {
+   "area": "BELL",
+   "npcTemplate": null,
+   "keywords": [
+    "danger bell house",
+    "tell bell house",
+    "who bell house"
+   ],
+   "answer": "The Butcher and his victims haunt the Bell House. Be very careful!"
+  },
+  {
+   "area": "BELL",
+   "npcTemplate": null,
+   "keywords": [
+    "what weapon",
+    "tell about weapon"
+   ],
+   "answer": "The Butcher's weapon is a foul axe, originally for carving meat."
+  },
+  {
+   "area": "BELL",
+   "npcTemplate": null,
+   "keywords": [
+    "where bell house"
+   ],
+   "answer": "You can find the Bell House behind my house. There is a path outside which leads there."
+  },
+  {
+   "area": "BELL",
+   "npcTemplate": null,
+   "keywords": [
+    "why want weapon"
+   ],
+   "answer": "The Butcher was once a serial killer and has harmed many people. I want to put a stop to it."
+  },
+  {
+   "area": "WEBBED",
+   "npcTemplate": null,
+   "keywords": [
+    "danger webbed bush",
+    "tell webbed bush",
+    "who webbed bush"
+   ],
+   "answer": "The bush is filled with Tarantulas... Their poison is quite lethal..."
+  },
+  {
+   "area": "WEBBED",
+   "npcTemplate": null,
+   "keywords": [
+    "what spider fang",
+    "tell about spider fang"
+   ],
+   "answer": "There's a big spider... It's fang is big enough to use as a weapon..."
+  },
+  {
+   "area": "WEBBED",
+   "npcTemplate": null,
+   "keywords": [
+    "where webbed bush"
+   ],
+   "answer": "The webbed bush... It's in the southeast corner of the Strange Forest... Straight south from the entrance..."
+  },
+  {
+   "area": "WEBBED",
+   "npcTemplate": null,
+   "keywords": [
+    "why want spider fang"
+   ],
+   "answer": "I want to... Make an antidote for the poison... I want to help heal people..."
+  },
+  {
+   "area": "MINE2",
+   "npcTemplate": null,
+   "keywords": [
+    "danger mine",
+    "tell mine",
+    "who mine"
+   ],
+   "answer": "There are strong golems in the mines below the ground. They fight bare handed and hit quite hard."
+  },
+  {
+   "area": "MINE2",
+   "npcTemplate": null,
+   "keywords": [
+    "what potion",
+    "tell about potion"
+   ],
+   "answer": "A Potion of Golem, some call it. Drinking it is said to turn you into one temporarily."
+  },
+  {
+   "area": "MINE2",
+   "npcTemplate": null,
+   "keywords": [
+    "where mine"
+   ],
+   "answer": "The Aston Mines are north of here, at the end of Merchant's Way. A ladder goes down to the lower floors."
+  },
+  {
+   "area": "MINE2",
+   "npcTemplate": null,
+   "keywords": [
+    "why want potion"
+   ],
+   "answer": "Why indeed... It is a very powerful potion, no doubt. I wish to see how strong, ha-ha!"
+  },
+  {
+   "area": "PENITN",
+   "npcTemplate": null,
+   "keywords": [
+    "danger aston jail",
+    "tell aston jail",
+    "who aston jail"
+   ],
+   "answer": "Prisoners, Templars and Harakim... Together they may be formidible foes. The Warden himself? The strongest."
+  },
+  {
+   "area": "PENITN",
+   "npcTemplate": null,
+   "keywords": [
+    "what evidence",
+    "tell about evidence"
+   ],
+   "answer": "I'm looking for evidence, perhaps a note of some sort. A reason for his behavior."
+  },
+  {
+   "area": "PENITN",
+   "npcTemplate": null,
+   "keywords": [
+    "where aston jail"
+   ],
+   "answer": "Here in the prison. His office is to the south-west, but it is locked. You may need to head east first."
+  },
+  {
+   "area": "PENITN",
+   "npcTemplate": null,
+   "keywords": [
+    "why want evidence"
+   ],
+   "answer": "Well, clearly it's unwise to let inmates and traitors take over a prison."
+  },
+  {
+   "area": "GROLMLB",
+   "npcTemplate": null,
+   "keywords": [
+    "danger grolm lab",
+    "tell grolm lab",
+    "who grolm lab"
+   ],
+   "answer": "The grolms in the pentagram quest can get quite strong, but the grolms in the laboratory are even stronger."
+  },
+  {
+   "area": "GROLMLB",
+   "npcTemplate": null,
+   "keywords": [
+    "what ruby axe",
+    "what weapon",
+    "tell about ruby axe",
+    "tell about weapon"
+   ],
+   "answer": "An axe made of Ruby. Grolm aren't very smart, but they've been experimenting with different weapon materials."
+  },
+  {
+   "area": "GROLMLB",
+   "npcTemplate": null,
+   "keywords": [
+    "where grolm lab"
+   ],
+   "answer": "Deep in the Aston Mines, there is an entrance to the Pentagram Quest. Deeper still, you'll find the Laboratory."
+  },
+  {
+   "area": "GROLMLB",
+   "npcTemplate": null,
+   "keywords": [
+    "why want ruby axe",
+    "why want weapon"
+   ],
+   "answer": "I would like to test this research myself and see just how intelligent the Grolms have or have not become."
+  },
+  {
+   "area": "HERMIT",
+   "npcTemplate": null,
+   "keywords": [
+    "danger mad hermit",
+    "tell mad hermit",
+    "who mad hermit"
+   ],
+   "answer": "The mad hermit has been alone with his thoughts for many years, but he is a powerful magician."
+  },
+  {
+   "area": "HERMIT",
+   "npcTemplate": null,
+   "keywords": [
+    "what flower",
+    "tell about flower"
+   ],
+   "answer": "A Pink Orchid. It is quite striking and different than other flowers."
+  },
+  {
+   "area": "HERMIT",
+   "npcTemplate": null,
+   "keywords": [
+    "where mad hermit"
+   ],
+   "answer": "In the southern part of the Strange Forest, you may come across a fenced house. It is there."
+  },
+  {
+   "area": "HERMIT",
+   "npcTemplate": null,
+   "keywords": [
+    "why want flower"
+   ],
+   "answer": "I am an alchemist, you see. I want to progress my studies."
+  },
+  {
+   "area": "LAKEBED",
+   "npcTemplate": null,
+   "keywords": [
+    "danger lavender lake",
+    "tell lavender lake",
+    "who lavender lake"
+   ],
+   "answer": "Powerful aquatic grolms called Seagrels can be found in the lake. Be careful not to drown!"
+  },
+  {
+   "area": "LAKEBED",
+   "npcTemplate": null,
+   "keywords": [
+    "what weapon",
+    "tell about weapon"
+   ],
+   "answer": "A glittering cleaver... It is a unique axe that is more comfortable when used in one's off-hand."
+  },
+  {
+   "area": "LAKEBED",
+   "npcTemplate": null,
+   "keywords": [
+    "where lavender lake"
+   ],
+   "answer": "In the southern part of the Strange Forest, there is a large lake. There should be a way underneath it."
+  },
+  {
+   "area": "LAKEBED",
+   "npcTemplate": null,
+   "keywords": [
+    "why want weapon"
+   ],
+   "answer": "It is quite an odd weapon, and I'd like to add it to my collection."
+  },
+  {
+   "area": "SEWER1",
+   "npcTemplate": null,
+   "keywords": [
+    "danger underground",
+    "tell underground",
+    "who underground"
+   ],
+   "answer": "Humans with rat heads... Ratlings live below the city in the underground. They see quite well in the dark!"
+  },
+  {
+   "area": "SEWER1",
+   "npcTemplate": null,
+   "keywords": [
+    "what ratling eye",
+    "tell about ratling eye"
+   ],
+   "answer": "I need ratling eyes to create a powerful stimulant. To better organize them, check Damor's shop for a red collector."
+  },
+  {
+   "area": "SEWER1",
+   "npcTemplate": null,
+   "keywords": [
+    "where underground"
+   ],
+   "answer": "There are many holes around town which may lead to the underground. There is one behind my house, in fact!"
+  },
+  {
+   "area": "SEWER1",
+   "npcTemplate": null,
+   "keywords": [
+    "why want ratling eye"
+   ],
+   "answer": "The potion I create will be very powerful. I will be able to create two potions, and give you one as payment."
+  },
+  {
+   "area": "SEWER2",
+   "npcTemplate": null,
+   "keywords": [
+    "danger underground",
+    "tell underground",
+    "who underground"
+   ],
+   "answer": "Scaley humanoids with rat-like heads... Greenlings live in massive swarms deep below the city, deeper than ratlings."
+  },
+  {
+   "area": "SEWER2",
+   "npcTemplate": null,
+   "keywords": [
+    "what greenling eye",
+    "tell about greenling eye"
+   ],
+   "answer": "I need greenling eyes to create a powerful drug. To keep them organized, check Damor's magic shop for a green collector."
+  },
+  {
+   "area": "SEWER2",
+   "npcTemplate": null,
+   "keywords": [
+    "where underground"
+   ],
+   "answer": "There is one entrance I know of, below the Temple of the Purple One. It casts an eerie green glow."
+  },
+  {
+   "area": "SEWER2",
+   "npcTemplate": null,
+   "keywords": [
+    "why want greenling eye"
+   ],
+   "answer": "The potion I create will be very powerful. I will be able to create two potions, and give you one as payment."
+  },
+  {
+   "area": "GARG",
+   "npcTemplate": null,
+   "keywords": [
+    "danger gargoyle nest",
+    "tell gargoyle nest",
+    "who gargoyle nest"
+   ],
+   "answer": "Gargoyles - striking red figures with glowing wings. They wield longswords made of hardened magma."
+  },
+  {
+   "area": "GARG",
+   "npcTemplate": null,
+   "keywords": [
+    "what fire egg",
+    "tell about fire egg"
+   ],
+   "answer": "I heard the gargoyles are quite protective of eggs made of living fire. Perhaps it is kept in the deepest reach of their nest."
+  },
+  {
+   "area": "GARG",
+   "npcTemplate": null,
+   "keywords": [
+    "where gargoyle nest"
+   ],
+   "answer": "The Gargoyle Nest can be found in the Strange Forest, north of the river which splits the northern half."
+  },
+  {
+   "area": "GARG",
+   "npcTemplate": null,
+   "keywords": [
+    "why want fire egg"
+   ],
+   "answer": "I would use it to make a powerful Fire Cloak, providing strong defenses. It is prone to burning itself away, however."
+  },
+  {
+   "area": "CANYON",
+   "npcTemplate": null,
+   "keywords": [
+    "danger canyon",
+    "tell canyon",
+    "who canyon"
+   ],
+   "answer": "There are many bandits who have taken residence in the canyon. They're tougher than the ones in the woods."
+  },
+  {
+   "area": "CANYON",
+   "npcTemplate": null,
+   "keywords": [
+    "what shield",
+    "tell about shield"
+   ],
+   "answer": "The Templar Heater Shield is a strong shield, well, made for Templars. It is hardier than most other shields."
+  },
+  {
+   "area": "CANYON",
+   "npcTemplate": null,
+   "keywords": [
+    "where canyon"
+   ],
+   "answer": "The canyon is tough to reach on foot, but some say there's a tunnel leading there underground. It's to the South."
+  },
+  {
+   "area": "CANYON",
+   "npcTemplate": null,
+   "keywords": [
+    "why want shield"
+   ],
+   "answer": "The shield is very rare and only a few were made years ago. I want to add it to my collection."
+  },
+  {
+   "area": "PASS",
+   "npcTemplate": null,
+   "keywords": [
+    "danger jagged pass",
+    "tell jagged pass",
+    "who jagged pass"
+   ],
+   "answer": "More bandits, they say. Some stronger than others."
+  },
+  {
+   "area": "PASS",
+   "npcTemplate": null,
+   "keywords": [
+    "what helmet",
+    "tell about helmet"
+   ],
+   "answer": "A golden helmet adorned with a large sapphire. Must I repeat myself?"
+  },
+  {
+   "area": "PASS",
+   "npcTemplate": null,
+   "keywords": [
+    "where jagged pass"
+   ],
+   "answer": "It is found to the south-east of the forgotten canyon. The canyon can be found through a tunnel in the underground."
+  },
+  {
+   "area": "PASS",
+   "npcTemplate": null,
+   "keywords": [
+    "why want helmet"
+   ],
+   "answer": "It was a gift from my late father many years ago. The bandits stole it from me, and I'd like it back if you must know."
+  },
+  {
+   "area": "ARCHIVE",
+   "npcTemplate": null,
+   "keywords": [
+    "danger abandoned archive",
+    "tell abandoned archive",
+    "who abandoned archive"
+   ],
+   "answer": "Terrible spectres took refuge in that old archive. Some say they're the reason it was abandoned..."
+  },
+  {
+   "area": "ARCHIVE",
+   "npcTemplate": null,
+   "keywords": [
+    "what book",
+    "tell about book"
+   ],
+   "answer": "It's a rare book, the traveller's guide. It contains the records of the many wonders of the world."
+  },
+  {
+   "area": "ARCHIVE",
+   "npcTemplate": null,
+   "keywords": [
+    "where abandoned archive"
+   ],
+   "answer": "The archives are south-west of the forgotten canyon. The canyon can be found through a tunnel in the underground."
+  },
+  {
+   "area": "ARCHIVE",
+   "npcTemplate": null,
+   "keywords": [
+    "why want book"
+   ],
+   "answer": "Well, I'm a writer you see. I'd like some new ideas for writing, and the book would help me greatly."
+  },
+  {
+   "area": "MINE3",
+   "npcTemplate": null,
+   "keywords": [
+    "danger mine",
+    "tell mine",
+    "who mine"
+   ],
+   "answer": "In the lowest floor of the mines, you may find gargoyles made of living magma. They can be quite the handful."
+  },
+  {
+   "area": "MINE3",
+   "npcTemplate": null,
+   "keywords": [
+    "what statue",
+    "tell about statue"
+   ],
+   "answer": "It is a small statuette of a miniature gargoyle. Some say you can use it to enthrall a life-size gargoyle of your own."
+  },
+  {
+   "area": "MINE3",
+   "npcTemplate": null,
+   "keywords": [
+    "where mine"
+   ],
+   "answer": "The mines can be found north of here, at the end of Merchant's Way. Twice down the ladder you'll find the lowest floor."
+  },
+  {
+   "area": "MINE3",
+   "npcTemplate": null,
+   "keywords": [
+    "why want statue"
+   ],
+   "answer": "I'm something of a... collector of sorts. No need for further details than that."
+  },
+  {
+   "area": "SWAMP",
+   "npcTemplate": null,
+   "keywords": [
+    "danger south swamp",
+    "tell south swamp",
+    "who south swamp"
+   ],
+   "answer": "Dreadful Swamp Lizards live in the sothern swamp. Some say they are quite intelligent."
+  },
+  {
+   "area": "SWAMP",
+   "npcTemplate": null,
+   "keywords": [
+    "what rattan bo",
+    "tell about rattan bo",
+    "what staff",
+    "tell about staff"
+   ],
+   "answer": "The Rattan Bo, is-- well, it's a polished staff made of a special wood. Quite good for hitting things."
+  },
+  {
+   "area": "SWAMP",
+   "npcTemplate": null,
+   "keywords": [
+    "where south swamp"
+   ],
+   "answer": "The Southern Swamp can be found in the south-west corner of the Strange Forest. It's a long journey."
+  },
+  {
+   "area": "SWAMP",
+   "npcTemplate": null,
+   "keywords": [
+    "why want rattan bo",
+    "why want staff"
+   ],
+   "answer": "Why shouldn't I want something a different species crafted? It's quite facinating."
+  },
+  {
+   "area": "MOUNT",
+   "npcTemplate": null,
+   "keywords": [
+    "danger north mountain",
+    "tell north mountain",
+    "who north mountain"
+   ],
+   "answer": "Some say that a tribe of Vikings have taken refuge in the mountains. They must be very strong to live there."
+  },
+  {
+   "area": "MOUNT",
+   "npcTemplate": null,
+   "keywords": [
+    "what amulet",
+    "tell about amulet"
+   ],
+   "answer": "An amulet in the shape of a star. It is quite powerful."
+  },
+  {
+   "area": "MOUNT",
+   "npcTemplate": null,
+   "keywords": [
+    "where north mountain"
+   ],
+   "answer": "The Northern Mountains can be found in the north-west corner of the Strange Forest."
+  },
+  {
+   "area": "MOUNT",
+   "npcTemplate": null,
+   "keywords": [
+    "why want amulet"
+   ],
+   "answer": "To some, the Star Amulet is a symbol of passion and victory. A fitting request for a fitting reward."
+  },
+  {
+   "area": "DIAMOND",
+   "npcTemplate": null,
+   "keywords": [
+    "danger mine",
+    "tell mine",
+    "who mine"
+   ],
+   "answer": "I'd be careful of Gargoyles in the mines, if I were you. They're a scary lot."
+  },
+  {
+   "area": "DIAMOND",
+   "npcTemplate": null,
+   "keywords": [
+    "what diamond ring",
+    "tell about diamond ring"
+   ],
+   "answer": "Exactly as it sounds, a Golden Ring adorned with a Huge Diamond. Both materials are quite hard to come by."
+  },
+  {
+   "area": "DIAMOND",
+   "npcTemplate": null,
+   "keywords": [
+    "where mine"
+   ],
+   "answer": "The mines are north of Merchant's Way. A ladder goes down to the lower floors."
+  },
+  {
+   "area": "DIAMOND",
+   "npcTemplate": null,
+   "keywords": [
+    "why want diamond ring"
+   ],
+   "answer": "It is a gift for my fiance, my future bride to be."
+  },
+  {
+   "area": "HERBS",
+   "npcTemplate": null,
+   "keywords": [
+    "danger underground",
+    "tell underground",
+    "who underground"
+   ],
+   "answer": "Greenlings, mutated ratlings of sorts, live in the Underground. They're quite grotesque."
+  },
+  {
+   "area": "HERBS",
+   "npcTemplate": null,
+   "keywords": [
+    "what green plant",
+    "tell about green plant"
+   ],
+   "answer": "The green plants amidst the greenlings, I suspect are the cause of their mutation."
+  },
+  {
+   "area": "HERBS",
+   "npcTemplate": null,
+   "keywords": [
+    "where underground"
+   ],
+   "answer": "The plants can be found deep underground amongst the greenlings. I suspect there may be various types of them."
+  },
+  {
+   "area": "HERBS",
+   "npcTemplate": null,
+   "keywords": [
+    "why want green plant"
+   ],
+   "answer": "I am researching precicely what greenlings are, and if there's a way to weaken their brood."
+  },
+  {
+   "area": "TARGE",
+   "npcTemplate": null,
+   "keywords": [
+    "danger gargoyle nest",
+    "tell gargoyle nest",
+    "who gargoyle nest"
+   ],
+   "answer": "Aye, gargoyles, a deadly sort. Dey get stronger ta deeper ye go."
+  },
+  {
+   "area": "TARGE",
+   "npcTemplate": null,
+   "keywords": [
+    "what shield",
+    "tell about shield"
+   ],
+   "answer": "It's un ancient shield passed down through ta royal family. How it ended up thar is anyone's guess."
+  },
+  {
+   "area": "TARGE",
+   "npcTemplate": null,
+   "keywords": [
+    "where gargoyle nest"
+   ],
+   "answer": "Te Gargoyle's Nest is to te north of te Strange Forest. Ye might see a wall o' reddened dirt. It's thar."
+  },
+  {
+   "area": "TARGE",
+   "npcTemplate": null,
+   "keywords": [
+    "why want shield"
+   ],
+   "answer": "I be a craftsman by trade, an' ayed like to learn a ting or two from te crafters o' old."
+  },
+  {
+   "area": "SEWER3",
+   "npcTemplate": null,
+   "keywords": [
+    "danger underground",
+    "tell underground",
+    "who underground"
+   ],
+   "answer": "Ugly aquatic rats... Soglings live deep underground... Very, very deep..."
+  },
+  {
+   "area": "SEWER3",
+   "npcTemplate": null,
+   "keywords": [
+    "what sogling eye",
+    "tell about sogling eye"
+   ],
+   "answer": "Sogling eyes can make an ultra strong drug... Damor's magic shop has a collector..."
+  },
+  {
+   "area": "SEWER3",
+   "npcTemplate": null,
+   "keywords": [
+    "where underground"
+   ],
+   "answer": "Somewhere... um... in the first part of the greenling's den..."
+  },
+  {
+   "area": "SEWER3",
+   "npcTemplate": null,
+   "keywords": [
+    "why want sogling eye"
+   ],
+   "answer": "The potion will be very powerful... I can make two, and give you one..."
+  },
+  {
+   "area": "STHOLD",
+   "npcTemplate": 372,
+   "keywords": [
+    "need help stronghold",
+    "help"
+   ],
+   "answer": "Every few hours a horde of monsters from the stronghold attacks our outposts and gates in the Strange Forest. If you could help PROTECT these places - or enter the STRONGHOLD to stop the monsters - we would REWARD you."
+  },
+  {
+   "area": "STHOLD",
+   "npcTemplate": 372,
+   "keywords": [
+    "protect outpost gate city"
+   ],
+   "answer": "Wait near one of the three gates, or the outposts beyond, until the guards shout alert. Then, help them in the fight. They will report your success as POINTS, and you can collect a REWARD here afterward."
+  },
+  {
+   "area": "STHOLD",
+   "npcTemplate": 372,
+   "keywords": [
+    "reward protect"
+   ],
+   "answer": "Depending on your success in fending off the monsters, you can purchase money, potions, experience, or other items. Ask about your POINTS for more information."
+  },
+  {
+   "area": "STHOLD",
+   "npcTemplate": 372,
+   "keywords": [
+    "points"
+   ],
+   "answer": "You have {number} points. To spend your points, take a look at my inventory."
+  },
+  {
+   "area": "STHOLD",
+   "npcTemplate": 372,
+   "keywords": [
+    "enter black stronghold",
+    "stronghold"
+   ],
+   "answer": "The monsters come from various parts of the Black Stronghold from the NORTH, CENTER, and SOUTH. As far as we know, this magic uses black candles. If you could bring us these black candles, we will REWARD you further."
+  },
+  {
+   "area": "STHOLD",
+   "npcTemplate": 372,
+   "keywords": [
+    "north outpost gate"
+   ],
+   "answer": "The north gate is the closest to Aston, and fortunately our reports indicate these monsters are weakest. If you are unsure of yourself, this would be a good place to start assisting us."
+  },
+  {
+   "area": "STHOLD",
+   "npcTemplate": 372,
+   "keywords": [
+    "center outpost gate"
+   ],
+   "answer": "The center gate leads into the Black Stronghold proper, and our reports indicate these monsters are of middling power. If you wish to enter the Black Stronghold, this is where you can approach."
+  },
+  {
+   "area": "STHOLD",
+   "npcTemplate": 372,
+   "keywords": [
+    "south outpost gate"
+   ],
+   "answer": "The south gate is the farthest from Aston, but our reports indicate these monsters are extremely strong. You should avoid approach, but if you assist us here you will be greatly REWARDed."
+  },
+  {
+   "area": "CASINO",
+   "npcTemplate": 1313,
+   "keywords": [
+    "play"
+   ],
+   "answer": "We offer HIGHROLLER, SNAKEEYES and BLACKJACK. Most days each game costs 10 tokens to play. During new moons each costs 30 tokens, and during full moons each costs 40."
+  },
+  {
+   "area": "CASINO",
+   "npcTemplate": null,
+   "keywords": [
+    "help"
+   ],
+   "answer": "The room on the left offers various GAMES to spend your TOKENS. The room on the right offers PRIZES you can trade TOKENS for."
+  },
+  {
+   "area": "CASINO",
+   "npcTemplate": null,
+   "keywords": [
+    "what games"
+   ],
+   "answer": "We offer HIGHROLLER, SNAKEEYES and BLACKJACK. Most days each game costs 10 tokens to play. During new moons each costs 30 tokens, and during full moons each costs 40."
+  },
+  {
+   "area": "CASINO",
+   "npcTemplate": null,
+   "keywords": [
+    "what prizes"
+   ],
+   "answer": "Roger offers items you can gamble for, while Jessica offers static items with no risk. All prizes must be purchased using TOKENS."
+  },
+  {
+   "area": "CASINO",
+   "npcTemplate": null,
+   "keywords": [
+    "what highroller",
+    "what high roller"
+   ],
+   "answer": "HIGHROLLER is a game of chance using dice. You guess if the next roll will be HIGHer or LOWer than the previous one. Each successful guess ups the ante until you lose or PAYOUT."
+  },
+  {
+   "area": "CASINO",
+   "npcTemplate": null,
+   "keywords": [
+    "what snakeeyes",
+    "what snake eyes"
+   ],
+   "answer": "SNAKEEYES is a numbers game using dice. Each ROLL you make adds to your score, but rolling a 1 ends your turn with no score, and rolling two 1's sets your score to 0. First to 100 points wins."
+  },
+  {
+   "area": "CASINO",
+   "npcTemplate": null,
+   "keywords": [
+    "what blackjack",
+    "what black jack"
+   ],
+   "answer": "BLACKJACK is a card game where the player and dealer try to reach a high score without going over 21. You may HIT or STAND each turn. Face cards (JQK) are worth 10, and Aces (A) are worth 11 or 1."
+  },
+  {
+   "area": "CASINO",
+   "npcTemplate": null,
+   "keywords": [
+    "play"
+   ],
+   "answer": "Speak to Yugi if you would like to PLAY something."
+  },
+  {
+   "area": "OSIRIS",
+   "npcTemplate": null,
+   "keywords": [
+    "what contract"
+   ],
+   "answer": "Present me with a contract and I will present you with a challenge. Are you up to the task?"
+  },
+  {
+   "area": "OSIRIS",
+   "npcTemplate": null,
+   "keywords": [
+    "yes"
+   ],
+   "answer": "Excellent! My contractor may be able to help get you started. For a price, of course."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 29,
+   "keywords": [
+    "who skua"
+   ],
+   "answer": "Skua is the god of peace and order. With his divine power he created the sun so that we may live in warmth and light."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 29,
+   "keywords": [
+    "who ankh"
+   ],
+   "answer": "Ankh is the goddess of magic. With her divine power she created the moon, so that we may tell time and receive blessings each month."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 29,
+   "keywords": [
+    "who ishtar"
+   ],
+   "answer": "Ishtar is the diety of dreams. With their divine power they created the stars so that the night sky might be filled with wonder."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 29,
+   "keywords": [
+    "who gorn"
+   ],
+   "answer": "Gorn is the god of prosperity. With his divine power he created the clouds, so that rain might pour to feed our crops."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 29,
+   "keywords": [
+    "who kwai"
+   ],
+   "answer": "Kwai is the goddess of war. With her divine weapon she tore open the sky, so that we might see the gods in all their splendor."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 29,
+   "keywords": [
+    "who purple one"
+   ],
+   "answer": "The Purple One is the god of chaos and disorder. We dare not speak nor know his true name, lest his divine hatred destroy us all."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1377,
+   "keywords": [
+    "who skua"
+   ],
+   "answer": "Skua is the god of peace and order. With his divine power he created the sun so that we may live in warmth and light."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1377,
+   "keywords": [
+    "who ankh"
+   ],
+   "answer": "Ankh is the goddess of magic. With her divine power she created the moon, so that we may tell time and receive blessings each month."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1377,
+   "keywords": [
+    "who ishtar"
+   ],
+   "answer": "Ishtar is the diety of dreams. With their divine power they created the stars so that the night sky might be filled with wonder."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1377,
+   "keywords": [
+    "who gorn"
+   ],
+   "answer": "Gorn is the god of prosperity. With his divine power he created the clouds, so that rain might pour to feed our crops."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1377,
+   "keywords": [
+    "who kwai"
+   ],
+   "answer": "Kwai is the goddess of war. With her divine weapon she tore open the sky, so that we might see the gods in all their splendor."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1377,
+   "keywords": [
+    "who purple one"
+   ],
+   "answer": "The Purple One is the god of chaos and disorder. We dare not speak nor know his true name, lest his divine hatred destroy us all."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1378,
+   "keywords": [
+    "who skua"
+   ],
+   "answer": "Skua is the god of peace and order. With his divine power he created the sun so that we may live in warmth and light."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1378,
+   "keywords": [
+    "who ankh"
+   ],
+   "answer": "Ankh is the goddess of magic. With her divine power she created the moon, so that we may tell time and receive blessings each month."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1378,
+   "keywords": [
+    "who ishtar"
+   ],
+   "answer": "Ishtar is the diety of dreams. With their divine power they created the stars so that the night sky might be filled with wonder."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1378,
+   "keywords": [
+    "who gorn"
+   ],
+   "answer": "Gorn is the god of prosperity. With his divine power he created the clouds, so that rain might pour to feed our crops."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1378,
+   "keywords": [
+    "who kwai"
+   ],
+   "answer": "Kwai is the goddess of war. With her divine weapon she tore open the sky, so that we might see the gods in all their splendor."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": 1378,
+   "keywords": [
+    "who purple one"
+   ],
+   "answer": "The Purple One is the god of chaos and disorder. We dare not speak nor know his true name, lest his divine hatred destroy us all."
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "who skua"
+   ],
+   "answer": "Skua is the false god of peace and order. He took the sun from our lord Purple One, and hangs it high away from his grasp."
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "who ankh"
+   ],
+   "answer": "Ankh is the false goddess of magic. She took the moon from our lord Purple One, and taunts him with each passing day."
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "who ishtar"
+   ],
+   "answer": "Ishtar is the false diety of dreams. They took the stars from our lord Purple One, and tempts him with their splendor."
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "who gorn"
+   ],
+   "answer": "Gorn is the false god of prosperity. He took the clouds from our lord Purple one, and rains rot and dispair upon us all."
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "who kwai"
+   ],
+   "answer": "Kwai is the false goddess of war. Her weapon cleaved darkness away from our lord Purple one, but he shall strike back through us."
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "who purple one"
+   ],
+   "answer": "The Purple One is the god of all things. With his divine blessing we fight against false gods, so that he may rise once more."
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "what order purple one",
+    "tell order purple one"
+   ],
+   "answer": "Our order, the Cult of the Purple One, does not believes in rules. Join us, and you can do whatever you want."
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "how join order purple one",
+    "what happens join order purple one"
+   ],
+   "answer": "If you join us, you will be able to kill your fellow players. But beware! Others can kill you as well!"
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "yes join want",
+    "yes"
+   ],
+   "answer": "So be it. But you have to pass a test first: Kill me!"
+  },
+  {
+   "area": "PURPLE",
+   "npcTemplate": null,
+   "keywords": [
+    "kill you"
+   ],
+   "answer": "Yes. To join, you have to kill me. Go ahead, you coward!"
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "who skua"
+   ],
+   "answer": "Skua is the god of peace and order. He is said to have created the sun."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "who ankh"
+   ],
+   "answer": "Ankh is the goddess of magic. She is said to have created the moon."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "who ishtar"
+   ],
+   "answer": "Ishtar is the diety of dreams. They are said to have created the stars."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "who gorn"
+   ],
+   "answer": "Gorn is the god of prosperity. He is said to have created the clouds."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "who kwai"
+   ],
+   "answer": "Kwai is the goddess of war. She is said to have created the sky."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "who purple one"
+   ],
+   "answer": "The Purple One is the god of chaos and disorder. He is said to be the inky black void of the night."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There is a single door here, but you may never wish to see it!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There is a single key. It's in my back pocket... But alas, you can't have it here."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "There are no more riddles, I'm afraid. Simply a choice laid bare and simple."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about gate"
+   ],
+   "answer": "Yes, the gate to the east. That blue-ish square with the gold trim. You'll need to leave your posessions behind!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about seyan",
+    "about seyans",
+    "about seyan du",
+    "about seyan dus",
+    "about seyan'du",
+    "about seyan'dus"
+   ],
+   "answer": "The Seyan'du are powerful people who learn every basic skill. You need to start from the beginning if you become one."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about sword"
+   ],
+   "answer": "The Sword of a Seyan'du starts rather plain, but can outclass any other weapon through trial and experience."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about kwai"
+   ],
+   "answer": "Kwai, the goddess of war. She birthed the tribe of Seyan'du long, long ago in her quest to vanquish The Purple One."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about skill"
+   ],
+   "answer": "Each advanced class can learn unique skills that a Seyan'du will never know. Some are quite powerful!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about shrine"
+   ],
+   "answer": "Yes, the gold shrine against the north wall over there. If you wish, present a given potion as the notes say."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about arch templar",
+    "about arch templars",
+    "about archtemplar",
+    "about archtemplars"
+   ],
+   "answer": "Arch Templars will learn how to warcry and dual wield shields, and may eventually learn to hit armies in a single slash."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about skald",
+    "about skalds"
+   ],
+   "answer": "Skalds will learn how to sing arias that reduce exhaustion, and may eventually learn to leap great distances in an instant."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about warrior",
+    "about warriors"
+   ],
+   "answer": "Warriors learn dual wield and several templar skills. They can learn to hit surrounding foes more quickly."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about sorcerer",
+    "about sorcerers"
+   ],
+   "answer": "Sorcerers learn mass-cursing and several harakim skills. They can learn to embolden their debuffs to pierce enemy resistances."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about summoner",
+    "about summoners"
+   ],
+   "answer": "Summoners will gain greater mastery over their companions, and may eventually learn to copy their very shadow to assist them."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "about arch harakim",
+    "about arch harakims",
+    "about archharakim",
+    "about archharakims"
+   ],
+   "answer": "Arch Harakim will learn how to blast armies in a single word, and can learn to cause cascading waves of damage."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are five locked doors, each splitting the ascent into three tribes."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are five keys, held separate and shared by the lords of this mountain."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Hmm, let me think... 'The brute, the fiend, the wisened monster. Apart they are strong, together they are stronger'."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are five locked doors, four of which are simple and one more complex."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are four keys, yet one final object when united will act as the last one."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Hmm, let me think... 'Four fiends filled and felled with folly, seasonal sorcerers seek senseless strength'."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are four locked doors, each a striking color with a matching colored key."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are four keys to match the doors. But you'll find they're scattered in more places than four!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Hmm, let me think... 'A fool falls for a trap. A wise man looks for them'."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are several locked doors, too many to count. Some keys are hidden, others are in plain sight."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are several keys hiding in ridiculous places. The librarians are quite absent-minded!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Yes, this is the Riddle Gorge after all!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There is a single door in this gorge. It can be found at the end of the hall to the south."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There is a single key in this gorge. It is guarded by a pair of cautious gargoyles."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Hmm, let me think... 'Heart made of stone, brain made of kelp; though as deadly as steel, these seafarers are great help'."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There is a single door in this gorge. It can be found at the end of the hall to the north."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There is a single key in this gorge. It is held by an absurdly powerful Undead Lord!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Hmm, let me think... 'Light makes it weep, dark makes it strong; The skeletal staff sings a death-sealing song'."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are two doors in this gorge. They can be found to the west of here."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are two keys in this gorge. Each is held by a person in need of help."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Hmm, let me think... 'The pharoh is guarded by two hollow eyes and an oasis'."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are two doors in this gorge. They are right beside me!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are two keys in this gorge. One is held by a mad knight, the other is held by a mad knight."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "A mage wanders these halls, and perhaps he has the riddles you seek. But beware, he is prone to anger!"
+  },
+  {
+   "area": "LAB_KNIGHT",
+   "npcTemplate": null,
+   "keywords": [
+    "poem first"
+   ],
+   "answer": "Where the sun rises in a clouded sky     A mere touch will reveal where hidden lie       A skull which, when enlighted, will give thee    A brave enemy and a precious key."
+  },
+  {
+   "area": "LAB_KNIGHT",
+   "npcTemplate": null,
+   "keywords": [
+    "poem second",
+    "second",
+    "next",
+    "other"
+   ],
+   "answer": "A dark sky, a large tree                 Weavers work in crimson                         The corner of which guides thee                  To key's holder, the lord's son."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are three doors in this gorge. They are right beside me!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are three keys is in this gorge. Each is held by a different master, each puppeteering their court."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Hmm, let me think... 'Six fool's tool's tools, yet far more than you need'."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There is only one door in this part of the labyrinth. It is down the hall to the south."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There is only one key in this part of the labyrinth. It is guarded by an evil presense."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Some scribbles of a poor grave digger lie here. Some are directions, some are... mis-directions."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are three doors in this gorge. As you can see, they're right beside me!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are three keys in this gorge. Speak with the merchants, they have some quests for you!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "There are no riddles here, but the merchants each seek help!"
+  },
+  {
+   "area": "LAB_LIZARD",
+   "npcTemplate": 400,
+   "keywords": [
+    "where coconut lizard"
+   ],
+   "answer": "The coconut? Well, coconuts grow in trees, you know?"
+  },
+  {
+   "area": "LAB_LIZARD",
+   "npcTemplate": 399,
+   "keywords": [
+    "where potion braveness"
+   ],
+   "answer": "You have to mix the Potion of Superior Braveness from some flower which grow here."
+  },
+  {
+   "area": "LAB_LIZARD",
+   "npcTemplate": 398,
+   "keywords": [
+    "where teeth lizard"
+   ],
+   "answer": "Lizard's Teeth? I'd assume they have them in their mouths."
+  },
+  {
+   "area": "LAB_LIZARD",
+   "npcTemplate": 398,
+   "keywords": [
+    "how teeth necklace"
+   ],
+   "answer": "To create the Lizard's Teeth Necklace, you need a leather string and nine teeth."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "door"
+   ],
+   "answer": "There are three doors in this part of the labyrinth. They are in the south-east corner."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "key"
+   ],
+   "answer": "There are three keys in this part of the labyrinth. One is a weapon, and one is a crown."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "Hmm, let me think... 'Behind the waiting soldier sleeps a key wreathed by flame'."
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "assist me"
+   ],
+   "answer": "I can help with DOORS, KEYS, and RIDDLES. Let me know!"
+  },
+  {
+   "area": "LABYRINTH",
+   "npcTemplate": null,
+   "keywords": [
+    "who are you"
+   ],
+   "answer": "Who am I...? Ah, just a tired old man. Don't you worry about me just yet..."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what hand skill"
+   ],
+   "answer": "The Hand to Hand skill assists with one's ability to hit and parry while unarmed."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what precision skill"
+   ],
+   "answer": "Precision is an advanced skill learned by Skalds. It lets them score critical hits more often."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what dagger skill"
+   ],
+   "answer": "The Dagger skill will help with one's ability to hit and parry while using a dagger."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what sword skill"
+   ],
+   "answer": "The Sword skill helps with one's ability to hit and parry attacks with a sword."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what axe skill"
+   ],
+   "answer": "The Axe skill will help with one's ability to hit and parry when using an axe."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what staff skill"
+   ],
+   "answer": "The Staff skill will assist with hitting and parrying while using a staff."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what twohand skill"
+   ],
+   "answer": "The Two-Handed skill helps with hitting and parrying when using a two-handed weapon."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what zephyr"
+   ],
+   "answer": "Zephyr is an advanced skill learned by Bravers. It creates blades of wind, dealing extra damage with each hit."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what stealth skill"
+   ],
+   "answer": "Stealth is a skill that assists with avoiding fights. With enough stealth, one can appear invisible!"
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what perception skill"
+   ],
+   "answer": "Perception is a skill for seeing and hearing. Some say that with enough investment, one can see in the dark!"
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what metabolism skill"
+   ],
+   "answer": "The Metabolism skill allows one to survive underwater without drowning, and reduces damage taken from vile poisons."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what magic shield"
+   ],
+   "answer": "Magic Shield is a spell learned by Harakims. It provides an added layer of defense that degrades over time."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what economize"
+   ],
+   "answer": "Economize will help you haggle with shopkeepers, and reduces the mana cost of spells."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what repair"
+   ],
+   "answer": "Repair allows one to try to repair their items."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what light"
+   ],
+   "answer": "Light is the most simple spell. It allows one, or their target, to begin glowing."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what recall"
+   ],
+   "answer": "Recall is a spell that allows one to return to a place they call safe, be it a tavern or temple."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what shield skill"
+   ],
+   "answer": "The Shield skill assists with parrying blows when equipped with a shield."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what protect"
+   ],
+   "answer": "Protect is a spell that provides additional armor value to its caster or their target."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what enhance"
+   ],
+   "answer": "Enhance is a spell that provides additional weapon value to its caster or their target."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what slow"
+   ],
+   "answer": "Slow is a spell that, well, slows a caster's target. The target may slowly speed back up over time."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what curse"
+   ],
+   "answer": "Curse is a powerful spell that reduces the stats of a caster's target."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what bless"
+   ],
+   "answer": "Bless is a powerful spell that improves all stats of a caster or their target."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what identify"
+   ],
+   "answer": "Identify is a spell that allows a caster to look at the stats of an item or an individual."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what resistance"
+   ],
+   "answer": "The Resistance skill allows you to avoid being affected by negative ailments like Curse or Slow."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what blast"
+   ],
+   "answer": "Blast is a powerful spell used by Harakims. It inflicts damage on their targets at long range."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what dispel"
+   ],
+   "answer": "Dispel is a defensive spell that allows a caster to remove negative ailments from themself or their target."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what heal"
+   ],
+   "answer": "Heal is a spell that can heal a caster or their target's wounds. Repeated casts have a worse effect, however."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what ghost companion"
+   ],
+   "answer": "Ghost Companion is a powerful spell used by Harakims. It allows them to summon a minion to assist with fighting."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what regenerate"
+   ],
+   "answer": "Regenerate is a skill that allows one to slowly recover their health over time."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what rest"
+   ],
+   "answer": "Rest is a skill that allows one to recover their endurance over time."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what meditate"
+   ],
+   "answer": "Meditate is a skill that allows one to recover their mana over time."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what sense magic"
+   ],
+   "answer": "The Sense Magic skill allows one to be perceptive of items or effects that are magical in nature."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what immunity"
+   ],
+   "answer": "Immunity is a skill learned by Templars. It reduces the effectiveness of negative ailments on them."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what surround hit"
+   ],
+   "answer": "Surround Hit is a skill learned by Templars. It allows them to hit everything around them at once!"
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what warcry"
+   ],
+   "answer": "Warcry is an advanced skill learned by powerful Templar. It frightens and stuns all nearby enemies."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what dual wield skill"
+   ],
+   "answer": "The Dual Wield skill provides additional chance to hit enemies when using an off-handed weapons."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what blind"
+   ],
+   "answer": "Blind is a skill used by Mercenaries. It blinds and debilitates all nearby enemies."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what gear mastery"
+   ],
+   "answer": "Gear Mastery is a skill used by Templars. It gives them up to double the weapon and armor value of their equipment."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what cleave"
+   ],
+   "answer": "Cleave is a powerful skill used by Templars. It allows them to hit their enemies with a powerful blow."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what weaken"
+   ],
+   "answer": "Weaken is a powerful skill used by Templars. It allows them to reduce their enemy's weapon and armor values."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what poison"
+   ],
+   "answer": "Poison is a powerful spell learned by Mercenaries. It inflicts an ailment that eats away at their target's health."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what pulse"
+   ],
+   "answer": "Pulse is an advanced skill learned by powerful Harakim. It grants a repeating burst of area damage."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what proximity"
+   ],
+   "answer": "Proximity is an advanced skill. It grants an increase to the area-of-effect of various other skills."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what companion mastery"
+   ],
+   "answer": "Companion Mastery is an advanced skill learned by Summoners. It makes their companions much stronger than usual."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what shadow copy"
+   ],
+   "answer": "Shadow Copy is an advanced spell learned by Summoners. It lets them summon a copy of themself or their target to fight for them."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what haste"
+   ],
+   "answer": "Haste is an advanced spell. It allows the caster to dramatically speed up their actions."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what taunt"
+   ],
+   "answer": "Taunt is a skill used by Templars. It weakens and enrages their foes."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what leap"
+   ],
+   "answer": "Leap is an advanced skill learned by Warriors. It lets them rapidly injure enemies, leaping between them in the process."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what pact"
+   ],
+   "answer": "Pact is an advanced skill learned by Lycanthrope. It allows them to deal more and take less damage, for a cost."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what templar"
+   ],
+   "answer": "Templars are powerful fighters. They are not very good with spells, but they have learned to adapt without them."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what mercenary"
+   ],
+   "answer": "Mercenaries are adept at both fighting and spellcasting, but do not excel in either."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what harakim"
+   ],
+   "answer": "Harakim are powerful spellcasters. They are not very good at combat, and prefer to act from long range."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what seyandu"
+   ],
+   "answer": "Seyan'du are very powerful and can excel in a large number of things at once."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what arch templar"
+   ],
+   "answer": "Arch-Templar are Templar who have become masters of war. They can cleave the air so hard that it can fell an entire army."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what skald"
+   ],
+   "answer": "Skalds are Templars who attack with agility and valor. They sing haunting arias and can deal crushing critical blows."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what warrior"
+   ],
+   "answer": "Warriors are Merceneries who have preferred melee over spells. They can become very agile and use multiple weapons at once."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what sorcerer"
+   ],
+   "answer": "Sorcerers are Merceneries who have preferred spells over melee. They can cast powerful ailments in a wide area instantaniously."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what summoner"
+   ],
+   "answer": "Summoners are Harakims who have dedicated their arts to their companion. They can summon their shadows to assist with spellcasting."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what arch harakim"
+   ],
+   "answer": "Arch-Harakim are Harakim who have become masterful casters. They know powerful spells and can detonate enemy swarms in an instant."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what braver"
+   ],
+   "answer": "Bravers are foreign to Astonia. They weave blades and spells together in a peculiar fashion."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "what lycanthrope"
+   ],
+   "answer": "Lycanthropes are monsterous abberitions. They are shapeshifters that dabble in blasphemous pacts."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "exit"
+   ],
+   "answer": "Enter the side-room of a tavern to leave the game, {name}."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "bye"
+   ],
+   "answer": "Goodbye, {name}."
+  },
+  {
+   "area": "GENERAL",
+   "npcTemplate": null,
+   "keywords": [
+    "thank you",
+    "thank"
+   ],
+   "answer": "You're welcome, {name}."
+  },
+  {
+   "area": "LAB_RIDDLE1",
+   "npcTemplate": 899,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "If you bring me the right volume of the Book of Wisdom, I will tell you a riddle. To answer the riddle, just say the word the riddle asks for. If you answer correctly, I will bring you to the next stage of your quest."
+  },
+  {
+   "area": "LAB_RIDDLE2",
+   "npcTemplate": 905,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "If you bring me the right volume of the Book of Wisdom, I will tell you a riddle. To answer the riddle, just say the word the riddle asks for. If you answer correctly, I will bring you to the next stage of your quest."
+  },
+  {
+   "area": "LAB_RIDDLE3",
+   "npcTemplate": 911,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "If you bring me the right volume of the Book of Wisdom, I will tell you a riddle. To answer the riddle, just say the word the riddle asks for. If you answer correctly, I will bring you to the next stage of your quest."
+  },
+  {
+   "area": "LAB_RIDDLE4",
+   "npcTemplate": 912,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "If you bring me the right volume of the Book of Wisdom, I will tell you a riddle. To answer the riddle, just say the word the riddle asks for. If you answer correctly, I will bring you to the next stage of your quest."
+  },
+  {
+   "area": "LAB_RIDDLE5",
+   "npcTemplate": 913,
+   "keywords": [
+    "riddle"
+   ],
+   "answer": "If you bring me the right volume of the Book of Wisdom, I will tell you a riddle. To answer the riddle, just say the word the riddle asks for. If you answer correctly, I will bring you to the next stage of your quest."
+  }
+ ]
+}

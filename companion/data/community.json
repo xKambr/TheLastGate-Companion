@@ -1,0 +1,7694 @@
+{
+ "source": "LazyMap player notes and inspected items from a Godot client, and a player's candle sheet",
+ "data": {
+  "markers": [
+   {
+    "kind": "key",
+    "label": "Lizard Temple 1",
+    "x": 380,
+    "y": 710
+   },
+   {
+    "kind": "key",
+    "label": "Lizard Temple 2",
+    "x": 391,
+    "y": 742
+   },
+   {
+    "kind": "key",
+    "label": "Den of Soot 1",
+    "x": 405,
+    "y": 1541
+   },
+   {
+    "kind": "key",
+    "label": "Den of Soot 2",
+    "x": 415,
+    "y": 1529
+   },
+   {
+    "kind": "key",
+    "label": "1",
+    "x": 649,
+    "y": 25
+   },
+   {
+    "kind": "key",
+    "label": "2",
+    "x": 636,
+    "y": 37
+   },
+   {
+    "kind": "key",
+    "label": "Galleon 1",
+    "x": 991,
+    "y": 862
+   },
+   {
+    "kind": "key",
+    "label": "Galleon 2",
+    "x": 296,
+    "y": 1179
+   },
+   {
+    "kind": "key",
+    "label": "Merlin 1",
+    "x": 799,
+    "y": 728
+   },
+   {
+    "kind": "key",
+    "label": "Merlin 2",
+    "x": 993,
+    "y": 426
+   },
+   {
+    "kind": "key",
+    "label": "Merlin 3",
+    "x": 981,
+    "y": 430
+   },
+   {
+    "kind": "key",
+    "label": "Merlin 4",
+    "x": 995,
+    "y": 420
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Key Part 1",
+    "x": 323,
+    "y": 1731
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Key Part 2",
+    "x": 368,
+    "y": 1654
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Key Part 3",
+    "x": 290,
+    "y": 1087
+   },
+   {
+    "kind": "key",
+    "label": "Sky 1",
+    "x": 825,
+    "y": 981
+   },
+   {
+    "kind": "key",
+    "label": "Sky Lever 1",
+    "x": 248,
+    "y": 1308
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace 1",
+    "x": 178,
+    "y": 316
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace 2",
+    "x": 126,
+    "y": 386
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace 3",
+    "x": 136,
+    "y": 355
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace 4",
+    "x": 911,
+    "y": 447
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace 5",
+    "x": 906,
+    "y": 432
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace 6",
+    "x": 938,
+    "y": 456
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace Lever 1",
+    "x": 911,
+    "y": 419
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace Key 7",
+    "x": 908,
+    "y": 424
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace 8",
+    "x": 153,
+    "y": 321
+   },
+   {
+    "kind": "key",
+    "label": "Emerald Palace 9",
+    "x": 929,
+    "y": 404
+   },
+   {
+    "kind": "key",
+    "label": "Archive Lever 1",
+    "x": 832,
+    "y": 459
+   },
+   {
+    "kind": "key",
+    "label": "Archive Lever 2",
+    "x": 830,
+    "y": 442
+   },
+   {
+    "kind": "key",
+    "label": "Archive Lever 3",
+    "x": 843,
+    "y": 463
+   },
+   {
+    "kind": "key",
+    "label": "Archive Lever 4",
+    "x": 820,
+    "y": 439
+   },
+   {
+    "kind": "key",
+    "label": "Mines 5",
+    "x": 996,
+    "y": 502
+   },
+   {
+    "kind": "key",
+    "label": "BS Moon",
+    "x": 611,
+    "y": 236
+   },
+   {
+    "kind": "key",
+    "label": "BS Moon",
+    "x": 586,
+    "y": 209
+   },
+   {
+    "kind": "key",
+    "label": "BS Star",
+    "x": 601,
+    "y": 209
+   },
+   {
+    "kind": "key",
+    "label": "BSB 1",
+    "x": 565,
+    "y": 161
+   },
+   {
+    "kind": "key",
+    "label": "BSB 3",
+    "x": 601,
+    "y": 133
+   },
+   {
+    "kind": "key",
+    "label": "BSB 4",
+    "x": 561,
+    "y": 133
+   },
+   {
+    "kind": "key",
+    "label": "BSB 2",
+    "x": 565,
+    "y": 151
+   },
+   {
+    "kind": "key",
+    "label": "BSB 5",
+    "x": 576,
+    "y": 117
+   },
+   {
+    "kind": "key",
+    "label": "Haunted Mansion 1",
+    "x": 843,
+    "y": 405
+   },
+   {
+    "kind": "key",
+    "label": "Haunted Mansion 2",
+    "x": 815,
+    "y": 397
+   },
+   {
+    "kind": "key",
+    "label": "Thief 1",
+    "x": 726,
+    "y": 263
+   },
+   {
+    "kind": "item",
+    "label": "Bloody Scythe",
+    "x": 920,
+    "y": 943
+   },
+   {
+    "kind": "item",
+    "label": "Putrid Ire",
+    "x": 290,
+    "y": 1049
+   },
+   {
+    "kind": "item",
+    "label": "Sign of Skua",
+    "x": 371,
+    "y": 739
+   },
+   {
+    "kind": "item",
+    "label": "Sword",
+    "x": 214,
+    "y": 962
+   },
+   {
+    "kind": "item",
+    "label": "Butcher Cleaver",
+    "x": 499,
+    "y": 576
+   },
+   {
+    "kind": "item",
+    "label": "Sapphire Chalice",
+    "x": 462,
+    "y": 762
+   },
+   {
+    "kind": "item",
+    "label": "Pink Orchid",
+    "x": 631,
+    "y": 276
+   },
+   {
+    "kind": "item",
+    "label": "Rattan Bo",
+    "x": 735,
+    "y": 209
+   },
+   {
+    "kind": "item",
+    "label": "Agate Amulet",
+    "x": 714,
+    "y": 263
+   },
+   {
+    "kind": "item",
+    "label": "Gold Amulet",
+    "x": 728,
+    "y": 249
+   },
+   {
+    "kind": "item",
+    "label": "Stone Dagger",
+    "x": 707,
+    "y": 280
+   },
+   {
+    "kind": "item",
+    "label": "Serrated Slab",
+    "x": 723,
+    "y": 315
+   },
+   {
+    "kind": "item",
+    "label": "Quest Item",
+    "x": 759,
+    "y": 325
+   },
+   {
+    "kind": "item",
+    "label": "Decorative Sword",
+    "x": 821,
+    "y": 342
+   },
+   {
+    "kind": "item",
+    "label": "Jane's Obliderator",
+    "x": 845,
+    "y": 267
+   },
+   {
+    "kind": "item",
+    "label": "Amulet of Immunity",
+    "x": 849,
+    "y": 315
+   },
+   {
+    "kind": "item",
+    "label": "Rusted Spikes",
+    "x": 836,
+    "y": 403
+   },
+   {
+    "kind": "item",
+    "label": "Quest item somewhere in here",
+    "x": 795,
+    "y": 382
+   },
+   {
+    "kind": "item",
+    "label": "Oak Buckler",
+    "x": 803,
+    "y": 263
+   },
+   {
+    "kind": "item",
+    "label": "Ruby Axe",
+    "x": 313,
+    "y": 511
+   },
+   {
+    "kind": "item",
+    "label": "Warden Note",
+    "x": 488,
+    "y": 387
+   },
+   {
+    "kind": "item",
+    "label": "Quest Item",
+    "x": 449,
+    "y": 342
+   },
+   {
+    "kind": "item",
+    "label": "Shiva's Staff",
+    "x": 606,
+    "y": 221
+   },
+   {
+    "kind": "item",
+    "label": "Malte quest item",
+    "x": 555,
+    "y": 248
+   },
+   {
+    "kind": "item",
+    "label": "Antique Amulet",
+    "x": 867,
+    "y": 561
+   },
+   {
+    "kind": "item",
+    "label": "Shotel",
+    "x": 896,
+    "y": 635
+   },
+   {
+    "kind": "item",
+    "label": "Memoire",
+    "x": 862,
+    "y": 847
+   },
+   {
+    "kind": "item",
+    "label": "Haladie",
+    "x": 634,
+    "y": 979
+   },
+   {
+    "kind": "item",
+    "label": "Burnt book",
+    "x": 654,
+    "y": 1002
+   },
+   {
+    "kind": "item",
+    "label": "Rising Phoenix Shield",
+    "x": 522,
+    "y": 952
+   },
+   {
+    "kind": "item",
+    "label": "Quest item",
+    "x": 923,
+    "y": 139
+   },
+   {
+    "kind": "item",
+    "label": "Traveller's Guide",
+    "x": 824,
+    "y": 439
+   },
+   {
+    "kind": "item",
+    "label": "Templar Heater",
+    "x": 849,
+    "y": 533
+   },
+   {
+    "kind": "item",
+    "label": "The Spellblade",
+    "x": 808,
+    "y": 626
+   },
+   {
+    "kind": "item",
+    "label": "Quicksilver Sai",
+    "x": 249,
+    "y": 1096
+   },
+   {
+    "kind": "item",
+    "label": "Arch Tower Shield",
+    "x": 643,
+    "y": 695
+   },
+   {
+    "kind": "item",
+    "label": "Lion's Paw",
+    "x": 424,
+    "y": 651
+   },
+   {
+    "kind": "item",
+    "label": "Shadow helm",
+    "x": 829,
+    "y": 425
+   },
+   {
+    "kind": "item",
+    "label": "Mug of Cistern Water",
+    "x": 844,
+    "y": 182
+   },
+   {
+    "kind": "item",
+    "label": "Cultist's Prayer",
+    "x": 823,
+    "y": 173
+   },
+   {
+    "kind": "item",
+    "label": "Ruby Chalice",
+    "x": 730,
+    "y": 162
+   },
+   {
+    "kind": "item",
+    "label": "Book",
+    "x": 771,
+    "y": 56
+   },
+   {
+    "kind": "item",
+    "label": "Garg statue",
+    "x": 749,
+    "y": 69
+   },
+   {
+    "kind": "item",
+    "label": "Amulet",
+    "x": 222,
+    "y": 218
+   },
+   {
+    "kind": "item",
+    "label": "Ice Egg",
+    "x": 391,
+    "y": 632
+   },
+   {
+    "kind": "item",
+    "label": "Gaudy Belt",
+    "x": 876,
+    "y": 59
+   },
+   {
+    "kind": "item",
+    "label": "Emerald Chalice",
+    "x": 709,
+    "y": 169
+   },
+   {
+    "kind": "item",
+    "label": "Sapphire, Golden Helmet",
+    "x": 629,
+    "y": 31
+   },
+   {
+    "kind": "item",
+    "label": "Golem Potion",
+    "x": 805,
+    "y": 92
+   },
+   {
+    "kind": "item",
+    "label": "Ratling king",
+    "x": 909,
+    "y": 118
+   },
+   {
+    "kind": "item",
+    "label": "Ratling Prince",
+    "x": 969,
+    "y": 129
+   },
+   {
+    "kind": "item",
+    "label": "Greenling Prince",
+    "x": 939,
+    "y": 212
+   },
+   {
+    "kind": "item",
+    "label": "Greenling King",
+    "x": 892,
+    "y": 208
+   },
+   {
+    "kind": "item",
+    "label": "Sogling Prince",
+    "x": 950,
+    "y": 293
+   },
+   {
+    "kind": "item",
+    "label": "Cait Sickle",
+    "x": 301,
+    "y": 1210
+   },
+   {
+    "kind": "item",
+    "label": "Ohnyalei",
+    "x": 983,
+    "y": 410
+   },
+   {
+    "kind": "item",
+    "label": "Proof",
+    "x": 973,
+    "y": 410
+   },
+   {
+    "kind": "item",
+    "label": "The Wall",
+    "x": 307,
+    "y": 1421
+   },
+   {
+    "kind": "item",
+    "label": "Defender",
+    "x": 799,
+    "y": 688
+   },
+   {
+    "kind": "item",
+    "label": "Sword of Stealth",
+    "x": 774,
+    "y": 276
+   },
+   {
+    "kind": "item",
+    "label": "Argha's Knife",
+    "x": 714,
+    "y": 484
+   },
+   {
+    "kind": "item",
+    "label": "Ruby Kite Shield",
+    "x": 566,
+    "y": 575
+   },
+   {
+    "kind": "item",
+    "label": "Spider's Fang",
+    "x": 649,
+    "y": 398
+   },
+   {
+    "kind": "item",
+    "label": "Glittering Cleaver",
+    "x": 704,
+    "y": 118
+   },
+   {
+    "kind": "item",
+    "label": "Ancient Ornaments",
+    "x": 563,
+    "y": 96
+   },
+   {
+    "kind": "item",
+    "label": "Mage Masher",
+    "x": 994,
+    "y": 613
+   },
+   {
+    "kind": "item",
+    "label": "The Flagbearer",
+    "x": 987,
+    "y": 637
+   },
+   {
+    "kind": "item",
+    "label": "Coral Axe",
+    "x": 312,
+    "y": 275
+   },
+   {
+    "kind": "item",
+    "label": "Solar Belt",
+    "x": 346,
+    "y": 1744
+   },
+   {
+    "kind": "item",
+    "label": "Lunar Belt",
+    "x": 425,
+    "y": 1665
+   },
+   {
+    "kind": "item",
+    "label": "Shadow Talons",
+    "x": 198,
+    "y": 563
+   },
+   {
+    "kind": "item",
+    "label": "Thorn Wreath",
+    "x": 142,
+    "y": 673
+   },
+   {
+    "kind": "item",
+    "label": "Venom Compendium",
+    "x": 124,
+    "y": 584
+   },
+   {
+    "kind": "item",
+    "label": "Mjolnir",
+    "x": 301,
+    "y": 1255
+   },
+   {
+    "kind": "item",
+    "label": "Ancient Aegis",
+    "x": 220,
+    "y": 1291
+   },
+   {
+    "kind": "item",
+    "label": "Great Prodigy",
+    "x": 903,
+    "y": 422
+   },
+   {
+    "kind": "item",
+    "label": "Black Plant",
+    "x": 144,
+    "y": 312
+   },
+   {
+    "kind": "item",
+    "label": "Emperor's Crown",
+    "x": 928,
+    "y": 404
+   },
+   {
+    "kind": "item",
+    "label": "Sky's Reflection",
+    "x": 409,
+    "y": 1478
+   },
+   {
+    "kind": "item",
+    "label": "Gungnir",
+    "x": 337,
+    "y": 976
+   },
+   {
+    "kind": "item",
+    "label": "Pandium key",
+    "x": 278,
+    "y": 826
+   },
+   {
+    "kind": "item",
+    "label": "Vitrium Armor",
+    "x": 282,
+    "y": 824
+   },
+   {
+    "kind": "item",
+    "label": "Glacias Armor",
+    "x": 935,
+    "y": 418
+   },
+   {
+    "kind": "item",
+    "label": "Glacias Armor?",
+    "x": 634,
+    "y": 991
+   },
+   {
+    "kind": "item",
+    "label": "Ignis Armor",
+    "x": 869,
+    "y": 574
+   },
+   {
+    "kind": "item",
+    "label": "Onyx Egg",
+    "x": 122,
+    "y": 840
+   },
+   {
+    "kind": "item",
+    "label": "Ignis Armor",
+    "x": 124,
+    "y": 840
+   },
+   {
+    "kind": "item",
+    "label": "Necronomicon",
+    "x": 627,
+    "y": 60
+   },
+   {
+    "kind": "item",
+    "label": "Grande Grimoire",
+    "x": 577,
+    "y": 117
+   },
+   {
+    "kind": "item",
+    "label": "Black Candle",
+    "x": 563,
+    "y": 122
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 411,
+    "y": 952
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 412,
+    "y": 955
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 536,
+    "y": 872
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 533,
+    "y": 874
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 473,
+    "y": 980
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 472,
+    "y": 982
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 383,
+    "y": 971
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 380,
+    "y": 970
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 334,
+    "y": 950
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 331,
+    "y": 949
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 508,
+    "y": 833
+   },
+   {
+    "kind": "repeat",
+    "label": "",
+    "x": 506,
+    "y": 830
+   },
+   {
+    "kind": "door",
+    "label": "Lizard Temple 2",
+    "x": 371,
+    "y": 732
+   },
+   {
+    "kind": "door",
+    "label": "Lizard Temple 1",
+    "x": 419,
+    "y": 732
+   },
+   {
+    "kind": "door",
+    "label": "Lizard Temple 1",
+    "x": 419,
+    "y": 708
+   },
+   {
+    "kind": "door",
+    "label": "Den of Soot 1",
+    "x": 418,
+    "y": 1563
+   },
+   {
+    "kind": "door",
+    "label": "Den of Soot 2",
+    "x": 402,
+    "y": 1511
+   },
+   {
+    "kind": "door",
+    "label": "Den of Soot 1",
+    "x": 402,
+    "y": 1563
+   },
+   {
+    "kind": "door",
+    "label": "1",
+    "x": 644,
+    "y": 31
+   },
+   {
+    "kind": "door",
+    "label": "2",
+    "x": 631,
+    "y": 31
+   },
+   {
+    "kind": "door",
+    "label": "Galleon 1",
+    "x": 307,
+    "y": 1150
+   },
+   {
+    "kind": "door",
+    "label": "Galleon 2",
+    "x": 999,
+    "y": 849
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 1",
+    "x": 790,
+    "y": 759
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 2",
+    "x": 983,
+    "y": 443
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 2",
+    "x": 977,
+    "y": 443
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 2",
+    "x": 971,
+    "y": 443
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 3",
+    "x": 971,
+    "y": 431
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 4",
+    "x": 986,
+    "y": 418
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 4",
+    "x": 992,
+    "y": 411
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 4",
+    "x": 974,
+    "y": 418
+   },
+   {
+    "kind": "door",
+    "label": "Merlin 3",
+    "x": 971,
+    "y": 421
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Key(Vanishes)",
+    "x": 416,
+    "y": 1685
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Key(Vanishes)",
+    "x": 366,
+    "y": 1735
+   },
+   {
+    "kind": "door",
+    "label": "Sky 1",
+    "x": 820,
+    "y": 955
+   },
+   {
+    "kind": "door",
+    "label": "Sky 1",
+    "x": 814,
+    "y": 999
+   },
+   {
+    "kind": "door",
+    "label": "Sky 1",
+    "x": 808,
+    "y": 999
+   },
+   {
+    "kind": "door",
+    "label": "Sky 2",
+    "x": 282,
+    "y": 1291
+   },
+   {
+    "kind": "door",
+    "label": "Sky 1",
+    "x": 806,
+    "y": 981
+   },
+   {
+    "kind": "door",
+    "label": "Sky 2",
+    "x": 260,
+    "y": 1278
+   },
+   {
+    "kind": "door",
+    "label": "Sky 2",
+    "x": 274,
+    "y": 1291
+   },
+   {
+    "kind": "door",
+    "label": "Sky 2",
+    "x": 266,
+    "y": 1291
+   },
+   {
+    "kind": "door",
+    "label": "Sky 3",
+    "x": 258,
+    "y": 1291
+   },
+   {
+    "kind": "door",
+    "label": "Sky 2",
+    "x": 260,
+    "y": 1304
+   },
+   {
+    "kind": "door",
+    "label": "Sky Lever 1",
+    "x": 262,
+    "y": 1322
+   },
+   {
+    "kind": "door",
+    "label": "Sky Lever 1",
+    "x": 262,
+    "y": 1260
+   },
+   {
+    "kind": "door",
+    "label": "Sky 2",
+    "x": 230,
+    "y": 1300
+   },
+   {
+    "kind": "door",
+    "label": "Sky 2",
+    "x": 230,
+    "y": 1282
+   },
+   {
+    "kind": "door",
+    "label": "Sky 3",
+    "x": 226,
+    "y": 1291
+   },
+   {
+    "kind": "door",
+    "label": "Sky 3",
+    "x": 233,
+    "y": 1291
+   },
+   {
+    "kind": "door",
+    "label": "Sky 3",
+    "x": 236,
+    "y": 1308
+   },
+   {
+    "kind": "door",
+    "label": "Sky 3",
+    "x": 242,
+    "y": 1291
+   },
+   {
+    "kind": "door",
+    "label": "Sky 3",
+    "x": 236,
+    "y": 1274
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 1",
+    "x": 160,
+    "y": 400
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 1",
+    "x": 171,
+    "y": 318
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 3",
+    "x": 914,
+    "y": 441
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 5",
+    "x": 934,
+    "y": 453
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace Lever 1",
+    "x": 910,
+    "y": 424
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 4",
+    "x": 919,
+    "y": 427
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 7",
+    "x": 153,
+    "y": 328
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 2",
+    "x": 170,
+    "y": 348
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 2",
+    "x": 179,
+    "y": 354
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 2",
+    "x": 176,
+    "y": 343
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 2",
+    "x": 178,
+    "y": 335
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 6",
+    "x": 190,
+    "y": 365
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 8",
+    "x": 928,
+    "y": 423
+   },
+   {
+    "kind": "door",
+    "label": "Emerald Palace 9",
+    "x": 934,
+    "y": 421
+   },
+   {
+    "kind": "door",
+    "label": "Archive Lever 1",
+    "x": 822,
+    "y": 443
+   },
+   {
+    "kind": "door",
+    "label": "Archive Door 2",
+    "x": 845,
+    "y": 460
+   },
+   {
+    "kind": "door",
+    "label": "Archive Lever 3",
+    "x": 845,
+    "y": 445
+   },
+   {
+    "kind": "door",
+    "label": "Archive Lever 4",
+    "x": 849,
+    "y": 437
+   },
+   {
+    "kind": "door",
+    "label": "Mines 5",
+    "x": 977,
+    "y": 465
+   },
+   {
+    "kind": "door",
+    "label": "BSB 3",
+    "x": 576,
+    "y": 146
+   },
+   {
+    "kind": "door",
+    "label": "BSB 2",
+    "x": 583,
+    "y": 153
+   },
+   {
+    "kind": "door",
+    "label": "BSB 4",
+    "x": 576,
+    "y": 130
+   },
+   {
+    "kind": "door",
+    "label": "BSB 5",
+    "x": 568,
+    "y": 122
+   },
+   {
+    "kind": "door",
+    "label": "Haunted Mansion 1",
+    "x": 824,
+    "y": 390
+   },
+   {
+    "kind": "door",
+    "label": "Haunted Mansion 2",
+    "x": 834,
+    "y": 390
+   },
+   {
+    "kind": "door",
+    "label": "Thief 1",
+    "x": 734,
+    "y": 252
+   },
+   {
+    "kind": "door",
+    "label": "Lockpick",
+    "x": 722,
+    "y": 256
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 421,
+    "y": 1520
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 421,
+    "y": 1520
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 594,
+    "y": 218
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 989,
+    "y": 437
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 995,
+    "y": 431
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 986,
+    "y": 423
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 989,
+    "y": 421
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 983,
+    "y": 415
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 971,
+    "y": 425
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 103,
+    "y": 1153
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 174,
+    "y": 1203
+   },
+   {
+    "kind": "wall",
+    "label": "",
+    "x": 306,
+    "y": 1087
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 294,
+    "y": 748
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 395,
+    "y": 628
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 419,
+    "y": 1525
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 436,
+    "y": 305
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 413,
+    "y": 392
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 380,
+    "y": 376
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 310,
+    "y": 414
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 309,
+    "y": 491
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 315,
+    "y": 518
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 393,
+    "y": 306
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 325,
+    "y": 338
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 276,
+    "y": 323
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 278,
+    "y": 414
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 266,
+    "y": 483
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 302,
+    "y": 554
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 246,
+    "y": 546
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 220,
+    "y": 497
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 221,
+    "y": 379
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 221,
+    "y": 335
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 231,
+    "y": 259
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 393,
+    "y": 238
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 399,
+    "y": 288
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 540,
+    "y": 284
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 612,
+    "y": 284
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 592,
+    "y": 216
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 731,
+    "y": 207
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 630,
+    "y": 266
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 443,
+    "y": 410
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 849,
+    "y": 450
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 848,
+    "y": 699
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 777,
+    "y": 388
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 49,
+    "y": 29
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 24,
+    "y": 69
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 45,
+    "y": 69
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 70,
+    "y": 95
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 91,
+    "y": 96
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 97,
+    "y": 132
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 68,
+    "y": 222
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 84,
+    "y": 194
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 98,
+    "y": 222
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 49,
+    "y": 268
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 23,
+    "y": 294
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 41,
+    "y": 301
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 406,
+    "y": 651
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 25,
+    "y": 357
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 58,
+    "y": 376
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 99,
+    "y": 334
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 47,
+    "y": 506
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 66,
+    "y": 548
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 69,
+    "y": 528
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 77,
+    "y": 632
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 65,
+    "y": 629
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 36,
+    "y": 580
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 108,
+    "y": 744
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 26,
+    "y": 746
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 52,
+    "y": 804
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 40,
+    "y": 896
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 39,
+    "y": 866
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 92,
+    "y": 900
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 103,
+    "y": 1002
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 91,
+    "y": 963
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 124,
+    "y": 941
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 673,
+    "y": 616
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 528,
+    "y": 938
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 922,
+    "y": 703
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 988,
+    "y": 68
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 910,
+    "y": 62
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 964,
+    "y": 130
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 920,
+    "y": 106
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 909,
+    "y": 112
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 866,
+    "y": 118
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 783,
+    "y": 160
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 709,
+    "y": 191
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 623,
+    "y": 23
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 823,
+    "y": 85
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 890,
+    "y": 277
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 946,
+    "y": 341
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 950,
+    "y": 297
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 914,
+    "y": 301
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 962,
+    "y": 277
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 980,
+    "y": 667
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 305,
+    "y": 1188
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 990,
+    "y": 409
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 308,
+    "y": 1462
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 672,
+    "y": 58
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 583,
+    "y": 96
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 669,
+    "y": 593
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 697,
+    "y": 596
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 332,
+    "y": 1743
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 197,
+    "y": 558
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 122,
+    "y": 580
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 139,
+    "y": 575
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 270,
+    "y": 1313
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 380,
+    "y": 1466
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 385,
+    "y": 981
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 137,
+    "y": 851
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 147,
+    "y": 833
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 630,
+    "y": 82
+   },
+   {
+    "kind": "potion",
+    "label": "Rpot",
+    "x": 403,
+    "y": 659
+   },
+   {
+    "kind": "potion",
+    "label": "Gpot",
+    "x": 293,
+    "y": 1208
+   },
+   {
+    "kind": "potion",
+    "label": "Gpot",
+    "x": 978,
+    "y": 418
+   },
+   {
+    "kind": "potion",
+    "label": "Rpot",
+    "x": 196,
+    "y": 1444
+   },
+   {
+    "kind": "potion",
+    "label": "Gpot",
+    "x": 237,
+    "y": 1477
+   },
+   {
+    "kind": "potion",
+    "label": "Gpot",
+    "x": 308,
+    "y": 1500
+   },
+   {
+    "kind": "potion",
+    "label": "Spot",
+    "x": 239,
+    "y": 1565
+   },
+   {
+    "kind": "potion",
+    "label": "Rpot",
+    "x": 793,
+    "y": 690
+   },
+   {
+    "kind": "potion",
+    "label": "Gpot",
+    "x": 259,
+    "y": 1252
+   },
+   {
+    "kind": "potion",
+    "label": "Gpot",
+    "x": 162,
+    "y": 884
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab1 RB",
+    "x": 31,
+    "y": 23
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab2 RB",
+    "x": 109,
+    "y": 118
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab3 RB",
+    "x": 102,
+    "y": 192
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab4 RB",
+    "x": 37,
+    "y": 301
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab5 RB",
+    "x": 58,
+    "y": 327
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab6 RB",
+    "x": 60,
+    "y": 465
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab7 RB",
+    "x": 70,
+    "y": 522
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab8 RB",
+    "x": 69,
+    "y": 602
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab9 RB",
+    "x": 60,
+    "y": 658
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab10 RB",
+    "x": 140,
+    "y": 796
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab11 RB",
+    "x": 36,
+    "y": 837
+   },
+   {
+    "kind": "rebirth",
+    "label": "Lab12 RB",
+    "x": 118,
+    "y": 955
+   },
+   {
+    "kind": "rebirth",
+    "label": "",
+    "x": 102,
+    "y": 1099
+   },
+   {
+    "kind": "rebirth",
+    "label": "",
+    "x": 152,
+    "y": 1185
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 610,
+    "y": 294
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 62,
+    "y": 26
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 107,
+    "y": 100
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 28,
+    "y": 297
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 714,
+    "y": 332
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 488,
+    "y": 309
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 86,
+    "y": 368
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 24,
+    "y": 461
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 51,
+    "y": 518
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 37,
+    "y": 595
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 69,
+    "y": 678
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 137,
+    "y": 751
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 65,
+    "y": 837
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 60,
+    "y": 951
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 542,
+    "y": 294
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 586,
+    "y": 218
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 969,
+    "y": 106
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 926,
+    "y": 265
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 926,
+    "y": 282
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 126,
+    "y": 598
+   },
+   {
+    "kind": "seyan",
+    "label": "",
+    "x": 607,
+    "y": 455
+   },
+   {
+    "kind": "trap",
+    "label": "Acid",
+    "x": 590,
+    "y": 180
+   },
+   {
+    "kind": "trap",
+    "label": "Fire Carpet",
+    "x": 564,
+    "y": 173
+   },
+   {
+    "kind": "trap",
+    "label": "Acid",
+    "x": 600,
+    "y": 182
+   },
+   {
+    "kind": "trap",
+    "label": "Acid",
+    "x": 598,
+    "y": 138
+   },
+   {
+    "kind": "trap",
+    "label": "Acid",
+    "x": 576,
+    "y": 138
+   },
+   {
+    "kind": "guide",
+    "label": "Moon",
+    "x": 264,
+    "y": 169
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 138,
+    "y": 1051
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 108,
+    "y": 1047
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 137,
+    "y": 1066
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 168,
+    "y": 1203
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 103,
+    "y": 1159
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 116,
+    "y": 1298
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 126,
+    "y": 1276
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 158,
+    "y": 1256
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 97,
+    "y": 1360
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 95,
+    "y": 1382
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 104,
+    "y": 1428
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 133,
+    "y": 1495
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 103,
+    "y": 1563
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 133,
+    "y": 1543
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 215,
+    "y": 1592
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 143,
+    "y": 1596
+   },
+   {
+    "kind": "pole",
+    "label": "",
+    "x": 191,
+    "y": 1748
+   },
+   {
+    "kind": "key",
+    "label": "Lab 1 Key 1",
+    "x": 52,
+    "y": 33
+   },
+   {
+    "kind": "key",
+    "label": "Lab 1 Key 2",
+    "x": 36,
+    "y": 44
+   },
+   {
+    "kind": "key",
+    "label": "Lab 1 Key 3",
+    "x": 32,
+    "y": 63
+   },
+   {
+    "kind": "guide",
+    "label": "1",
+    "x": 308,
+    "y": 159
+   },
+   {
+    "kind": "guide",
+    "label": "2",
+    "x": 295,
+    "y": 166
+   },
+   {
+    "kind": "guide",
+    "label": "3",
+    "x": 296,
+    "y": 159
+   },
+   {
+    "kind": "guide",
+    "label": "4",
+    "x": 309,
+    "y": 166
+   },
+   {
+    "kind": "reward",
+    "label": "Huge Ruby (Thug's Camp)",
+    "x": 551,
+    "y": 569
+   },
+   {
+    "kind": "reward",
+    "label": "Spell info? (Mines 3?)",
+    "x": 504,
+    "y": 436
+   },
+   {
+    "kind": "reward",
+    "label": "Pulse (Arch-Harakim)",
+    "x": 564,
+    "y": 434
+   },
+   {
+    "kind": "reward",
+    "label": "Lethargy (Sorcerer)",
+    "x": 573,
+    "y": 434
+   },
+   {
+    "kind": "reward",
+    "label": "Companion Mastery (Summoner)",
+    "x": 588,
+    "y": 436
+   },
+   {
+    "kind": "reward",
+    "label": "Leap (Warrior)",
+    "x": 599,
+    "y": 434
+   },
+   {
+    "kind": "reward",
+    "label": "Precision (Skald)",
+    "x": 593,
+    "y": 414
+   },
+   {
+    "kind": "reward",
+    "label": "Zephyr (Braver)",
+    "x": 609,
+    "y": 434
+   },
+   {
+    "kind": "reward",
+    "label": "Warcry (Arch-Templar)",
+    "x": 627,
+    "y": 437
+   },
+   {
+    "kind": "reward",
+    "label": "Gold (Spider heads)",
+    "x": 646,
+    "y": 469
+   },
+   {
+    "kind": "reward",
+    "label": "Gold (Spider heads)",
+    "x": 741,
+    "y": 339
+   }
+  ],
+  "paths": [
+   {
+    "label": "",
+    "kind": "route",
+    "lines": [
+     [
+      264,
+      1253,
+      296,
+      1253
+     ]
+    ]
+   },
+   {
+    "label": "Violet Thicket",
+    "kind": "route",
+    "lines": [
+     [
+      877,
+      989,
+      889,
+      1000
+     ],
+     [
+      889,
+      1000,
+      889,
+      986
+     ],
+     [
+      889,
+      986,
+      894,
+      986
+     ],
+     [
+      894,
+      986,
+      894,
+      999
+     ],
+     [
+      894,
+      999,
+      914,
+      999
+     ],
+     [
+      914,
+      999,
+      914,
+      995
+     ],
+     [
+      914,
+      995,
+      908,
+      993
+     ],
+     [
+      908,
+      993,
+      908,
+      989
+     ],
+     [
+      908,
+      989,
+      912,
+      989
+     ],
+     [
+      912,
+      989,
+      912,
+      985
+     ],
+     [
+      912,
+      985,
+      918,
+      985
+     ],
+     [
+      918,
+      985,
+      919,
+      995
+     ],
+     [
+      919,
+      995,
+      926,
+      992
+     ],
+     [
+      926,
+      992,
+      920,
+      980
+     ],
+     [
+      920,
+      980,
+      923,
+      978
+     ],
+     [
+      923,
+      978,
+      927,
+      978
+     ],
+     [
+      927,
+      978,
+      924,
+      965
+     ],
+     [
+      924,
+      965,
+      920,
+      965
+     ],
+     [
+      920,
+      965,
+      920,
+      961
+     ],
+     [
+      920,
+      961,
+      929,
+      955
+     ],
+     [
+      929,
+      955,
+      929,
+      948
+     ],
+     [
+      929,
+      948,
+      903,
+      962
+     ],
+     [
+      903,
+      962,
+      904,
+      956
+     ],
+     [
+      904,
+      956,
+      920,
+      946
+     ]
+    ]
+   },
+   {
+    "label": "Widow's Nest",
+    "kind": "route",
+    "lines": [
+     [
+      909,
+      856,
+      911,
+      860
+     ],
+     [
+      911,
+      860,
+      922,
+      864
+     ],
+     [
+      922,
+      864,
+      920,
+      873
+     ],
+     [
+      920,
+      873,
+      916,
+      873
+     ],
+     [
+      916,
+      873,
+      916,
+      866
+     ],
+     [
+      916,
+      866,
+      902,
+      865
+     ],
+     [
+      902,
+      865,
+      902,
+      860
+     ],
+     [
+      902,
+      860,
+      897,
+      860
+     ],
+     [
+      897,
+      860,
+      897,
+      866
+     ],
+     [
+      897,
+      866,
+      887,
+      869
+     ],
+     [
+      887,
+      869,
+      879,
+      862
+     ],
+     [
+      879,
+      862,
+      873,
+      853
+     ],
+     [
+      873,
+      853,
+      856,
+      853
+     ],
+     [
+      856,
+      853,
+      856,
+      841
+     ],
+     [
+      856,
+      841,
+      868,
+      841
+     ],
+     [
+      868,
+      841,
+      868,
+      847
+     ],
+     [
+      868,
+      847,
+      862,
+      847
+     ]
+    ]
+   },
+   {
+    "label": "Dimling den",
+    "kind": "route",
+    "lines": [
+     [
+      195,
+      1042,
+      201,
+      1042
+     ],
+     [
+      201,
+      1042,
+      201,
+      1048
+     ],
+     [
+      201,
+      1048,
+      193,
+      1048
+     ],
+     [
+      193,
+      1048,
+      193,
+      1052
+     ],
+     [
+      193,
+      1052,
+      189,
+      1052
+     ],
+     [
+      189,
+      1052,
+      189,
+      1072
+     ],
+     [
+      189,
+      1072,
+      197,
+      1072
+     ],
+     [
+      197,
+      1072,
+      197,
+      1076
+     ],
+     [
+      197,
+      1076,
+      181,
+      1076
+     ],
+     [
+      181,
+      1076,
+      181,
+      1104
+     ],
+     [
+      181,
+      1104,
+      189,
+      1104
+     ],
+     [
+      189,
+      1104,
+      189,
+      1100
+     ],
+     [
+      189,
+      1100,
+      185,
+      1100
+     ],
+     [
+      185,
+      1100,
+      185,
+      1096
+     ],
+     [
+      185,
+      1096,
+      197,
+      1096
+     ],
+     [
+      197,
+      1096,
+      197,
+      1084
+     ],
+     [
+      197,
+      1084,
+      209,
+      1084
+     ],
+     [
+      209,
+      1084,
+      209,
+      1080
+     ],
+     [
+      209,
+      1080,
+      201,
+      1080
+     ],
+     [
+      201,
+      1080,
+      201,
+      1076
+     ],
+     [
+      201,
+      1076,
+      209,
+      1076
+     ],
+     [
+      209,
+      1076,
+      209,
+      1060
+     ],
+     [
+      209,
+      1060,
+      213,
+      1060
+     ],
+     [
+      213,
+      1060,
+      213,
+      1044
+     ],
+     [
+      213,
+      1044,
+      205,
+      1044
+     ],
+     [
+      205,
+      1044,
+      205,
+      1032
+     ],
+     [
+      205,
+      1032,
+      201,
+      1032
+     ],
+     [
+      201,
+      1032,
+      201,
+      1028
+     ],
+     [
+      201,
+      1028,
+      217,
+      1028
+     ],
+     [
+      217,
+      1028,
+      217,
+      1036
+     ],
+     [
+      217,
+      1036,
+      229,
+      1036
+     ],
+     [
+      229,
+      1036,
+      229,
+      1028
+     ],
+     [
+      229,
+      1028,
+      233,
+      1028
+     ],
+     [
+      233,
+      1028,
+      233,
+      1044
+     ],
+     [
+      233,
+      1044,
+      245,
+      1044
+     ],
+     [
+      245,
+      1044,
+      245,
+      1032
+     ],
+     [
+      245,
+      1032,
+      241,
+      1032
+     ],
+     [
+      241,
+      1032,
+      241,
+      1028
+     ],
+     [
+      241,
+      1028,
+      253,
+      1028
+     ],
+     [
+      253,
+      1028,
+      253,
+      1032
+     ],
+     [
+      253,
+      1032,
+      257,
+      1032
+     ],
+     [
+      257,
+      1032,
+      257,
+      1028
+     ],
+     [
+      257,
+      1028,
+      261,
+      1028
+     ],
+     [
+      261,
+      1028,
+      261,
+      1040
+     ],
+     [
+      261,
+      1040,
+      257,
+      1040
+     ],
+     [
+      257,
+      1040,
+      257,
+      1052
+     ],
+     [
+      257,
+      1052,
+      253,
+      1052
+     ],
+     [
+      253,
+      1052,
+      253,
+      1060
+     ],
+     [
+      253,
+      1060,
+      249,
+      1060
+     ],
+     [
+      249,
+      1060,
+      249,
+      1064
+     ],
+     [
+      249,
+      1064,
+      245,
+      1064
+     ],
+     [
+      245,
+      1064,
+      245,
+      1060
+     ],
+     [
+      245,
+      1060,
+      241,
+      1060
+     ],
+     [
+      241,
+      1060,
+      241,
+      1076
+     ],
+     [
+      241,
+      1076,
+      233,
+      1076
+     ],
+     [
+      233,
+      1076,
+      233,
+      1068
+     ],
+     [
+      233,
+      1068,
+      225,
+      1068
+     ],
+     [
+      225,
+      1068,
+      225,
+      1072
+     ],
+     [
+      225,
+      1072,
+      229,
+      1072
+     ],
+     [
+      229,
+      1072,
+      229,
+      1076
+     ],
+     [
+      229,
+      1076,
+      217,
+      1076
+     ],
+     [
+      217,
+      1076,
+      217,
+      1080
+     ],
+     [
+      217,
+      1080,
+      213,
+      1080
+     ],
+     [
+      213,
+      1080,
+      213,
+      1088
+     ],
+     [
+      213,
+      1088,
+      209,
+      1088
+     ],
+     [
+      209,
+      1088,
+      209,
+      1092
+     ],
+     [
+      209,
+      1092,
+      213,
+      1092
+     ],
+     [
+      213,
+      1092,
+      213,
+      1104
+     ],
+     [
+      213,
+      1104,
+      209,
+      1104
+     ],
+     [
+      209,
+      1104,
+      209,
+      1108
+     ],
+     [
+      209,
+      1108,
+      221,
+      1108
+     ],
+     [
+      221,
+      1108,
+      221,
+      1092
+     ],
+     [
+      221,
+      1092,
+      233,
+      1092
+     ],
+     [
+      233,
+      1092,
+      233,
+      1080
+     ],
+     [
+      233,
+      1080,
+      241,
+      1080
+     ],
+     [
+      241,
+      1080,
+      241,
+      1084
+     ],
+     [
+      241,
+      1084,
+      253,
+      1084
+     ],
+     [
+      253,
+      1084,
+      253,
+      1076
+     ],
+     [
+      253,
+      1076,
+      257,
+      1076
+     ],
+     [
+      257,
+      1076,
+      257,
+      1084
+     ],
+     [
+      257,
+      1084,
+      261,
+      1084
+     ],
+     [
+      261,
+      1084,
+      261,
+      1088
+     ],
+     [
+      261,
+      1088,
+      241,
+      1088
+     ],
+     [
+      241,
+      1088,
+      241,
+      1092
+     ],
+     [
+      241,
+      1092,
+      237,
+      1092
+     ],
+     [
+      237,
+      1092,
+      237,
+      1100
+     ],
+     [
+      237,
+      1100,
+      241,
+      1100
+     ],
+     [
+      241,
+      1100,
+      241,
+      1104
+     ],
+     [
+      241,
+      1104,
+      257,
+      1104
+     ],
+     [
+      257,
+      1104,
+      257,
+      1108
+     ],
+     [
+      257,
+      1108,
+      261,
+      1108
+     ],
+     [
+      261,
+      1108,
+      261,
+      1096
+     ],
+     [
+      261,
+      1096,
+      249,
+      1096
+     ]
+    ]
+   },
+   {
+    "label": "Dimling Den",
+    "kind": "route",
+    "lines": [
+     [
+      221,
+      1108,
+      229,
+      1108
+     ],
+     [
+      229,
+      1108,
+      229,
+      1100
+     ],
+     [
+      229,
+      1100,
+      225,
+      1100
+     ],
+     [
+      225,
+      1100,
+      225,
+      1096
+     ],
+     [
+      225,
+      1096,
+      233,
+      1096
+     ],
+     [
+      233,
+      1096,
+      233,
+      1108
+     ],
+     [
+      233,
+      1108,
+      243,
+      1108
+     ]
+    ]
+   },
+   {
+    "label": "Tower 19",
+    "kind": "route",
+    "lines": [
+     [
+      187,
+      122,
+      187,
+      123
+     ],
+     [
+      187,
+      123,
+      186,
+      124
+     ],
+     [
+      186,
+      124,
+      188,
+      126
+     ],
+     [
+      188,
+      126,
+      188,
+      127
+     ],
+     [
+      188,
+      127,
+      189,
+      128
+     ],
+     [
+      189,
+      128,
+      189,
+      129
+     ]
+    ]
+   },
+   {
+    "label": "Abyss 8",
+    "kind": "route",
+    "lines": [
+     [
+      526,
+      88,
+      527,
+      88
+     ],
+     [
+      527,
+      88,
+      529,
+      90
+     ],
+     [
+      529,
+      90,
+      530,
+      90
+     ],
+     [
+      530,
+      90,
+      531,
+      89
+     ],
+     [
+      531,
+      89,
+      531,
+      88
+     ],
+     [
+      531,
+      88,
+      532,
+      87
+     ],
+     [
+      532,
+      87,
+      533,
+      87
+     ],
+     [
+      533,
+      87,
+      534,
+      88
+     ],
+     [
+      534,
+      88,
+      535,
+      88
+     ]
+    ]
+   },
+   {
+    "label": "bsb Invisible Path",
+    "kind": "route",
+    "lines": [
+     [
+      567,
+      187,
+      564,
+      187
+     ],
+     [
+      562,
+      186,
+      564,
+      186
+     ],
+     [
+      562,
+      188,
+      564,
+      188
+     ],
+     [
+      564,
+      186,
+      564,
+      188
+     ],
+     [
+      562,
+      188,
+      562,
+      186
+     ],
+     [
+      560,
+      187,
+      562,
+      187
+     ],
+     [
+      560,
+      190,
+      563,
+      190
+     ],
+     [
+      563,
+      190,
+      563,
+      191
+     ],
+     [
+      566,
+      184,
+      563,
+      184
+     ],
+     [
+      563,
+      184,
+      563,
+      183
+     ],
+     [
+      566,
+      184,
+      566,
+      188
+     ],
+     [
+      560,
+      190,
+      560,
+      186
+     ]
+    ]
+   },
+   {
+    "label": "BSB Path",
+    "kind": "route",
+    "lines": [
+     [
+      597,
+      145,
+      596,
+      145
+     ],
+     [
+      596,
+      145,
+      595,
+      146
+     ],
+     [
+      595,
+      146,
+      594,
+      146
+     ],
+     [
+      594,
+      146,
+      592,
+      148
+     ],
+     [
+      592,
+      148,
+      590,
+      146
+     ],
+     [
+      590,
+      146,
+      589,
+      146
+     ]
+    ]
+   },
+   {
+    "label": "U2",
+    "kind": "route",
+    "lines": [
+     [
+      911,
+      160,
+      911,
+      172
+     ],
+     [
+      911,
+      172,
+      919,
+      172
+     ],
+     [
+      919,
+      172,
+      919,
+      182
+     ],
+     [
+      919,
+      182,
+      911,
+      182
+     ],
+     [
+      911,
+      182,
+      911,
+      186
+     ],
+     [
+      911,
+      186,
+      913,
+      186
+     ],
+     [
+      913,
+      186,
+      913,
+      196
+     ],
+     [
+      913,
+      196,
+      917,
+      196
+     ],
+     [
+      917,
+      196,
+      917,
+      190
+     ],
+     [
+      917,
+      190,
+      923,
+      190
+     ],
+     [
+      923,
+      190,
+      923,
+      176
+     ],
+     [
+      923,
+      176,
+      935,
+      176
+     ],
+     [
+      935,
+      176,
+      935,
+      180
+     ],
+     [
+      935,
+      180,
+      941,
+      180
+     ],
+     [
+      941,
+      180,
+      941,
+      172
+     ],
+     [
+      941,
+      172,
+      949,
+      172
+     ],
+     [
+      949,
+      172,
+      949,
+      156
+     ],
+     [
+      949,
+      156,
+      953,
+      156
+     ],
+     [
+      953,
+      156,
+      953,
+      154
+     ],
+     [
+      953,
+      154,
+      965,
+      154
+     ],
+     [
+      965,
+      154,
+      965,
+      171
+     ],
+     [
+      965,
+      171,
+      959,
+      171
+     ],
+     [
+      959,
+      171,
+      959,
+      178
+     ],
+     [
+      959,
+      178,
+      969,
+      178
+     ],
+     [
+      969,
+      178,
+      969,
+      170
+     ],
+     [
+      969,
+      170,
+      985,
+      170
+     ],
+     [
+      985,
+      170,
+      985,
+      160
+     ],
+     [
+      985,
+      160,
+      989,
+      160
+     ],
+     [
+      989,
+      160,
+      989,
+      186
+     ],
+     [
+      989,
+      186,
+      985,
+      186
+     ],
+     [
+      985,
+      186,
+      985,
+      206
+     ],
+     [
+      985,
+      206,
+      969,
+      206
+     ],
+     [
+      969,
+      206,
+      969,
+      212
+     ],
+     [
+      969,
+      212,
+      977,
+      212
+     ],
+     [
+      977,
+      212,
+      977,
+      216
+     ],
+     [
+      977,
+      216,
+      997,
+      216
+     ],
+     [
+      997,
+      216,
+      997,
+      222
+     ],
+     [
+      997,
+      222,
+      981,
+      222
+     ],
+     [
+      981,
+      222,
+      981,
+      248
+     ],
+     [
+      981,
+      248,
+      965,
+      248
+     ],
+     [
+      965,
+      248,
+      965,
+      256
+     ],
+     [
+      965,
+      256,
+      949,
+      256
+     ],
+     [
+      949,
+      256,
+      949,
+      262
+     ],
+     [
+      949,
+      262,
+      933,
+      262
+     ],
+     [
+      933,
+      262,
+      933,
+      252
+     ],
+     [
+      933,
+      252,
+      923,
+      252
+     ],
+     [
+      923,
+      252,
+      923,
+      248
+     ],
+     [
+      923,
+      248,
+      911,
+      248
+     ],
+     [
+      911,
+      248,
+      911,
+      258
+     ],
+     [
+      911,
+      258,
+      907,
+      258
+     ],
+     [
+      907,
+      258,
+      907,
+      248
+     ],
+     [
+      907,
+      248,
+      901,
+      248
+     ],
+     [
+      901,
+      248,
+      901,
+      242
+     ],
+     [
+      901,
+      242,
+      897,
+      242
+     ],
+     [
+      897,
+      242,
+      897,
+      234
+     ],
+     [
+      897,
+      234,
+      893,
+      234
+     ],
+     [
+      893,
+      234,
+      893,
+      238
+     ],
+     [
+      893,
+      238,
+      887,
+      238
+     ],
+     [
+      887,
+      238,
+      887,
+      218
+     ],
+     [
+      887,
+      218,
+      891,
+      218
+     ],
+     [
+      891,
+      218,
+      891,
+      224
+     ],
+     [
+      891,
+      224,
+      903,
+      224
+     ],
+     [
+      903,
+      224,
+      903,
+      212
+     ],
+     [
+      903,
+      212,
+      913,
+      212
+     ],
+     [
+      913,
+      212,
+      913,
+      222
+     ],
+     [
+      913,
+      222,
+      925,
+      222
+     ],
+     [
+      925,
+      222,
+      925,
+      218
+     ],
+     [
+      925,
+      218,
+      917,
+      218
+     ],
+     [
+      917,
+      218,
+      917,
+      208
+     ],
+     [
+      917,
+      208,
+      892,
+      208
+     ],
+     [
+      901,
+      160,
+      911,
+      160
+     ]
+    ]
+   },
+   {
+    "label": "U2 Prince",
+    "kind": "route",
+    "lines": [
+     [
+      933,
+      252,
+      937,
+      252
+     ],
+     [
+      937,
+      252,
+      937,
+      234
+     ],
+     [
+      937,
+      234,
+      921,
+      234
+     ],
+     [
+      921,
+      234,
+      921,
+      226
+     ],
+     [
+      921,
+      226,
+      925,
+      226
+     ],
+     [
+      925,
+      226,
+      925,
+      230
+     ],
+     [
+      925,
+      230,
+      930,
+      230
+     ],
+     [
+      930,
+      230,
+      930,
+      227
+     ],
+     [
+      930,
+      227,
+      937,
+      227
+     ],
+     [
+      937,
+      227,
+      937,
+      220
+     ],
+     [
+      937,
+      220,
+      929,
+      220
+     ],
+     [
+      929,
+      220,
+      929,
+      216
+     ],
+     [
+      929,
+      216,
+      947,
+      216
+     ],
+     [
+      947,
+      216,
+      947,
+      212
+     ],
+     [
+      947,
+      212,
+      939,
+      212
+     ]
+    ]
+   },
+   {
+    "label": "U2 Flowers",
+    "kind": "route",
+    "lines": [
+     [
+      911,
+      182,
+      887,
+      182
+     ],
+     [
+      887,
+      182,
+      887,
+      178
+     ],
+     [
+      887,
+      178,
+      891,
+      178
+     ],
+     [
+      891,
+      178,
+      891,
+      174
+     ],
+     [
+      891,
+      174,
+      887,
+      174
+     ],
+     [
+      887,
+      174,
+      887,
+      170
+     ],
+     [
+      887,
+      170,
+      891,
+      170
+     ],
+     [
+      891,
+      170,
+      891,
+      166
+     ],
+     [
+      891,
+      166,
+      887,
+      166
+     ],
+     [
+      887,
+      166,
+      887,
+      155
+     ],
+     [
+      887,
+      182,
+      887,
+      186
+     ],
+     [
+      887,
+      186,
+      891,
+      186
+     ],
+     [
+      891,
+      186,
+      891,
+      190
+     ],
+     [
+      891,
+      190,
+      887,
+      190
+     ],
+     [
+      887,
+      190,
+      887,
+      196
+     ],
+     [
+      887,
+      196,
+      891,
+      196
+     ],
+     [
+      891,
+      196,
+      891,
+      198
+     ],
+     [
+      891,
+      198,
+      895,
+      198
+     ],
+     [
+      895,
+      198,
+      895,
+      190
+     ],
+     [
+      895,
+      190,
+      901,
+      190
+     ],
+     [
+      901,
+      190,
+      901,
+      186
+     ],
+     [
+      901,
+      186,
+      907,
+      186
+     ],
+     [
+      907,
+      186,
+      907,
+      192
+     ],
+     [
+      907,
+      192,
+      906,
+      192
+     ],
+     [
+      939,
+      212,
+      931,
+      212
+     ],
+     [
+      931,
+      212,
+      931,
+      205
+     ],
+     [
+      887,
+      238,
+      887,
+      261
+     ],
+     [
+      965,
+      248,
+      965,
+      240
+     ],
+     [
+      965,
+      240,
+      957,
+      240
+     ],
+     [
+      957,
+      240,
+      957,
+      232
+     ],
+     [
+      957,
+      232,
+      941,
+      232
+     ],
+     [
+      941,
+      232,
+      941,
+      240
+     ],
+     [
+      941,
+      240,
+      947,
+      240
+     ],
+     [
+      947,
+      240,
+      947,
+      239
+     ],
+     [
+      963,
+      240,
+      963,
+      230
+     ],
+     [
+      963,
+      230,
+      961,
+      230
+     ],
+     [
+      961,
+      230,
+      961,
+      220
+     ],
+     [
+      961,
+      220,
+      965,
+      220
+     ],
+     [
+      965,
+      220,
+      965,
+      226
+     ],
+     [
+      965,
+      226,
+      976,
+      226
+     ],
+     [
+      981,
+      248,
+      981,
+      252
+     ],
+     [
+      981,
+      252,
+      985,
+      252
+     ],
+     [
+      985,
+      252,
+      985,
+      244
+     ],
+     [
+      985,
+      244,
+      989,
+      244
+     ],
+     [
+      989,
+      244,
+      989,
+      254
+     ],
+     [
+      989,
+      254,
+      993,
+      254
+     ],
+     [
+      993,
+      254,
+      993,
+      248
+     ],
+     [
+      993,
+      248,
+      997,
+      248
+     ],
+     [
+      997,
+      248,
+      997,
+      261
+     ],
+     [
+      969,
+      178,
+      969,
+      182
+     ],
+     [
+      969,
+      182,
+      959,
+      182
+     ],
+     [
+      959,
+      182,
+      959,
+      184
+     ],
+     [
+      959,
+      184,
+      955,
+      184
+     ],
+     [
+      955,
+      184,
+      955,
+      178
+     ],
+     [
+      955,
+      178,
+      951,
+      178
+     ],
+     [
+      951,
+      178,
+      951,
+      184
+     ],
+     [
+      951,
+      184,
+      949,
+      184
+     ],
+     [
+      949,
+      184,
+      949,
+      198
+     ],
+     [
+      949,
+      198,
+      961,
+      198
+     ],
+     [
+      961,
+      198,
+      961,
+      196
+     ],
+     [
+      961,
+      196,
+      965,
+      196
+     ],
+     [
+      965,
+      196,
+      965,
+      197
+     ],
+     [
+      989,
+      160,
+      989,
+      154
+     ],
+     [
+      989,
+      154,
+      996,
+      154
+     ],
+     [
+      969,
+      212,
+      961,
+      212
+     ],
+     [
+      961,
+      212,
+      961,
+      216
+     ],
+     [
+      961,
+      216,
+      955,
+      216
+     ],
+     [
+      955,
+      216,
+      955,
+      220
+     ],
+     [
+      955,
+      220,
+      953,
+      220
+     ],
+     [
+      953,
+      220,
+      953,
+      228
+     ],
+     [
+      953,
+      228,
+      947,
+      228
+     ],
+     [
+      947,
+      228,
+      947,
+      224
+     ],
+     [
+      947,
+      224,
+      948,
+      224
+     ]
+    ]
+   },
+   {
+    "label": "U2 Poles",
+    "kind": "route",
+    "lines": [
+     [
+      931,
+      205,
+      928,
+      205
+     ],
+     [
+      928,
+      205,
+      928,
+      204
+     ],
+     [
+      965,
+      164,
+      956,
+      164
+     ],
+     [
+      956,
+      164,
+      956,
+      174
+     ],
+     [
+      989,
+      170,
+      997,
+      170
+     ],
+     [
+      997,
+      170,
+      997,
+      164
+     ],
+     [
+      997,
+      164,
+      994,
+      164
+     ],
+     [
+      994,
+      164,
+      994,
+      162
+     ],
+     [
+      981,
+      236,
+      993,
+      236
+     ],
+     [
+      993,
+      236,
+      993,
+      226
+     ],
+     [
+      993,
+      226,
+      987,
+      226
+     ],
+     [
+      987,
+      226,
+      987,
+      233
+     ],
+     [
+      987,
+      233,
+      985,
+      233
+     ],
+     [
+      945,
+      262,
+      945,
+      247
+     ],
+     [
+      945,
+      247,
+      941,
+      247
+     ],
+     [
+      892,
+      208,
+      887,
+      208
+     ]
+    ]
+   },
+   {
+    "label": "U2 Seyan",
+    "kind": "route",
+    "lines": [
+     [
+      927,
+      252,
+      927,
+      258
+     ],
+     [
+      927,
+      258,
+      926,
+      258
+     ],
+     [
+      926,
+      258,
+      926,
+      264
+     ]
+    ]
+   },
+   {
+    "label": "U3 Entrance",
+    "kind": "route",
+    "lines": [
+     [
+      919,
+      172,
+      927,
+      172
+     ],
+     [
+      927,
+      172,
+      927,
+      158
+     ],
+     [
+      927,
+      158,
+      915,
+      158
+     ],
+     [
+      915,
+      158,
+      915,
+      156
+     ],
+     [
+      915,
+      156,
+      909,
+      156
+     ],
+     [
+      909,
+      156,
+      909,
+      154
+     ],
+     [
+      909,
+      154,
+      895,
+      154
+     ],
+     [
+      895,
+      154,
+      895,
+      166
+     ],
+     [
+      895,
+      166,
+      901,
+      166
+     ],
+     [
+      901,
+      166,
+      901,
+      178
+     ],
+     [
+      901,
+      178,
+      915,
+      178
+     ],
+     [
+      915,
+      178,
+      915,
+      177
+     ]
+    ]
+   },
+   {
+    "label": "Violet Thicket",
+    "kind": "pole",
+    "lines": [
+     [
+      927,
+      978,
+      943,
+      977
+     ],
+     [
+      943,
+      977,
+      944,
+      994
+     ],
+     [
+      944,
+      994,
+      948,
+      994
+     ],
+     [
+      948,
+      994,
+      948,
+      998
+     ],
+     [
+      948,
+      998,
+      935,
+      1002
+     ]
+    ]
+   },
+   {
+    "label": "Widow's Nest",
+    "kind": "pole",
+    "lines": [
+     [
+      879,
+      862,
+      862,
+      868
+     ],
+     [
+      862,
+      868,
+      862,
+      873
+     ],
+     [
+      862,
+      873,
+      866,
+      870
+     ]
+    ]
+   },
+   {
+    "label": "Dimling den",
+    "kind": "pole",
+    "lines": [
+     [
+      249,
+      1096,
+      245,
+      1096
+     ],
+     [
+      253,
+      1060,
+      261,
+      1060
+     ],
+     [
+      261,
+      1060,
+      261,
+      1047
+     ],
+     [
+      213,
+      1056,
+      221,
+      1056
+     ],
+     [
+      221,
+      1056,
+      221,
+      1044
+     ],
+     [
+      221,
+      1044,
+      217,
+      1044
+     ],
+     [
+      217,
+      1044,
+      217,
+      1049
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace Pole",
+    "kind": "pole",
+    "lines": [
+     [
+      185,
+      365,
+      198,
+      365
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 1",
+    "kind": "route",
+    "lines": [
+     [
+      164,
+      417,
+      164,
+      395
+     ],
+     [
+      164,
+      395,
+      179,
+      395
+     ],
+     [
+      179,
+      395,
+      189,
+      402
+     ],
+     [
+      189,
+      402,
+      192,
+      395
+     ],
+     [
+      192,
+      395,
+      192,
+      384
+     ],
+     [
+      192,
+      384,
+      184,
+      377
+     ],
+     [
+      184,
+      377,
+      184,
+      355
+     ],
+     [
+      184,
+      355,
+      196,
+      355
+     ],
+     [
+      196,
+      355,
+      196,
+      316
+     ],
+     [
+      196,
+      316,
+      182,
+      316
+     ],
+     [
+      182,
+      316,
+      182,
+      308
+     ],
+     [
+      182,
+      308,
+      171,
+      308
+     ],
+     [
+      171,
+      308,
+      171,
+      316
+     ],
+     [
+      171,
+      316,
+      177,
+      316
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 2",
+    "kind": "route",
+    "lines": [
+     [
+      163,
+      400,
+      154,
+      400
+     ],
+     [
+      154,
+      400,
+      154,
+      388
+     ],
+     [
+      154,
+      388,
+      126,
+      388
+     ],
+     [
+      126,
+      388,
+      126,
+      387
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 3",
+    "kind": "route",
+    "lines": [
+     [
+      164,
+      394,
+      164,
+      358
+     ],
+     [
+      164,
+      358,
+      145,
+      358
+     ],
+     [
+      145,
+      358,
+      145,
+      359
+     ],
+     [
+      145,
+      359,
+      136,
+      359
+     ],
+     [
+      136,
+      359,
+      136,
+      356
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 4 A",
+    "kind": "route",
+    "lines": [
+     [
+      164,
+      357,
+      164,
+      348
+     ],
+     [
+      164,
+      348,
+      179,
+      348
+     ],
+     [
+      179,
+      348,
+      179,
+      360
+     ],
+     [
+      179,
+      360,
+      175,
+      360
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 4b",
+    "kind": "route",
+    "lines": [
+     [
+      939,
+      433,
+      943,
+      433
+     ],
+     [
+      943,
+      433,
+      943,
+      441
+     ],
+     [
+      943,
+      441,
+      934,
+      441
+     ],
+     [
+      934,
+      441,
+      934,
+      450
+     ],
+     [
+      934,
+      450,
+      922,
+      450
+     ],
+     [
+      922,
+      450,
+      922,
+      441
+     ],
+     [
+      922,
+      441,
+      911,
+      441
+     ],
+     [
+      911,
+      441,
+      911,
+      446
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 5",
+    "kind": "route",
+    "lines": [
+     [
+      910,
+      441,
+      900,
+      441
+     ],
+     [
+      900,
+      441,
+      900,
+      435
+     ],
+     [
+      900,
+      435,
+      906,
+      435
+     ],
+     [
+      906,
+      435,
+      906,
+      433
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 6",
+    "kind": "route",
+    "lines": [
+     [
+      934,
+      451,
+      934,
+      456
+     ],
+     [
+      934,
+      456,
+      937,
+      456
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 7",
+    "kind": "route",
+    "lines": [
+     [
+      934,
+      440,
+      934,
+      432
+     ],
+     [
+      934,
+      432,
+      919,
+      432
+     ],
+     [
+      919,
+      432,
+      919,
+      416
+     ],
+     [
+      919,
+      416,
+      913,
+      416
+     ],
+     [
+      913,
+      416,
+      913,
+      419
+     ],
+     [
+      913,
+      419,
+      912,
+      419
+     ],
+     [
+      913,
+      419,
+      913,
+      424
+     ],
+     [
+      913,
+      424,
+      909,
+      424
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 8",
+    "kind": "route",
+    "lines": [
+     [
+      164,
+      347,
+      164,
+      344
+     ],
+     [
+      164,
+      344,
+      153,
+      344
+     ],
+     [
+      153,
+      344,
+      153,
+      322
+     ]
+    ]
+   },
+   {
+    "label": "Emerald Palace 9",
+    "kind": "route",
+    "lines": [
+     [
+      928,
+      431,
+      928,
+      405
+     ],
+     [
+      928,
+      421,
+      936,
+      421
+     ]
+    ]
+   },
+   {
+    "label": "",
+    "kind": "route",
+    "lines": [
+     [
+      263,
+      167,
+      263,
+      168
+     ],
+     [
+      263,
+      168,
+      265,
+      170
+     ],
+     [
+      265,
+      170,
+      265,
+      172
+     ]
+    ]
+   }
+  ],
+  "givers": [
+   {
+    "giver": "Tsulu",
+    "wants": "Defender",
+    "x": 238,
+    "y": 725,
+    "rewards": [
+     {
+      "reward": "Bloodstone Amulet",
+      "place": "Winding Valley"
+     }
+    ]
+   },
+   {
+    "giver": "Regal",
+    "wants": "The Spellblade",
+    "x": 798,
+    "y": 688,
+    "rewards": [
+     {
+      "reward": "Haste(?)",
+      "place": "Winding Valley"
+     }
+    ]
+   },
+   {
+    "giver": "Sirjan",
+    "wants": "Serrated Slab",
+    "x": 760,
+    "y": 285,
+    "rewards": [
+     {
+      "reward": "Enhance/?",
+      "place": "Cursed Tomb"
+     }
+    ]
+   },
+   {
+    "giver": "Inga",
+    "wants": "Stone Dagger",
+    "x": 764,
+    "y": 271,
+    "rewards": [
+     {
+      "reward": "Taunt",
+      "place": "Lynbore Park"
+     }
+    ]
+   },
+   {
+    "giver": "Jamil",
+    "wants": "Gold Amulet",
+    "x": 760,
+    "y": 250,
+    "rewards": [
+     {
+      "reward": "Economize",
+      "place": "Thieves House"
+     }
+    ]
+   },
+   {
+    "giver": "Rassa",
+    "wants": "Onyx Egg",
+    "x": 175,
+    "y": 727,
+    "rewards": [
+     {
+      "reward": "Onyx Cloak",
+      "place": "Onyx Nest"
+     }
+    ]
+   },
+   {
+    "giver": "Vora",
+    "wants": "Necronomicon",
+    "x": 192,
+    "y": 727,
+    "rewards": [
+     {
+      "reward": "Silver Belt Gold Star",
+      "place": "Forbidden Tomes"
+     }
+    ]
+   },
+   {
+    "giver": "Makira",
+    "wants": "???",
+    "x": 191,
+    "y": 746,
+    "rewards": [
+     {
+      "reward": "Gold Belt Silver Star",
+      "place": "Volcano"
+     }
+    ]
+   },
+   {
+    "giver": "Zorani",
+    "wants": "Black Plant",
+    "x": 191,
+    "y": 709,
+    "rewards": [
+     {
+      "reward": "Exp",
+      "place": "Black plants"
+     }
+    ]
+   },
+   {
+    "giver": "Shafira",
+    "wants": "Shadow Talons",
+    "x": 219,
+    "y": 729,
+    "rewards": [
+     {
+      "reward": "Verdant Amulet",
+      "place": "Emerald Cave(claws)"
+     }
+    ]
+   },
+   {
+    "giver": "Dracus",
+    "wants": "The Emperor's Crown",
+    "x": 219,
+    "y": 743,
+    "rewards": [
+     {
+      "reward": "?",
+      "place": "Emerald Palace"
+     }
+    ]
+   },
+   {
+    "giver": "Navarre",
+    "wants": "Venom Compendium",
+    "x": 237,
+    "y": 711,
+    "rewards": [
+     {
+      "reward": "Seabreeze Amulet",
+      "place": "Emerald Cave(book)"
+     }
+    ]
+   },
+   {
+    "giver": "Amity",
+    "wants": "Gold Belt",
+    "x": 778,
+    "y": 317,
+    "rewards": [
+     {
+      "reward": "Slow/?",
+      "place": "Lynbore Library"
+     }
+    ]
+   },
+   {
+    "giver": "Jefferson",
+    "wants": "Bronze Ruby Armor",
+    "x": 795,
+    "y": 309,
+    "rewards": [
+     {
+      "reward": "Repair",
+      "place": "Joe's House"
+     }
+    ]
+   },
+   {
+    "giver": "Steven",
+    "wants": "Barbarian Sword",
+    "x": 794,
+    "y": 342,
+    "rewards": [
+     {
+      "reward": "Lockpicking",
+      "place": "Templar Outlaws"
+     }
+    ]
+   },
+   {
+    "giver": "Ingrid",
+    "wants": "Decorative Sword",
+    "x": 838,
+    "y": 356,
+    "rewards": [
+     {
+      "reward": "Dispel/Immunity",
+      "place": "Skeleton Lord"
+     }
+    ]
+   },
+   {
+    "giver": "Leopold",
+    "wants": "Rusted Spikes",
+    "x": 817,
+    "y": 322,
+    "rewards": [
+     {
+      "reward": "Curse/Surround Hit",
+      "place": "Haunted Castle"
+     }
+    ]
+   },
+   {
+    "giver": "Gunther",
+    "wants": "Amulet of Immunity",
+    "x": 820,
+    "y": 306,
+    "rewards": [
+     {
+      "reward": "Heal",
+      "place": "Dungeon of Doors"
+     }
+    ]
+   },
+   {
+    "giver": "Nasir",
+    "wants": "Jane's Obliderator",
+    "x": 810,
+    "y": 289,
+    "rewards": [
+     {
+      "reward": "Identify",
+      "place": "Magic Maze"
+     }
+    ]
+   },
+   {
+    "giver": "Manfred",
+    "wants": "Silver Small Ruby Ring",
+    "x": 811,
+    "y": 306,
+    "rewards": [
+     {
+      "reward": "Sense Magic",
+      "place": "Mines"
+     }
+    ]
+   },
+   {
+    "giver": "Serena",
+    "wants": "Sword of Stealth",
+    "x": 776,
+    "y": 273,
+    "rewards": [
+     {
+      "reward": "Resistance",
+      "place": "Serena's House"
+     }
+    ]
+   },
+   {
+    "giver": "Cirrus",
+    "wants": "Agate Amulet",
+    "x": 760,
+    "y": 242,
+    "rewards": [
+     {
+      "reward": "Bless",
+      "place": "Thieves House"
+     }
+    ]
+   },
+   {
+    "giver": "Gordon",
+    "wants": "Potion of Life",
+    "x": 795,
+    "y": 239,
+    "rewards": [
+     {
+      "reward": "Rest",
+      "place": "Potion of life"
+     }
+    ]
+   },
+   {
+    "giver": "Edna",
+    "wants": "Oak Buckler",
+    "x": 811,
+    "y": 244,
+    "rewards": [
+     {
+      "reward": "Shield/?",
+      "place": "Hedge Maze"
+     }
+    ]
+   },
+   {
+    "giver": "Guard Captain",
+    "wants": "Argha's Knife",
+    "x": 632,
+    "y": 497,
+    "rewards": [
+     {
+      "reward": "Aston Recall",
+      "place": "South of Aston"
+     }
+    ]
+   },
+   {
+    "giver": "April",
+    "wants": "Yellow Tulip",
+    "x": 606,
+    "y": 534,
+    "rewards": [
+     {
+      "reward": "Pure Tulip Potion",
+      "place": "Arachnid Den"
+     }
+    ]
+   },
+   {
+    "giver": "Richie",
+    "wants": "Ruby Kite Shield",
+    "x": 587,
+    "y": 551,
+    "rewards": [
+     {
+      "reward": "Appraisal",
+      "place": "Butler's Mansion"
+     }
+    ]
+   },
+   {
+    "giver": "Ratling Outcast",
+    "wants": "Gaudy Belt",
+    "x": 528,
+    "y": 556,
+    "rewards": [
+     {
+      "reward": "Big Gem",
+      "place": "U1"
+     }
+    ]
+   },
+   {
+    "giver": "Alphonse",
+    "wants": "Butcher Cleaver",
+    "x": 514,
+    "y": 554,
+    "rewards": [
+     {
+      "reward": "Glow Ring",
+      "place": "Butler's Mansion"
+     }
+    ]
+   },
+   {
+    "giver": "Robin",
+    "wants": "Ratling Collector",
+    "x": 648,
+    "y": 447,
+    "rewards": [
+     {
+      "reward": "Rpot",
+      "place": "Underground 1"
+     }
+    ]
+   },
+   {
+    "giver": "Cherri",
+    "wants": "Spider's Fang",
+    "x": 625,
+    "y": 469,
+    "rewards": [
+     {
+      "reward": "Amulet of Resistance",
+      "place": "Webbed Bush"
+     }
+    ]
+   },
+   {
+    "giver": "Elric",
+    "wants": "Pink Orchid",
+    "x": 617,
+    "y": 474,
+    "rewards": [
+     {
+      "reward": "Pure Orchid Potion",
+      "place": "Mad Hatter's House"
+     }
+    ]
+   },
+   {
+    "giver": "Oscar",
+    "wants": "Templar Heater",
+    "x": 528,
+    "y": 445,
+    "rewards": [
+     {
+      "reward": "Serpentine Amulet",
+      "place": "Forgotten Canyon"
+     }
+    ]
+   },
+   {
+    "giver": "Bradley",
+    "wants": "Warden Note",
+    "x": 467,
+    "y": 399,
+    "rewards": [
+     {
+      "reward": "Penitent Belt",
+      "place": "Astonia Penitentiary"
+     }
+    ]
+   },
+   {
+    "giver": "Rocky",
+    "wants": "Golem Potion",
+    "x": 586,
+    "y": 474,
+    "rewards": [
+     {
+      "reward": "Moodstone Ring",
+      "place": "Mines 2"
+     }
+    ]
+   },
+   {
+    "giver": "Castor",
+    "wants": "Traveller's Guide",
+    "x": 588,
+    "y": 572,
+    "rewards": [
+     {
+      "reward": "Castor's Advantage",
+      "place": "Ancient Archives"
+     }
+    ]
+   },
+   {
+    "giver": "Grover",
+    "wants": "Sapphire Golden Helmet",
+    "x": 607,
+    "y": 564,
+    "rewards": [
+     {
+      "reward": "Amulet of Waterbreathing",
+      "place": "Jagged Pass"
+     }
+    ]
+   },
+   {
+    "giver": "Lucci",
+    "wants": "Glittering Cleaver",
+    "x": 553,
+    "y": 435,
+    "rewards": [
+     {
+      "reward": "Metabolism",
+      "place": "Lakebed"
+     }
+    ]
+   },
+   {
+    "giver": "Roxie",
+    "wants": "Ruby Axe",
+    "x": 533,
+    "y": 468,
+    "rewards": [
+     {
+      "reward": "Catseye Amulet",
+      "place": "Grolm Labratory"
+     }
+    ]
+   },
+   {
+    "giver": "Ludolf",
+    "wants": "Cultist's Prayer",
+    "x": 525,
+    "y": 611,
+    "rewards": [
+     {
+      "reward": "Fortune",
+      "place": "Crumbling Cathedral"
+     }
+    ]
+   },
+   {
+    "giver": "Gomez",
+    "wants": "Golden Huge Diamond Ring",
+    "x": 553,
+    "y": 551,
+    "rewards": [
+     {
+      "reward": "Lovers",
+      "place": "Mines"
+     }
+    ]
+   },
+   {
+    "giver": "Oswald",
+    "wants": "Mug of Cistern Water",
+    "x": 594,
+    "y": 615,
+    "rewards": [
+     {
+      "reward": "Leather Necklace",
+      "place": "Old Well"
+     }
+    ]
+   },
+   {
+    "giver": "Donna",
+    "wants": "Gargoyle Statue",
+    "x": 554,
+    "y": 474,
+    "rewards": [
+     {
+      "reward": "Devil",
+      "place": "Mines 3"
+     }
+    ]
+   },
+   {
+    "giver": "Flanders",
+    "wants": "Ancient Ornaments",
+    "x": 576,
+    "y": 593,
+    "rewards": [
+     {
+      "reward": "Hermit",
+      "place": "Strider Hatchery"
+     }
+    ]
+   },
+   {
+    "giver": "Western Watch",
+    "wants": "???",
+    "x": 531,
+    "y": 416,
+    "rewards": [
+     {
+      "reward": "Hanged Man",
+      "place": "Black Stronghold(Malte)"
+     }
+    ]
+   },
+   {
+    "giver": "Rufus",
+    "wants": "Royal Targe",
+    "x": 533,
+    "y": 555,
+    "rewards": [
+     {
+      "reward": "Strength",
+      "place": "Gargoyle's Nest"
+     }
+    ]
+   },
+   {
+    "giver": "Eastern Watch",
+    "wants": "Sapphire Chalice",
+    "x": 528,
+    "y": 588,
+    "rewards": [
+     {
+      "reward": "Gold",
+      "place": "Sadem Ridge"
+     }
+    ]
+   },
+   {
+    "giver": "Marline",
+    "wants": "Rattan Bo",
+    "x": 611,
+    "y": 549,
+    "rewards": [
+     {
+      "reward": "High Priestess",
+      "place": "Southern Swamp"
+     }
+    ]
+   },
+   {
+    "giver": "Superintendant",
+    "wants": "Ruby Chalice",
+    "x": 644,
+    "y": 492,
+    "rewards": [
+     {
+      "reward": "Gold",
+      "place": "Thug's Hideaway"
+     }
+    ]
+   },
+   {
+    "giver": "Monica",
+    "wants": "Greenling Collector",
+    "x": 648,
+    "y": 436,
+    "rewards": [
+     {
+      "reward": "Gpot",
+      "place": "Underground 2"
+     }
+    ]
+   },
+   {
+    "giver": "Shera",
+    "wants": "Fire Egg",
+    "x": 527,
+    "y": 436,
+    "rewards": [
+     {
+      "reward": "Fire Cloak",
+      "place": "Gargoyle's Nest"
+     }
+    ]
+   },
+   {
+    "giver": "Maude",
+    "wants": "Emerald Chalice",
+    "x": 574,
+    "y": 631,
+    "rewards": [
+     {
+      "reward": "Gold",
+      "place": "Buried Bush"
+     }
+    ]
+   },
+   {
+    "giver": "Tacticia",
+    "wants": "Shiva's Sceptre",
+    "x": 550,
+    "y": 410,
+    "rewards": [
+     {
+      "reward": "Pre-arch Signet",
+      "place": "Black Stronghold"
+     }
+    ]
+   },
+   {
+    "giver": "Diplomat",
+    "wants": "Sign of Skua",
+    "x": 550,
+    "y": 595,
+    "rewards": [
+     {
+      "reward": "Dire Belt",
+      "place": "Lizards Temple"
+     }
+    ]
+   },
+   {
+    "giver": "Aster",
+    "wants": "Lion's Paws",
+    "x": 642,
+    "y": 600,
+    "rewards": [
+     {
+      "reward": "Magician",
+      "place": "Ice Gargoyle's Nest"
+     }
+    ]
+   },
+   {
+    "giver": "Star Amulet",
+    "wants": "",
+    "x": 610,
+    "y": 434
+   },
+   {
+    "giver": "Star Amulet",
+    "wants": "",
+    "x": 600,
+    "y": 434
+   },
+   {
+    "giver": "Star Amulet",
+    "wants": "",
+    "x": 589,
+    "y": 436
+   },
+   {
+    "giver": "Star Amulet",
+    "wants": "",
+    "x": 574,
+    "y": 434
+   },
+   {
+    "giver": "Star Amulet",
+    "wants": "",
+    "x": 565,
+    "y": 434
+   },
+   {
+    "giver": "Star Amulet",
+    "wants": "",
+    "x": 594,
+    "y": 414
+   },
+   {
+    "giver": "Star Amulet",
+    "wants": "",
+    "x": 628,
+    "y": 437
+   },
+   {
+    "giver": "Rose",
+    "wants": "Green Plant",
+    "x": 630,
+    "y": 446,
+    "rewards": [
+     {
+      "reward": "Exp",
+      "place": "U2"
+     }
+    ]
+   },
+   {
+    "giver": "Faiza",
+    "wants": "Scorpion Heads",
+    "x": 532,
+    "y": 573,
+    "rewards": [
+     {
+      "reward": "Gold",
+      "place": "Scorpion Burrow & Hive"
+     }
+    ]
+   },
+   {
+    "giver": "Vincent",
+    "wants": "Quicksilver Sai",
+    "x": 696,
+    "y": 774,
+    "rewards": [
+     {
+      "reward": "Reverse Fool",
+      "place": "Dimling's Den"
+     }
+    ]
+   },
+   {
+    "giver": "Brenna",
+    "wants": "Khopesh",
+    "x": 765,
+    "y": 780,
+    "rewards": [
+     {
+      "reward": "Reverse Emperor",
+      "place": "Empty Outset"
+     }
+    ]
+   },
+   {
+    "giver": "Rikus",
+    "wants": "Mage Masher",
+    "x": 761,
+    "y": 795,
+    "rewards": [
+     {
+      "reward": "Reverse Empress",
+      "place": "Ziggurat"
+     }
+    ]
+   },
+   {
+    "giver": "Jasper",
+    "wants": "Antique Amulet",
+    "x": 627,
+    "y": 838,
+    "rewards": [
+     {
+      "reward": "Reverse Death",
+      "place": "Smuggler Hovel"
+     }
+    ]
+   },
+   {
+    "giver": "Dwyn",
+    "wants": "Antiques",
+    "x": 667,
+    "y": 810,
+    "rewards": [
+     {
+      "reward": "Gold",
+      "place": "Smuggler Hovel"
+     }
+    ]
+   },
+   {
+    "giver": "Caine",
+    "wants": "Bloody Scythe",
+    "x": 839,
+    "y": 869,
+    "rewards": [
+     {
+      "reward": "HP scroll",
+      "place": "Violet Thicket"
+     }
+    ]
+   },
+   {
+    "giver": "Calliope",
+    "wants": "Evergreen",
+    "x": 720,
+    "y": 798,
+    "rewards": [
+     {
+      "reward": "Verdant Novella",
+      "place": "Lizard Catacomb"
+     }
+    ]
+   },
+   {
+    "giver": "Danica",
+    "wants": "Sogling Collector",
+    "x": 839,
+    "y": 732,
+    "rewards": [
+     {
+      "reward": "Spot",
+      "place": "Underground 3"
+     }
+    ]
+   },
+   {
+    "giver": "Wicker",
+    "wants": "Proof",
+    "x": 821,
+    "y": 762,
+    "rewards": [
+     {
+      "reward": "Mana Scroll",
+      "place": "Merlin's Magic Shoppe"
+     }
+    ]
+   },
+   {
+    "giver": "Blanche",
+    "wants": "Ice Egg",
+    "x": 717,
+    "y": 775,
+    "rewards": [
+     {
+      "reward": "Ice Cloak",
+      "place": "Ice Nest"
+     }
+    ]
+   },
+   {
+    "giver": "Marco",
+    "wants": "Shotel",
+    "x": 843,
+    "y": 797,
+    "rewards": [
+     {
+      "reward": "Reverse Hermit",
+      "place": "Wellspring Chasm"
+     }
+    ]
+   },
+   {
+    "giver": "Kid",
+    "wants": "The Flagbearer",
+    "x": 841,
+    "y": 749,
+    "rewards": [
+     {
+      "reward": "Agi Scroll",
+      "place": "Coastal Cave"
+     }
+    ]
+   },
+   {
+    "giver": "Charlotte",
+    "wants": "Memoire",
+    "x": 839,
+    "y": 814,
+    "rewards": [
+     {
+      "reward": "Reverse Tower",
+      "place": "Widow's Nest"
+     }
+    ]
+   },
+   {
+    "giver": "Soyala",
+    "wants": "Rising Phoenix Shield",
+    "x": 664,
+    "y": 831,
+    "rewards": [
+     {
+      "reward": "Reverse Judgement",
+      "place": "Cold Cavern"
+     }
+    ]
+   },
+   {
+    "giver": "Solaire",
+    "wants": "Belt of the Sun",
+    "x": 839,
+    "y": 848,
+    "rewards": [
+     {
+      "reward": "Amulet of the True Sun",
+      "place": "Untained Island(Sun)"
+     }
+    ]
+   },
+   {
+    "giver": "Luna",
+    "wants": "Belt of the Moon",
+    "x": 842,
+    "y": 838,
+    "rewards": [
+     {
+      "reward": "Amulet of the False Moon",
+      "place": "Untained Island(Moon)"
+     }
+    ]
+   },
+   {
+    "giver": "Marshall",
+    "wants": "The Wall",
+    "x": 839,
+    "y": 776,
+    "rewards": [
+     {
+      "reward": "Will Scroll",
+      "place": "The Aqueduct"
+     }
+    ]
+   },
+   {
+    "giver": "Runa",
+    "wants": "Burnt Book",
+    "x": 668,
+    "y": 847,
+    "rewards": [
+     {
+      "reward": "Reverse Justice",
+      "place": "Ninjas(book)"
+     }
+    ]
+   },
+   {
+    "giver": "Zephan",
+    "wants": "Haladie",
+    "x": 668,
+    "y": 868,
+    "rewards": [
+     {
+      "reward": "Reverse Devil",
+      "place": "Ninjas(weapon)"
+     }
+    ]
+   },
+   {
+    "giver": "Brye",
+    "wants": "Ancient Aegis",
+    "x": 821,
+    "y": 868,
+    "rewards": [
+     {
+      "reward": "Str Scroll",
+      "place": "Temple in the Sky"
+     }
+    ]
+   },
+   {
+    "giver": "Hamako",
+    "wants": "Coral Axe",
+    "x": 773,
+    "y": 809,
+    "rewards": [
+     {
+      "reward": "Brav Scroll",
+      "place": "Underwater Pentagram Quest"
+     }
+    ]
+   },
+   {
+    "giver": "Ichi",
+    "wants": "Gungnir",
+    "x": 687,
+    "y": 810,
+    "rewards": [
+     {
+      "reward": "Amulet of Faith",
+      "place": "Edge of the World"
+     }
+    ]
+   },
+   {
+    "giver": "Belle",
+    "wants": "Frozen Flower",
+    "x": 697,
+    "y": 806,
+    "rewards": [
+     {
+      "reward": "Gold",
+      "place": "Northern Tundra"
+     }
+    ]
+   },
+   {
+    "giver": "Marle",
+    "wants": "Sky's Reflection",
+    "x": 698,
+    "y": 796,
+    "rewards": [
+     {
+      "reward": "Ring of Warmth",
+      "place": "Desolate Peak"
+     }
+    ]
+   },
+   {
+    "giver": "Trafalgar",
+    "wants": "Cait Sickle",
+    "x": 844,
+    "y": 765,
+    "rewards": [
+     {
+      "reward": "Int Scroll",
+      "place": "Pirate's Galleon"
+     }
+    ]
+   },
+   {
+    "giver": "Gilligan",
+    "wants": "Untained Coconut",
+    "x": 816,
+    "y": 834,
+    "rewards": [
+     {
+      "reward": "Gold",
+      "place": "Untainted Island"
+     }
+    ]
+   },
+   {
+    "giver": "Jabilo",
+    "wants": "Putrid Ire",
+    "x": 818,
+    "y": 847,
+    "rewards": [
+     {
+      "reward": "Reverse High Priestess",
+      "place": "Thaumaturge's Hut"
+     }
+    ]
+   },
+   {
+    "giver": "Damor",
+    "wants": "Black Candle",
+    "x": 599,
+    "y": 451,
+    "rewards": [
+     {
+      "reward": "Arch Signet",
+      "place": "Black Stronghold Basement"
+     }
+    ]
+   }
+  ],
+  "items": [
+   {
+    "name": "Cloak of the Clear Blue Sky",
+    "sprite": 5638,
+    "description": "A cloak, seemingly made of clouds. It's lighter than air.",
+    "stats": [
+     {
+      "name": "Braveness",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": 45,
+      "rankName": ""
+     },
+     {
+      "name": "Willpower",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": 45,
+      "rankName": ""
+     },
+     {
+      "name": "Intuition",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 0,
+      "required": 45,
+      "rankName": ""
+     },
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": 45,
+      "rankName": ""
+     },
+     {
+      "name": "Strength",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 0,
+      "required": 45,
+      "rankName": ""
+     },
+     {
+      "name": "Endurance",
+      "kind": "Plain",
+      "passive": 15,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Armor Value",
+      "kind": "Plain",
+      "passive": 8,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "All Speed",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Spell Mod",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Cooldown",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 90,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     }
+    ],
+    "effects": [],
+    "mods": [
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Damascus Armor of Osiris",
+    "sprite": 5641,
+    "description": "A full plate made of masterfully crafted ivory steel. Indestructable and very strong, it's adorned with the symbol of Osiris.",
+    "stats": [
+     {
+      "name": "Braveness",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Willpower",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Intuition",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Strength",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Endurance",
+      "kind": "Plain",
+      "passive": 25,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Mana",
+      "kind": "Plain",
+      "passive": 100,
+      "active": 0,
+      "required": 250,
+      "rankName": ""
+     },
+     {
+      "name": "Resistance",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Heal",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Meditate",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Immunity",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Economize",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Armor Value",
+      "kind": "Plain",
+      "passive": 20,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Hit Bonus",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Parry Bonus",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 120,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Min. Rank",
+      "kind": "Rank",
+      "passive": 16,
+      "active": 0,
+      "required": null,
+      "rankName": "Major General"
+     }
+    ],
+    "effects": [],
+    "mods": [
+     "Can be whetstoned",
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Damascus Helmet of Osiris",
+    "sprite": 5640,
+    "description": "A helmet made of masterfully crafted ivory steel. Indestructable and very strong, it's adorned with the symbol of Osiris.",
+    "stats": [
+     {
+      "name": "Braveness",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Willpower",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Intuition",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Strength",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Hitpoints",
+      "kind": "Plain",
+      "passive": 100,
+      "active": 0,
+      "required": 250,
+      "rankName": ""
+     },
+     {
+      "name": "Endurance",
+      "kind": "Plain",
+      "passive": 25,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Resistance",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Heal",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Regenerate",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Immunity",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Economize",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Armor Value",
+      "kind": "Plain",
+      "passive": 10,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Hit Bonus",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Parry Bonus",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Cast Speed",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Cooldown",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 120,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Min. Rank",
+      "kind": "Rank",
+      "passive": 16,
+      "active": 0,
+      "required": null,
+      "rankName": "Major General"
+     }
+    ],
+    "effects": [],
+    "mods": [
+     "Can be whetstoned",
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Flawless Amethyst",
+    "sprite": 446,
+    "description": "A flawless amethyst.",
+    "stats": [
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 75,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     }
+    ],
+    "effects": [],
+    "mods": [],
+    "blessings": []
+   },
+   {
+    "name": "Flawless Opal",
+    "sprite": 3857,
+    "description": "A flawless opal.",
+    "stats": [
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 75,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     }
+    ],
+    "effects": [],
+    "mods": [],
+    "blessings": []
+   },
+   {
+    "name": "Gauntlets of Fatigue",
+    "sprite": 5554,
+    "description": "A pair of gauntlets with scaled guards. They're covered in a thin liquid memberane.",
+    "stats": [
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Strength",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Armor Value",
+      "kind": "Plain",
+      "passive": 8,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Hit Bonus",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Atk Speed",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Spell Bonus",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Cooldown",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 120,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Min. Rank",
+      "kind": "Rank",
+      "passive": 16,
+      "active": 0,
+      "required": null,
+      "rankName": "Major General"
+     }
+    ],
+    "effects": [
+     "When equipped, your hits inflict a self-scaling Fatigue, causing enemies to deal less damage."
+    ],
+    "mods": [
+     "Can't be soulstoned",
+     "Can't be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Golden Belt, Silver Star",
+    "sprite": 1017,
+    "description": "A belt made of gold with a silver buckle in the shape of a star. It has a magic aura.",
+    "stats": [
+     {
+      "name": "Braveness",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 45,
+      "rankName": ""
+     },
+     {
+      "name": "Willpower",
+      "kind": "Plain",
+      "passive": -3,
+      "active": 0,
+      "required": 45,
+      "rankName": ""
+     },
+     {
+      "name": "Intuition",
+      "kind": "Plain",
+      "passive": -3,
+      "active": 0,
+      "required": 45,
+      "rankName": ""
+     },
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Strength",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 60,
+      "rankName": ""
+     },
+     {
+      "name": "Hitpoints",
+      "kind": "Plain",
+      "passive": -20,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Endurance",
+      "kind": "Plain",
+      "passive": 35,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Mana",
+      "kind": "Plain",
+      "passive": 20,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Armor Value",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "All Speed",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 90,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     }
+    ],
+    "effects": [],
+    "mods": [
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Huge Sphalerite",
+    "sprite": 5866,
+    "description": "A huge sphalerite.",
+    "stats": [
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 60,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     }
+    ],
+    "effects": [],
+    "mods": [],
+    "blessings": []
+   },
+   {
+    "name": "Lesser Belt of Hitpoints",
+    "sprite": 780,
+    "description": "A belt of hitpoints made of a strange metal. It has something magical about it.",
+    "stats": [
+     {
+      "name": "Hitpoints",
+      "kind": "Plain",
+      "passive": 75,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Move Speed",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 30,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     }
+    ],
+    "effects": [],
+    "mods": [
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Mercenary's Signet",
+    "sprite": 7051,
+    "description": "An elaborate silver ring engraved with odd markings.",
+    "stats": [
+     {
+      "name": "Braveness",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Willpower",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Intuition",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Strength",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Hitpoints",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Endurance",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Mana",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Immunity",
+      "kind": "Plain",
+      "passive": 1,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Blind",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Hit Bonus",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Parry Bonus",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "All Speed",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Spell Apt",
+      "kind": "Plain",
+      "passive": 1,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 75,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Min. Rank",
+      "kind": "Rank",
+      "passive": 11,
+      "active": 0,
+      "required": null,
+      "rankName": "Captain"
+     }
+    ],
+    "effects": [
+     "You may only equip one Mercenary's Signet at a time."
+    ],
+    "mods": [
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Seyan'du's Signet",
+    "sprite": 7059,
+    "description": "An elaborate golden ring engraved with odd markings.",
+    "stats": [
+     {
+      "name": "Braveness",
+      "kind": "Plain",
+      "passive": 6,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Willpower",
+      "kind": "Plain",
+      "passive": 6,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Intuition",
+      "kind": "Plain",
+      "passive": 6,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 6,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Strength",
+      "kind": "Plain",
+      "passive": 6,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Precision",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Zephyr",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Lethargy",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Pact",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Warcry",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Pulse",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Companion Master",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Leap",
+      "kind": "Plain",
+      "passive": 3,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Hit Bonus",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Parry Bonus",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Dmg Bonus",
+      "kind": "Percent",
+      "passive": 20,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Dmg Reduce",
+      "kind": "Percent",
+      "passive": 20,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 105,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Min. Rank",
+      "kind": "Rank",
+      "passive": 15,
+      "active": 0,
+      "required": null,
+      "rankName": "Brigadier General"
+     }
+    ],
+    "effects": [
+     "You may only equip one Seyan'du's Signet at a time."
+    ],
+    "mods": [
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Silver Big Amethyst Ring",
+    "sprite": 16744,
+    "description": "A silver ring adorned with a big amethyst.",
+    "stats": [
+     {
+      "name": "Intuition",
+      "kind": "Plain",
+      "passive": 7,
+      "active": 10,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Glow",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 20,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 35,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Min. Rank",
+      "kind": "Rank",
+      "passive": 6,
+      "active": 0,
+      "required": null,
+      "rankName": "Master Sergeant"
+     }
+    ],
+    "effects": [],
+    "mods": [
+     "Can't be soulstoned",
+     "Can't be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Steel Claws",
+    "sprite": null,
+    "description": "",
+    "stats": [],
+    "effects": [],
+    "mods": [],
+    "blessings": [
+     "Gorn"
+    ]
+   },
+   {
+    "name": "Sword of Seyan'Du",
+    "sprite": 1726,
+    "description": "A huge two-handed sword, engraved with runes and magic symbols.",
+    "stats": [
+     {
+      "name": "Braveness",
+      "kind": "Plain",
+      "passive": 15,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Willpower",
+      "kind": "Plain",
+      "passive": 15,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Intuition",
+      "kind": "Plain",
+      "passive": 15,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 15,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Strength",
+      "kind": "Plain",
+      "passive": 15,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Two-Handed",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 0,
+      "required": 1,
+      "rankName": ""
+     },
+     {
+      "name": "Weapon Value",
+      "kind": "Plain",
+      "passive": 111,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Base Crit",
+      "kind": "Plain",
+      "passive": 2,
+      "active": 2,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Hit Bonus",
+      "kind": "Plain",
+      "passive": 10,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Parry Bonus",
+      "kind": "Plain",
+      "passive": 10,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Crit Bonus",
+      "kind": "Percent",
+      "passive": 1000,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Crit Multi",
+      "kind": "Percent",
+      "passive": 200,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Spell Mod",
+      "kind": "Plain",
+      "passive": 10,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 100,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     }
+    ],
+    "effects": [],
+    "mods": [
+     "Can be whetstoned",
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   },
+   {
+    "name": "Winged Boots",
+    "sprite": 3822,
+    "description": "A pair of boots with wings on them. They look quite agile.",
+    "stats": [
+     {
+      "name": "Braveness",
+      "kind": "Plain",
+      "passive": 0,
+      "active": 0,
+      "required": 75,
+      "rankName": ""
+     },
+     {
+      "name": "Agility",
+      "kind": "Plain",
+      "passive": 8,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Endurance",
+      "kind": "Plain",
+      "passive": 25,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Stealth",
+      "kind": "Plain",
+      "passive": 15,
+      "active": 0,
+      "required": 0,
+      "rankName": ""
+     },
+     {
+      "name": "Armor Value",
+      "kind": "Plain",
+      "passive": 5,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Parry Bonus",
+      "kind": "Plain",
+      "passive": 4,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     },
+     {
+      "name": "Complexity",
+      "kind": "Single",
+      "passive": 105,
+      "active": 0,
+      "required": null,
+      "rankName": ""
+     }
+    ],
+    "effects": [],
+    "mods": [
+     "Can't be soulstoned",
+     "Can be enchanted"
+    ],
+    "blessings": []
+   }
+  ],
+  "puzzles": [
+   {
+    "name": "Tower candles",
+    "columns": 6,
+    "top": "Finish",
+    "bottom": "Start",
+    "rows": [
+     [
+      5
+     ],
+     [
+      4
+     ],
+     [
+      4
+     ],
+     [
+      3
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ],
+    "numbers": true
+   },
+   {
+    "name": "Abyss candles",
+    "columns": 8,
+    "top": "Start",
+    "bottom": "Finish",
+    "rows": [
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "numbers": true
+   },
+   {
+    "name": "Braver spikes",
+    "columns": 9,
+    "top": "Finish",
+    "bottom": "Start",
+    "rows": [
+     [
+      5
+     ],
+     [
+      4
+     ],
+     [
+      3
+     ],
+     [
+      2
+     ],
+     [
+      3,
+      5,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      6
+     ],
+     [
+      5
+     ]
+    ],
+    "numbers": false
+   }
+  ]
+ }
+}

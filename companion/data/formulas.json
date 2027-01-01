@@ -1,0 +1,28 @@
+{
+ "source": "svr_do.c attrib_needed, hp_needed, mana_needed, skill_needed",
+ "data": {
+  "raiseCost": {
+   "note": "Exp to raise a value from v to v + 1, with integer division. diff is the character's own difficulty for that value, which comes from the class template in tchar.dat.",
+   "attribute": "v * v * v * diff / 20",
+   "hitpoints": "v * diff",
+   "mana": "v * diff",
+   "skill": "max(v, v * v * v * diff / 40)"
+  },
+  "skillFromAttributes": {
+   "note": "A skill gains the sum of its three attributes divided by this number.",
+   "normal": 5,
+   "hardmode": 6
+  },
+  "notPortedYet": {
+   "buffs": "BuffModel.cs",
+   "combat": "CombatModel.cs",
+   "item effects": "ItemEffects.cs",
+   "skill groups": "SkillGroups.cs",
+   "tarot cards": "TarotMath.cs",
+   "skill trees": "TreeEffects.cs"
+  },
+  "missing": [
+   "Starting values, limits and difficulties per class: they are in tchar.dat, not in the code."
+  ]
+ }
+}

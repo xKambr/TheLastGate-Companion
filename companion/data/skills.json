@@ -1,0 +1,603 @@
+{
+ "source": "skill.c skilltab[]",
+ "data": [
+  {
+   "id": 0,
+   "name": "Hand to Hand",
+   "description": "Passive ability to hit and parry while unarmed.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Strength"
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Precision",
+   "description": "Passively improves your ability to inflict critical hits.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Agility"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Dagger",
+   "description": "Passive ability to hit and parry with a dagger in your main hand.",
+   "attributes": [
+    "Willpower",
+    "Willpower",
+    "Agility"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Sword",
+   "description": "Passive ability to hit and parry with a one-handed sword in your main hand.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Strength"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Axe",
+   "description": "Passive ability to hit and parry with an axe in your main hand.",
+   "attributes": [
+    "Agility",
+    "Strength",
+    "Strength"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Staff",
+   "description": "Passive ability to hit and parry with a staff in your main hand.",
+   "attributes": [
+    "Intuition",
+    "Intuition",
+    "Strength"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Two-Handed",
+   "description": "Passive ability to hit and parry with a two-handed weapon in your main hand.",
+   "attributes": [
+    "Agility",
+    "Agility",
+    "Strength"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Zephyr",
+   "description": "Passive ability granting your hits an additional hit after a brief delay.",
+   "attributes": [
+    "Braveness",
+    "Braveness",
+    "Intuition"
+   ],
+   "variant": {
+    "name": "Zephyr (Thorns)",
+    "description": "Passive ability granting retaliation hits after parrying."
+   }
+  },
+  {
+   "id": 8,
+   "name": "Stealth",
+   "description": "Passive ability to stay hidden from others' sight. More effective while in SLOW mode.",
+   "attributes": [
+    "Intuition",
+    "Agility",
+    "Agility"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Perception",
+   "description": "Passive ability to see and hear your surroundings.",
+   "attributes": [
+    "Intuition",
+    "Intuition",
+    "Agility"
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Metabolism",
+   "description": "Passive ability to prevent the loss of hitpoints while you are underwater and against damage-over-time.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Intuition"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Magic Shield",
+   "description": "Use (Spell): Applies a buff to yourself, granting temporary armor.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Willpower"
+   ],
+   "variant": {
+    "name": "Magic Shell",
+    "description": "Use (Spell): Applies a buff to yourself, granting temporary resistance and immunity."
+   }
+  },
+  {
+   "id": 12,
+   "name": "Tactics",
+   "description": "Passive ability to hit and parry with any weapon. Grants summoned companions a similar bonus.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Intuition"
+   ],
+   "variant": {
+    "name": "Tactics (Inverse)",
+    "description": "Passive ability to hit and parry with any weapon. Grants summoned companions a similar bonus."
+   }
+  },
+  {
+   "id": 13,
+   "name": "Repair",
+   "description": "Use (Skill): You will try to repair the item under your cursor.",
+   "attributes": [
+    "Intuition",
+    "Agility",
+    "Strength"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Finesse",
+   "description": "Passive ability which grants more global damage.",
+   "attributes": [
+    "Braveness",
+    "Braveness",
+    "Agility"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Lethargy",
+   "description": "Use (Spell): Applies a buff to yourself which reserves mana to let you pierce enemy Resistance and Immunity.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Intuition"
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Shield",
+   "description": "Passive ability to parry while using a shield.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Strength"
+   ],
+   "variant": {
+    "name": "Shield Bash",
+    "description": "Use (Skill): Strike your foe with your shield, stunning them and dealing damage proportional to your Armor Value."
+   }
+  },
+  {
+   "id": 17,
+   "name": "Protect",
+   "description": "Use (Spell): Applies a buff to you or your target, raising their armor value.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Willpower"
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Enhance",
+   "description": "Use (Spell): Applies a buff to you or your target, raising their weapon value.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Willpower"
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Slow",
+   "description": "Use (Spell): Applies a decaying debuff to your target and surrounding enemies, reducing their action speed.",
+   "attributes": [
+    "Braveness",
+    "Intuition",
+    "Intuition"
+   ],
+   "variant": {
+    "name": "Slow (Stymie)",
+    "description": "Use (Spell): Applies a debuff to your target and surrounding enemies, reducing their cooldown rate."
+   }
+  },
+  {
+   "id": 20,
+   "name": "Curse",
+   "description": "Use (Spell): Applies a debuff to your target and surrounding enemies, reducing their attributes.",
+   "attributes": [
+    "Braveness",
+    "Intuition",
+    "Intuition"
+   ],
+   "variant": {
+    "name": "Curse (Focus)",
+    "description": "Use (Spell): Applies a buff to you or your target, greatly raising their cooldown rate."
+   }
+  },
+  {
+   "id": 21,
+   "name": "Bless",
+   "description": "Use (Spell): Applies a buff to you or your target, raising their attributes.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Willpower"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Pact",
+   "description": "Use (Skill): Applies a buff to yourself which reserves health to grant additional Damage and Damage Reduction.",
+   "attributes": [
+    "Braveness",
+    "Intuition",
+    "Strength"
+   ],
+   "variant": {
+    "name": "Pact (Mana)",
+    "description": "Use (Skill): Applies a buff to yourself which reserves mana to grant additional Damage and Damage Reduction."
+   }
+  },
+  {
+   "id": 23,
+   "name": "Resistance",
+   "description": "Passive ability to avoid enemy negative spells.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Strength"
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Blast",
+   "description": "Use (Spell): Damages your target and surrounding enemies.",
+   "attributes": [
+    "Braveness",
+    "Intuition",
+    "Intuition"
+   ],
+   "variant": {
+    "name": "Blast (Scorch)",
+    "description": "Use (Spell): Damages your target and surrounding enemies. This also applies a debuff which increases damage taken."
+   }
+  },
+  {
+   "id": 25,
+   "name": "Dispel",
+   "description": "Use (Spell): Removes debuffs from your target.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Intuition"
+   ],
+   "variant": {
+    "name": "Dispel (Enemy)",
+    "description": "Use (Spell): Removes buffs from your target."
+   }
+  },
+  {
+   "id": 26,
+   "name": "Heal",
+   "description": "Use (Spell): Heals you or your target. This also applies Healing Sickness, reducing the power of consecutive heals.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Strength"
+   ],
+   "variant": {
+    "name": "Heal (Regen)",
+    "description": "Use (Spell): Applies a buff to you or your target, granting them health regeneration."
+   }
+  },
+  {
+   "id": 27,
+   "name": "Ghost Companion",
+   "description": "Use (Spell): Summons a companion to follow you and your commands. Say COMMAND to it for a list of commands.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Willpower"
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Regenerate",
+   "description": "Passive ability to recover hitpoints over time.",
+   "attributes": [
+    "Strength",
+    "Strength",
+    "Strength"
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Rest",
+   "description": "Passive ability to recover endurance over time.",
+   "attributes": [
+    "Agility",
+    "Agility",
+    "Agility"
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Meditate",
+   "description": "Passive ability to recover mana over time.",
+   "attributes": [
+    "Intuition",
+    "Intuition",
+    "Intuition"
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Aria",
+   "description": "Reserves Mana to grant a buff/debuff based on your current movement mode to nearby characters. Crits increase potency.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Agility"
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Immunity",
+   "description": "Passive ability to reduce the strength of enemy negative spells.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Strength"
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Surround Hit",
+   "description": "Passive ability to deal a portion of melee hit damage to all foes around you.",
+   "attributes": [
+    "Agility",
+    "Strength",
+    "Strength"
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Economize",
+   "description": "Passive ability to reduce the mana cost of spells and abilities. Grants better prices while buying or selling.",
+   "attributes": [
+    "Willpower",
+    "Willpower",
+    "Willpower"
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Warcry",
+   "description": "Use (Skill): Shout to stun and strike fear into all nearby enemies. Has a base radius of 6 tiles.",
+   "attributes": [
+    "Braveness",
+    "Strength",
+    "Strength"
+   ],
+   "variant": {
+    "name": "Warcry (Rally)",
+    "description": "Use (Skill): Shout to rally yourself and your allies. Has a base radius of 6 tiles."
+   }
+  },
+  {
+   "id": 36,
+   "name": "Dual Wield",
+   "description": "Passive ability to hit while using a dual-sword.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Strength"
+   ]
+  },
+  {
+   "id": 37,
+   "name": "Blind",
+   "description": "Use (Skill): Applies a debuff which reduces hit and parry scores. Has a base radius of 4 tiles.",
+   "attributes": [
+    "Braveness",
+    "Intuition",
+    "Agility"
+   ],
+   "variant": {
+    "name": "Blind (Douse)",
+    "description": "Use (Skill): Applies a debuff which reduces stealth and spell modifier. Has a base radius of 4 tiles."
+   }
+  },
+  {
+   "id": 38,
+   "name": "Gear Mastery",
+   "description": "Passive ability to improve weapon and armor values granted by your equipment.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Strength"
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Safeguard",
+   "description": "Passive ability to reduce damage taken.",
+   "attributes": [
+    "Braveness",
+    "Strength",
+    "Strength"
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Cleave",
+   "description": "Use (Skill): Strike your foe and surrounding enemies. This also applies a debuff which deals damage over time.",
+   "attributes": [
+    "Agility",
+    "Strength",
+    "Strength"
+   ],
+   "variant": {
+    "name": "Cleave (Aggravate)",
+    "description": "Use (Skill): Strike your foe and surrounding enemies. This also applies a debuff which causes additional damage."
+   }
+  },
+  {
+   "id": 41,
+   "name": "Weaken",
+   "description": "Use (Skill): Applies a debuff which reduces weapon value.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Agility"
+   ],
+   "variant": {
+    "name": "Weaken (Crush)",
+    "description": "Use (Skill): Applies a debuff which reduces armor value."
+   }
+  },
+  {
+   "id": 42,
+   "name": "Poison",
+   "description": "Use (Spell): Applies a debuff which causes them to take damage over time.",
+   "attributes": [
+    "Braveness",
+    "Intuition",
+    "Intuition"
+   ],
+   "variant": {
+    "name": "Poison (Venom)",
+    "description": "Use (Spell): Applies a stacking debuff which reduces immunity and causes damage over time. Stacks up to 3 times."
+   }
+  },
+  {
+   "id": 43,
+   "name": "Pulse",
+   "description": "Use (Spell): Applies a buff to yourself, bursting with energy to shock nearby foes. Has a base radius of 3 tiles.",
+   "attributes": [
+    "Braveness",
+    "Intuition",
+    "Intuition"
+   ],
+   "variant": {
+    "name": "Pulse (Charge)",
+    "description": "Use (Spell): Applies a buff to yourself, bursting with energy to charge nearby allies. Has a base radius of 3 tiles."
+   }
+  },
+  {
+   "id": 44,
+   "name": "Proximity",
+   "description": "Passively improves the area-of-effect of several skills.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Intuition"
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Companion Mastery",
+   "description": "Passively increases the limit and number of abilities known by your ghost companion.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Willpower"
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Shadow Copy",
+   "description": "Use (Spell): Summons a temporary doppelganger to attack your enemies.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Willpower"
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Haste",
+   "description": "Use (Spell): Applies a buff to yourself, increasing your action speed.",
+   "attributes": [
+    "Braveness",
+    "Willpower",
+    "Agility"
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Taunt",
+   "description": "Use (Skill): Forces the target and surrounding enemies to attack you, and reduces the damage they deal for a duration.",
+   "attributes": [
+    "Braveness",
+    "Strength",
+    "Strength"
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Leap",
+   "description": "Use (Skill): Strike your foe and leap to a number of random nearby enemies.",
+   "attributes": [
+    "Braveness",
+    "Agility",
+    "Strength"
+   ],
+   "variant": {
+    "name": "Leap (Critical)",
+    "description": "Use (Skill): Strike your foe and leap to your target, dealing critical damage and stunning each enemy hit."
+   }
+  },
+  {
+   "id": 50,
+   "name": "Light",
+   "description": "Use (Spell): Applies a buff to you or your target, making them glow in the dark.",
+   "attributes": []
+  },
+  {
+   "id": 51,
+   "name": "Recall",
+   "description": "Use (Spell): Teleport yourself to a safe location after a brief delay.",
+   "attributes": []
+  },
+  {
+   "id": 52,
+   "name": "Identify",
+   "description": "Use (Spell): Identify the properties of a target or an item. Can be used on an already identified item to clear it.",
+   "attributes": []
+  },
+  {
+   "id": 53,
+   "name": "Ferocity",
+   "description": "Passively grants a bonus to WV, AV, and action speed. The bonus increases for each empty gear slot.",
+   "attributes": []
+  },
+  {
+   "id": 54,
+   "name": "Shift",
+   "description": "Use (Skill): Change form from a Ratling to that of a Greenling, and vice versa. Grants a temporary spell mod bonus.",
+   "attributes": []
+  }
+ ]
+}

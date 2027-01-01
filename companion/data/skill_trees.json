@@ -1,0 +1,655 @@
+{
+ "source": "skill.c sk_tree[]",
+ "data": [
+  {
+   "name": "Seyan'du",
+   "nodes": [
+    {
+     "name": "Accuracy",
+     "effect": "+4 to Hit Score.",
+     "icon": 6685
+    },
+    {
+     "name": "Expertise",
+     "effect": "+2 to all Attributes.",
+     "icon": 6602
+    },
+    {
+     "name": "Avoidance",
+     "effect": "+4 to Parry Score.",
+     "icon": 6624
+    },
+    {
+     "name": "Absolution",
+     "effect": "2% more damage dealt for each buff or debuff on you.",
+     "icon": 6604
+    },
+    {
+     "name": "Rigor",
+     "effect": "4% increased total Hit Score.",
+     "icon": 6689
+    },
+    {
+     "name": "Scorn",
+     "effect": "Your skills and spells ignore 20% of enemy immunity.",
+     "icon": 6606
+    },
+    {
+     "name": "Determination",
+     "effect": "Gain +1 to Weapon and Armor Value for every 75 total attributes.",
+     "icon": 6615
+    },
+    {
+     "name": "Jack of All Trades",
+     "effect": "5% increased total Attributes.",
+     "icon": 6608
+    },
+    {
+     "name": "Brilliance",
+     "effect": "Gain +1 to Spellpower Bonus for every 75 total attributes.",
+     "icon": 6623
+    },
+    {
+     "name": "Enigmatic",
+     "effect": "20% less effect of debuffs on you.",
+     "icon": 6610
+    },
+    {
+     "name": "Flexibility",
+     "effect": "4% increased total Parry Score.",
+     "icon": 6695
+    },
+    {
+     "name": "Penance",
+     "effect": "2% less damage taken for each buff or debuff on you.",
+     "icon": 6612
+    }
+   ]
+  },
+  {
+   "name": "Arch-Templar",
+   "nodes": [
+    {
+     "name": "Ravager",
+     "effect": "+6 to Top Damage.",
+     "icon": 6697
+    },
+    {
+     "name": "Might",
+     "effect": "+6 to Strength.",
+     "icon": 6614
+    },
+    {
+     "name": "Toughness",
+     "effect": "+4 to Armor Value.",
+     "icon": 6603
+    },
+    {
+     "name": "Bulwark",
+     "effect": "30% less Top Damage taken from enemies attacking you.",
+     "icon": 6612
+    },
+    {
+     "name": "Vanquisher",
+     "effect": "10% increased total Top Damage.",
+     "icon": 6701
+    },
+    {
+     "name": "Impact",
+     "effect": "Your minimum hit damage is equal to your maximum hit damage.",
+     "icon": 6702
+    },
+    {
+     "name": "Barbarism",
+     "effect": "Your active melee skills gain an additional 20% Strength bonus.",
+     "icon": 6625
+    },
+    {
+     "name": "Overwhelming Strength",
+     "effect": "6% increased total Strength. +10 to Strength Limit.",
+     "icon": 6620
+    },
+    {
+     "name": "Overlord",
+     "effect": "1% increased effect of Warcry for every 10 total Strength.",
+     "icon": 6619
+    },
+    {
+     "name": "Rampart",
+     "effect": "50% more parry granted by your Shield skill.",
+     "icon": 6624
+    },
+    {
+     "name": "Unbreakable",
+     "effect": "10% increased total Armor Value.",
+     "icon": 6611
+    },
+    {
+     "name": "Fortitude",
+     "effect": "1% increased effect of Safeguard for every 10 total Armor Value.",
+     "icon": 6622
+    }
+   ]
+  },
+  {
+   "name": "Skald",
+   "nodes": [
+    {
+     "name": "Decisiveness",
+     "effect": "+2% to Base Critical Hit Chance.",
+     "icon": 6688
+    },
+    {
+     "name": "Dexterity",
+     "effect": "+6 to Agility.",
+     "icon": 6626
+    },
+    {
+     "name": "Sanctity",
+     "effect": "+4 to Immunity.",
+     "icon": 6667
+    },
+    {
+     "name": "Litheness",
+     "effect": "50% reduced extra damage taken from enemy critical strikes.",
+     "icon": 6634
+    },
+    {
+     "name": "Brutality",
+     "effect": "+20% to Critial Hit Multiplier.",
+     "icon": 6631
+    },
+    {
+     "name": "Crushing Blows",
+     "effect": "Your Cleave skill can inflict critical hits.",
+     "icon": 6616
+    },
+    {
+     "name": "Nocturne",
+     "effect": "1% increased effect of Precision for every 10 total Agility.",
+     "icon": 6687
+    },
+    {
+     "name": "Overwhelming Agility",
+     "effect": "6% increased total Agility. +10 to Agility Limit.",
+     "icon": 6632
+    },
+    {
+     "name": "Celerity",
+     "effect": "Your active melee skills gain an additional 20% Agility bonus.",
+     "icon": 6625
+    },
+    {
+     "name": "Guardian",
+     "effect": "Your Aria grants affected allies 20% of your total Immunity.",
+     "icon": 6672
+    },
+    {
+     "name": "Indifference",
+     "effect": "10% increased total Immunity.",
+     "icon": 6681
+    },
+    {
+     "name": "Bastion",
+     "effect": "20% reduced reservation of hitpoints, endurance, or mana.",
+     "icon": 6628
+    }
+   ]
+  },
+  {
+   "name": "Warrior",
+   "nodes": [
+    {
+     "name": "Rapidity",
+     "effect": "+6 to Attack Speed.",
+     "icon": 6637
+    },
+    {
+     "name": "Ruffian",
+     "effect": "+4 to Strength & +4 to Agility.",
+     "icon": 6638
+    },
+    {
+     "name": "Stamina",
+     "effect": "+30 to Maximum Endurance.",
+     "icon": 6627
+    },
+    {
+     "name": "Dismissal",
+     "effect": "1% increased effect of Immunity for every 10 uncapped Attack Speed.",
+     "icon": 6648
+    },
+    {
+     "name": "Swiftness",
+     "effect": "20% increased total Attack Speed.",
+     "icon": 6641
+    },
+    {
+     "name": "Flash Step",
+     "effect": "Your Leap skill repeats an additional time.",
+     "icon": 6640
+    },
+    {
+     "name": "Slayer",
+     "effect": "1% increased power of Leap for every 10 total Strength.",
+     "icon": 6696
+    },
+    {
+     "name": "Harrier",
+     "effect": "4% increased total Agility and Strength.",
+     "icon": 6644
+    },
+    {
+     "name": "Antagonizer",
+     "effect": "1% increased power of Blind for every 10 total Agility.",
+     "icon": 6643
+    },
+    {
+     "name": "Champion",
+     "effect": "Enemies beside and behind you no longer gain a bonus to hitting you.",
+     "icon": 6646
+    },
+    {
+     "name": "Perseverance",
+     "effect": "20% increased Maximum Endurance. 2% of damage dealt is leeched as Endurance.",
+     "icon": 6635
+    },
+    {
+     "name": "Tenacity",
+     "effect": "30% of damage taken is dealt to your Endurance before Hitpoints.",
+     "icon": 6636
+    }
+   ]
+  },
+  {
+   "name": "Sorcerer",
+   "nodes": [
+    {
+     "name": "Passion",
+     "effect": "+4 to Spell Aptitude.",
+     "icon": 6639
+    },
+    {
+     "name": "Potency",
+     "effect": "+4 to Willpower & +4 to Intuition.",
+     "icon": 6650
+    },
+    {
+     "name": "Quickstep",
+     "effect": "+6 to Movement Speed.",
+     "icon": 6651
+    },
+    {
+     "name": "Introspection",
+     "effect": "Gain +1 to Spellpower Bonus for every 25 total Spell Aptitude.",
+     "icon": 6623
+    },
+    {
+     "name": "Zealotry",
+     "effect": "10% increased total Spell Aptitude.",
+     "icon": 6647
+    },
+    {
+     "name": "Rewind",
+     "effect": "Your Slow spell is 25% weaker, but is now a passive aura with a base radius of 4.",
+     "icon": 6658
+    },
+    {
+     "name": "Toxins",
+     "effect": "1% increased power of Poison for every 10 total Intuition.",
+     "icon": 6652
+    },
+    {
+     "name": "Pragmatism",
+     "effect": "4% increased total Willpower and Intuition.",
+     "icon": 6656
+    },
+    {
+     "name": "Hex Master",
+     "effect": "1% increased power of Lethargy for every 10 total Willpower.",
+     "icon": 6655
+    },
+    {
+     "name": "Fast Forward",
+     "effect": "Your Haste spell is 25% weaker, but is now a passive aura with a base radius of 4.",
+     "icon": 6660
+    },
+    {
+     "name": "Fleet-Foot",
+     "effect": "20% increased total Movement Speed.",
+     "icon": 6659
+    },
+    {
+     "name": "Dodging",
+     "effect": "1% increased effect of Resistance for every 10 uncapped Movement Speed.",
+     "icon": 6648
+    }
+   ]
+  },
+  {
+   "name": "Summoner",
+   "nodes": [
+    {
+     "name": "Nimbleness",
+     "effect": "+6 to Cast Speed.",
+     "icon": 6661
+    },
+    {
+     "name": "Wisdom",
+     "effect": "+6 to Willpower.",
+     "icon": 6662
+    },
+    {
+     "name": "Barrier",
+     "effect": "+4 to Resistance.",
+     "icon": 6667
+    },
+    {
+     "name": "Strategist",
+     "effect": "Increases and multipliers to Cast Speed also affect Attack Speed.",
+     "icon": 6664
+    },
+    {
+     "name": "Spellslinger",
+     "effect": "20% increased total Cast Speed.",
+     "icon": 6665
+    },
+    {
+     "name": "Tactician",
+     "effect": "1% increased effect of Tactics for every 10 uncapped Cast Speed.",
+     "icon": 6666
+    },
+    {
+     "name": "Mysticism",
+     "effect": "Your active magic spells gain an additional 20% Willpower bonus.",
+     "icon": 6629
+    },
+    {
+     "name": "Overwhelming Willpower",
+     "effect": "6% increased total Willpower. +10 to Willpower Limit.",
+     "icon": 6668
+    },
+    {
+     "name": "Shaper",
+     "effect": "1% increased effect of Companion Mastery for every 10 total Willpower.",
+     "icon": 6669
+    },
+    {
+     "name": "Diviner",
+     "effect": "Using a tarot card on a companion skill grants the summoned companion its effects.",
+     "icon": 6670
+    },
+    {
+     "name": "Constitution",
+     "effect": "10% increased total Resistance.",
+     "icon": 6681
+    },
+    {
+     "name": "Necromancy",
+     "effect": "2% of damage dealt by your companions is leeched by them and to you as Hitpoints.",
+     "icon": 6703
+    }
+   ]
+  },
+  {
+   "name": "Arch-Harakim",
+   "nodes": [
+    {
+     "name": "Composure",
+     "effect": "+4 to Cooldown Rate.",
+     "icon": 6673
+    },
+    {
+     "name": "Intellect",
+     "effect": "+6 to Intuition.",
+     "icon": 6674
+    },
+    {
+     "name": "Wellspring",
+     "effect": "+30 to Maximum Mana.",
+     "icon": 6675
+    },
+    {
+     "name": "Malice",
+     "effect": "Your spells cannot be suppressed.",
+     "icon": 6657
+    },
+    {
+     "name": "Serenity",
+     "effect": "10% increased total Cooldown Rate.",
+     "icon": 6677
+    },
+    {
+     "name": "Destroyer",
+     "effect": "Your Blast spell hits an additional nearby target when its cooldown expires.",
+     "icon": 6676
+    },
+    {
+     "name": "Psychosis",
+     "effect": "1% increased power of Pulse for every 10 total Intuition.",
+     "icon": 6679
+    },
+    {
+     "name": "Overwhelming Intuition",
+     "effect": "6% increased total Intuition. +10 to Intuition Limit.",
+     "icon": 6680
+    },
+    {
+     "name": "Concentration",
+     "effect": "Your active magic spells gain an additional 20% Intuition bonus.",
+     "icon": 6629
+    },
+    {
+     "name": "Flow",
+     "effect": "Gain +1 to Spellpower bonus for every 100 uncapped Maximum Mana.",
+     "icon": 6623
+    },
+    {
+     "name": "Perpetuity",
+     "effect": "20% increased Maximum Mana. 2% of damage dealt is leeched as Mana.",
+     "icon": 6683
+    },
+    {
+     "name": "Resourcefulness",
+     "effect": "30% of damage taken is dealt to your Mana before Hitpoints.",
+     "icon": 6684
+    }
+   ]
+  },
+  {
+   "name": "Braver",
+   "nodes": [
+    {
+     "name": "Muscle",
+     "effect": "+4 to Weapon Value.",
+     "icon": 6601
+    },
+    {
+     "name": "Boldness",
+     "effect": "+6 to Braveness.",
+     "icon": 6686
+    },
+    {
+     "name": "Mindfulness",
+     "effect": "+4 to Spellpower Bonus.",
+     "icon": 6642
+    },
+    {
+     "name": "Perfectionism",
+     "effect": "1% increased effect of Finesse for every 10 total Weapon Value.",
+     "icon": 6691
+    },
+    {
+     "name": "Valor",
+     "effect": "10% increased total Weapon Value.",
+     "icon": 6605
+    },
+    {
+     "name": "Presence",
+     "effect": "Your Curse spell is 25% weaker, but is now a passive aura with a base radius of 4.",
+     "icon": 6658
+    },
+    {
+     "name": "Virtuosity",
+     "effect": "Your passive skills gain an additional 20% Braveness bonus.",
+     "icon": 6645
+    },
+    {
+     "name": "Overwhelming Braveness",
+     "effect": "6% increased total Braveness. +10 to Braveness Limit.",
+     "icon": 6692
+    },
+    {
+     "name": "Alacrity",
+     "effect": "1% increased power of Zephyr for every 10 total Braveness.",
+     "icon": 6640
+    },
+    {
+     "name": "Spellblade",
+     "effect": "Your Spellpower Bonus is granted as additional Top Damage.",
+     "icon": 6654
+    },
+    {
+     "name": "Wizardry",
+     "effect": "20% increased total Spellpower Bonus.",
+     "icon": 6707
+    },
+    {
+     "name": "Resilience",
+     "effect": "Immunize on you no longer expires. Inoculate from you no longer expires.",
+     "icon": 6694
+    }
+   ]
+  },
+  {
+   "name": "Lycanthrope",
+   "nodes": [
+    {
+     "name": "Expanse",
+     "effect": "+2 to Area of Effect.",
+     "icon": 6649
+    },
+    {
+     "name": "Feast",
+     "effect": "+30 to Maximum Hitpoints.",
+     "icon": 6663
+    },
+    {
+     "name": "Sharkskin",
+     "effect": "+6 to Thorns.",
+     "icon": 6613
+    },
+    {
+     "name": "Sickness",
+     "effect": "Your Weaken skill is 25% weaker, but is now a passive aura with a radius of 2.",
+     "icon": 6658
+    },
+    {
+     "name": "Pride",
+     "effect": "50% increased total Area of Effect.",
+     "icon": 6653
+    },
+    {
+     "name": "Greed",
+     "effect": "Enemies affected by your debuffs grant 2% of hit damage taken as Hitpoints to the attacker.",
+     "icon": 6700
+    },
+    {
+     "name": "Lust",
+     "effect": "50% increased effect of recovery from all sources.",
+     "icon": 6706
+    },
+    {
+     "name": "Gluttony",
+     "effect": "20% increased Maximum Hitpoints. 2% of damage dealt is leeched as Hitpoints.",
+     "icon": 6671
+    },
+    {
+     "name": "Wrath",
+     "effect": "1% increased effect of bonus from Pact for every 50 uncapped Maximum Hitpoints.",
+     "icon": 6705
+    },
+    {
+     "name": "Sloth",
+     "effect": "30% of Thorns is triggered upon parrying.",
+     "icon": 6618
+    },
+    {
+     "name": "Envy",
+     "effect": "20% increased total Thorns score.",
+     "icon": 6617
+    },
+    {
+     "name": "Serration",
+     "effect": "Bleeding inflicted by you deals increased damage equal to twice your Thorns score.",
+     "icon": 6702
+    }
+   ]
+  },
+  {
+   "name": "Contracts",
+   "nodes": [
+    {
+     "name": "Reward",
+     "effect": "+1% chance of finding Rainbow Belts and Unusual Portals in contracts signed by you.",
+     "icon": 6709
+    },
+    {
+     "name": "Challenge",
+     "effect": "+1 to rank of contracts signed by you.",
+     "icon": 6710
+    },
+    {
+     "name": "Army",
+     "effect": "+1 enemy per spawn in contracts signed by you.",
+     "icon": 6711
+    },
+    {
+     "name": "Hope",
+     "effect": "20% increased effect of rewards from green shrines in contracts signed by you.",
+     "icon": 6712
+    },
+    {
+     "name": "Opalescence",
+     "effect": "+1% chance of finding Rainbow Belts and Unusual Portals in contracts signed by you.",
+     "icon": 6713
+    },
+    {
+     "name": "Scholar",
+     "effect": "20% more clear experience from contracts signed by you.",
+     "icon": 6714
+    },
+    {
+     "name": "Fate",
+     "effect": "20% more effect of blue shrines in contracts signed by you.",
+     "icon": 6715
+    },
+    {
+     "name": "Hubris",
+     "effect": "+1 to rank of contracts signed by you.",
+     "icon": 6716
+    },
+    {
+     "name": "Binding",
+     "effect": "Contracts signed by you always grant tier 3 effects from quills.",
+     "icon": 6717
+    },
+    {
+     "name": "Destiny",
+     "effect": "Red shrines produce harder enemies with more rewards in contracts signed by you.",
+     "icon": 6718
+    },
+    {
+     "name": "Swarm",
+     "effect": "+1 enemy per spawn in contracts signed by you.",
+     "icon": 6719
+    },
+    {
+     "name": "Incentive",
+     "effect": "Enemies grant an additional 5% of exp as Contract Pts in contracts signed by you.",
+     "icon": 6720
+    }
+   ]
+  }
+ ]
+}

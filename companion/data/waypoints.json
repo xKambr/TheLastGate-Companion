@@ -1,0 +1,194 @@
+{
+ "source": "area.c waypoint[]",
+ "data": [
+  {
+   "id": 0,
+   "x": 778,
+   "y": 265,
+   "name": "Lynbore, Tavern",
+   "description": "outside the Bluebird Tavern in Lynbore"
+  },
+  {
+   "id": 1,
+   "x": 739,
+   "y": 393,
+   "name": "Lynbore, East",
+   "description": "the beginning of the Weeping Woods, east of Lynbore"
+  },
+  {
+   "id": 2,
+   "x": 657,
+   "y": 471,
+   "name": "Aston, South",
+   "description": "the end of the Weeping Woods, south of Aston"
+  },
+  {
+   "id": 3,
+   "x": 548,
+   "y": 491,
+   "name": "Aston, Crossroads",
+   "description": "the crossroads in the middle of Aston"
+  },
+  {
+   "id": 4,
+   "x": 550,
+   "y": 399,
+   "name": "Aston, West",
+   "description": "the entrance to the Strange Forest, west of Aston"
+  },
+  {
+   "id": 5,
+   "x": 550,
+   "y": 606,
+   "name": "Aston, East",
+   "description": "the entrance to the Autumn Meadow, east of Aston"
+  },
+  {
+   "id": 6,
+   "x": 796,
+   "y": 495,
+   "name": "Forgotten Canyon",
+   "description": "the entrance to the Forgotten Canyon"
+  },
+  {
+   "id": 7,
+   "x": 359,
+   "y": 711,
+   "name": "Lizard Temple, North",
+   "description": "the entrance to the Beryl Jungle, north of the Lizard Temple"
+  },
+  {
+   "id": 8,
+   "x": 758,
+   "y": 997,
+   "name": "Temple of Osiris",
+   "description": "the Temple of Osiris"
+  },
+  {
+   "id": 9,
+   "x": 742,
+   "y": 745,
+   "name": "Neiseer, West",
+   "description": "the entrance to the Basalt Desert, west of Neiseer"
+  },
+  {
+   "id": 10,
+   "x": 761,
+   "y": 832,
+   "name": "Neiseer",
+   "description": "the middle of Neiseer"
+  },
+  {
+   "id": 11,
+   "x": 635,
+   "y": 813,
+   "name": "Neiseer, North",
+   "description": "the entrance to the Ravaged Prairie, north of Neiseer"
+  },
+  {
+   "id": 12,
+   "x": 785,
+   "y": 106,
+   "name": "Mausoleum, Basement",
+   "description": "the basement of the Mausoleum"
+  },
+  {
+   "id": 13,
+   "x": 661,
+   "y": 347,
+   "name": "Pentagram Quest, Novice",
+   "description": "the beginning of the Novice Pentagram Quest"
+  },
+  {
+   "id": 14,
+   "x": 438,
+   "y": 448,
+   "name": "Pentagram Quest, Earth",
+   "description": "the beginning of the Earth Pentagram Quest"
+  },
+  {
+   "id": 15,
+   "x": 310,
+   "y": 441,
+   "name": "Pentagram Quest, Fire",
+   "description": "the beginning of the Fire Pentagram Quest"
+  },
+  {
+   "id": 16,
+   "x": 303,
+   "y": 377,
+   "name": "Pentagram Quest, Jungle",
+   "description": "the beginning of the Jungle Pentagram Quest"
+  },
+  {
+   "id": 17,
+   "x": 220,
+   "y": 441,
+   "name": "Pentagram Quest, Ice",
+   "description": "the beginning of the Ice Pentagram Quest"
+  },
+  {
+   "id": 18,
+   "x": 265,
+   "y": 235,
+   "name": "Pentagram Quest, Underwater",
+   "description": "the beginning of the Underwater Pentagram Quest"
+  },
+  {
+   "id": 19,
+   "x": 355,
+   "y": 235,
+   "name": "Pentagram Quest, Onyx",
+   "description": "the beginning of the Onyx Pentagram Quest"
+  },
+  {
+   "id": 20,
+   "x": 431,
+   "y": 729,
+   "name": "Lizard Temple, South",
+   "description": "the entrance to the Lizard Temple, north of the Autumn Meadow"
+  },
+  {
+   "id": 21,
+   "x": 177,
+   "y": 756,
+   "name": "Lizard Settlement, East",
+   "description": "the north-east end of the Lizard Settlement"
+  },
+  {
+   "id": 22,
+   "x": 156,
+   "y": 544,
+   "name": "The Emerald Cavern, West",
+   "description": "the western side of the Emerald Cavern"
+  },
+  {
+   "id": 23,
+   "x": 771,
+   "y": 595,
+   "name": "The Tower",
+   "description": "the entrance to The Tower"
+  },
+  {
+   "id": 24,
+   "x": 838,
+   "y": 893,
+   "name": "Neiseer, East",
+   "description": "the entrance to the Violet Bog, east of Neiseer"
+  },
+  {
+   "id": 25,
+   "x": 867,
+   "y": 813,
+   "name": "Neiseer, South",
+   "description": "the entrance to the Raging Rivers, south of Neiseer"
+  },
+  {
+   "id": 26,
+   "x": 292,
+   "y": 921,
+   "name": "Burning Plains",
+   "description": "the Burning Plains"
+  }
+ ]
+}

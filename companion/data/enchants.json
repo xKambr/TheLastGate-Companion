@@ -1,0 +1,1012 @@
+{
+ "source": "gendefs.h DESC_EN_*, EN_*; helper.c use_talisman",
+ "data": [
+  {
+   "id": 1,
+   "effect": "Braveness +4",
+   "slot": "Any gear",
+   "twoHandedEffect": "Braveness +8",
+   "gems": [
+    "Sapphire",
+    "Sapphire"
+   ]
+  },
+  {
+   "id": 2,
+   "effect": "10% more total Armor Value.",
+   "slot": "Body armor",
+   "gems": [
+    "Sapphire",
+    "Ruby"
+   ]
+  },
+  {
+   "id": 3,
+   "effect": "Healing items are 50% more effective.",
+   "slot": "Helmet",
+   "gems": [
+    "Sapphire",
+    "Amethyst"
+   ]
+  },
+  {
+   "id": 4,
+   "effect": "Cannot trigger floor traps.",
+   "slot": "Boots",
+   "gems": [
+    "Sapphire",
+    "Topaz"
+   ]
+  },
+  {
+   "id": 5,
+   "effect": "10% less effect of debuffs on you.",
+   "slot": "Cloak",
+   "gems": [
+    "Sapphire",
+    "Emerald"
+   ]
+  },
+  {
+   "id": 6,
+   "effect": "3% more total Braveness.",
+   "slot": "Any gear",
+   "twoHandedEffect": "6% more total Braveness.",
+   "gems": [
+    "Sapphire",
+    "Diamond"
+   ]
+  },
+  {
+   "id": 7,
+   "effect": "AoE Bonus +1",
+   "slot": "Armor pieces",
+   "twoHandedEffect": "AoE Bonus +2",
+   "gems": [
+    "Sapphire",
+    "Spinel"
+   ]
+  },
+  {
+   "id": 8,
+   "effect": "10% more effect of Weakens and Slows you inflict.",
+   "slot": "Gloves",
+   "gems": [
+    "Sapphire",
+    "Citrine"
+   ]
+  },
+  {
+   "id": 9,
+   "effect": "Move Speed +10",
+   "slot": "Any gear",
+   "twoHandedEffect": "Move Speed +20",
+   "gems": [
+    "Sapphire",
+    "Opal"
+   ]
+  },
+  {
+   "id": 10,
+   "effect": "20% less reservation of hitpoints, endurance, or mana.",
+   "slot": "Cloak",
+   "gems": [
+    "Sapphire",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 11,
+   "effect": "+5% chance for your minions to inflict critical hits.",
+   "slot": "Accessory",
+   "gems": [
+    "Sapphire",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 12,
+   "effect": "WV & AV +2",
+   "slot": "Any gear",
+   "twoHandedEffect": "WV & AV +4",
+   "gems": [
+    "Sapphire",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 13,
+   "effect": "Willpower +4",
+   "slot": "Any gear",
+   "twoHandedEffect": "Willpower +8",
+   "gems": [
+    "Ruby",
+    "Ruby"
+   ]
+  },
+  {
+   "id": 14,
+   "effect": "Halves the duration of Healing Sickness applied to you.",
+   "slot": "Helmet",
+   "gems": [
+    "Ruby",
+    "Amethyst"
+   ]
+  },
+  {
+   "id": 15,
+   "effect": "Cannot step on death traps.",
+   "slot": "Boots",
+   "gems": [
+    "Ruby",
+    "Topaz"
+   ]
+  },
+  {
+   "id": 16,
+   "effect": "10% of total Armor Value is granted as additional Resistance.",
+   "slot": "Body armor",
+   "gems": [
+    "Ruby",
+    "Emerald"
+   ]
+  },
+  {
+   "id": 17,
+   "effect": "3% more total Willpower.",
+   "slot": "Any gear",
+   "twoHandedEffect": "6% more total Willpower.",
+   "gems": [
+    "Ruby",
+    "Diamond"
+   ]
+  },
+  {
+   "id": 18,
+   "effect": "Mana +30",
+   "slot": "Any gear",
+   "twoHandedEffect": "Mana +60",
+   "gems": [
+    "Ruby",
+    "Spinel"
+   ]
+  },
+  {
+   "id": 19,
+   "effect": "10% more effect of your Cleaves and Blasts.",
+   "slot": "Gloves",
+   "gems": [
+    "Ruby",
+    "Citrine"
+   ]
+  },
+  {
+   "id": 20,
+   "effect": "Cast Speed +5",
+   "slot": "Any gear",
+   "twoHandedEffect": "Cast Speed +10",
+   "gems": [
+    "Ruby",
+    "Opal"
+   ]
+  },
+  {
+   "id": 21,
+   "effect": "10% more effect of Resistance.",
+   "slot": "Cloak",
+   "gems": [
+    "Ruby",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 22,
+   "effect": "Cannot lose focus.",
+   "slot": "Accessory",
+   "gems": [
+    "Ruby",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 23,
+   "effect": "20% of damage taken is dealt to your Endurance before Hitpoints.",
+   "slot": "Body armor",
+   "gems": [
+    "Ruby",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 24,
+   "effect": "Intuition +4",
+   "slot": "Any gear",
+   "twoHandedEffect": "Intuition +8",
+   "gems": [
+    "Amethyst",
+    "Amethyst"
+   ]
+  },
+  {
+   "id": 25,
+   "effect": "Grants infravision.",
+   "slot": "Helmet",
+   "gems": [
+    "Amethyst",
+    "Topaz"
+   ]
+  },
+  {
+   "id": 26,
+   "effect": "10% increased maximum Endurance.",
+   "slot": "Armor pieces",
+   "gems": [
+    "Amethyst",
+    "Emerald"
+   ]
+  },
+  {
+   "id": 27,
+   "effect": "3% more total Intuition.",
+   "slot": "Any gear",
+   "twoHandedEffect": "6% more total Intuition.",
+   "gems": [
+    "Amethyst",
+    "Diamond"
+   ]
+  },
+  {
+   "id": 28,
+   "effect": "Spellpower +1",
+   "slot": "Any gear",
+   "twoHandedEffect": "Spellpower +2",
+   "gems": [
+    "Amethyst",
+    "Spinel"
+   ]
+  },
+  {
+   "id": 29,
+   "effect": "10% more effect of Blinds and Curses you inflict.",
+   "slot": "Gloves",
+   "gems": [
+    "Amethyst",
+    "Citrine"
+   ]
+  },
+  {
+   "id": 30,
+   "effect": "20% more effect of your Stealth skill.",
+   "slot": "Boots",
+   "gems": [
+    "Amethyst",
+    "Opal"
+   ]
+  },
+  {
+   "id": 31,
+   "effect": "20% more total cast speed.",
+   "slot": "Cloak",
+   "gems": [
+    "Amethyst",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 32,
+   "effect": "20% less cost of skills and spells.",
+   "slot": "Helmet",
+   "gems": [
+    "Amethyst",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 33,
+   "effect": "20% of damage taken is dealt to your Mana before Hitpoints.",
+   "slot": "Body armor",
+   "gems": [
+    "Amethyst",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 34,
+   "effect": "Agility +4",
+   "slot": "Any gear",
+   "twoHandedEffect": "Agility +8",
+   "gems": [
+    "Topaz",
+    "Topaz"
+   ]
+  },
+  {
+   "id": 35,
+   "effect": "10% of total Armor Value is granted as additional Immunity.",
+   "slot": "Body armor",
+   "gems": [
+    "Topaz",
+    "Emerald"
+   ]
+  },
+  {
+   "id": 36,
+   "effect": "3% more total Agility.",
+   "slot": "Any gear",
+   "twoHandedEffect": "6% more total Agility.",
+   "gems": [
+    "Topaz",
+    "Diamond"
+   ]
+  },
+  {
+   "id": 37,
+   "effect": "Movement speed cannot fall below 1.50.",
+   "slot": "Boots",
+   "gems": [
+    "Topaz",
+    "Spinel"
+   ]
+  },
+  {
+   "id": 38,
+   "effect": "10% more effect of Bleeds and Poisons you inflict.",
+   "slot": "Gloves",
+   "gems": [
+    "Topaz",
+    "Citrine"
+   ]
+  },
+  {
+   "id": 39,
+   "effect": "Atk Speed +5",
+   "slot": "Any gear",
+   "twoHandedEffect": "Atk Speed +10",
+   "gems": [
+    "Topaz",
+    "Opal"
+   ]
+  },
+  {
+   "id": 40,
+   "effect": "Weapon Value +3",
+   "slot": "Any gear",
+   "twoHandedEffect": "Weapon Value +6",
+   "gems": [
+    "Topaz",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 41,
+   "effect": "Your Stealth skill ignores light penalties.",
+   "slot": "Cloak",
+   "gems": [
+    "Topaz",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 42,
+   "effect": "Parry Bonus +4",
+   "slot": "Any gear",
+   "twoHandedEffect": "Parry Bonus +8",
+   "gems": [
+    "Topaz",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 43,
+   "effect": "Strength +4",
+   "slot": "Any gear",
+   "twoHandedEffect": "Strength +8",
+   "gems": [
+    "Emerald",
+    "Emerald"
+   ]
+  },
+  {
+   "id": 44,
+   "effect": "3% more total Strength.",
+   "slot": "Any gear",
+   "twoHandedEffect": "6% more total Strength.",
+   "gems": [
+    "Emerald",
+    "Diamond"
+   ]
+  },
+  {
+   "id": 45,
+   "effect": "Hitpoints +30",
+   "slot": "Any gear",
+   "twoHandedEffect": "Hitpoints +60",
+   "gems": [
+    "Emerald",
+    "Spinel"
+   ]
+  },
+  {
+   "id": 46,
+   "effect": "10% more chance to critical hit.",
+   "slot": "Gloves",
+   "gems": [
+    "Emerald",
+    "Citrine"
+   ]
+  },
+  {
+   "id": 47,
+   "effect": "Endurance +30",
+   "slot": "Any gear",
+   "twoHandedEffect": "Endurance +60",
+   "gems": [
+    "Emerald",
+    "Opal"
+   ]
+  },
+  {
+   "id": 48,
+   "effect": "Hit Bonus +4",
+   "slot": "Any gear",
+   "twoHandedEffect": "Hit Bonus +8",
+   "gems": [
+    "Emerald",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 49,
+   "effect": "Base Crit +1",
+   "slot": "Weapon",
+   "twoHandedEffect": "Base Crit +2",
+   "gems": [
+    "Emerald",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 50,
+   "effect": "Armor Value +3",
+   "slot": "Any gear",
+   "twoHandedEffect": "Armor Value +6",
+   "gems": [
+    "Emerald",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 51,
+   "effect": "All Attribs +2",
+   "slot": "Any gear",
+   "twoHandedEffect": "All Attribs +4",
+   "gems": [
+    "Diamond",
+    "Diamond"
+   ]
+  },
+  {
+   "id": 52,
+   "effect": "10% increased maximum Mana.",
+   "slot": "Armor pieces",
+   "gems": [
+    "Diamond",
+    "Spinel"
+   ]
+  },
+  {
+   "id": 53,
+   "effect": "10% more effect of Warcries and Zephyrs you inflict.",
+   "slot": "Gloves",
+   "gems": [
+    "Diamond",
+    "Citrine"
+   ]
+  },
+  {
+   "id": 54,
+   "effect": "Grants unreduced regeneration rates while walking.",
+   "slot": "Accessory",
+   "gems": [
+    "Diamond",
+    "Opal"
+   ]
+  },
+  {
+   "id": 55,
+   "effect": "Hit & Parry +2",
+   "slot": "Any gear",
+   "twoHandedEffect": "Hit & Parry +4",
+   "gems": [
+    "Diamond",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 56,
+   "effect": "10% of damage taken from hits is staggered over 5 seconds.",
+   "slot": "Cloak",
+   "gems": [
+    "Diamond",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 57,
+   "effect": "Item is indestructible.",
+   "slot": "Any gear",
+   "gems": [
+    "Diamond",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 58,
+   "effect": "Spell Apt +5",
+   "slot": "Any gear",
+   "twoHandedEffect": "Spell Apt +10",
+   "gems": [
+    "Spinel",
+    "Spinel"
+   ]
+  },
+  {
+   "id": 59,
+   "effect": "20% more total attack speed.",
+   "slot": "Gloves",
+   "gems": [
+    "Spinel",
+    "Citrine"
+   ]
+  },
+  {
+   "id": 60,
+   "effect": "Recovery from your Meditate skill is also applied to your Hitpoints.",
+   "slot": "Helmet",
+   "gems": [
+    "Spinel",
+    "Opal"
+   ]
+  },
+  {
+   "id": 61,
+   "effect": "You take 50% less damage from attacks if your chance to avoid being hit is at least 90%.",
+   "slot": "Cloak",
+   "gems": [
+    "Spinel",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 62,
+   "effect": "Restore 1 Mana upon hitting an enemy.",
+   "slot": "Weapon",
+   "twoHandedEffect": "Restore 2 Mana upon hitting an enemy.",
+   "gems": [
+    "Spinel",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 63,
+   "effect": "Restore 2 Mana upon being hit by an enemy.",
+   "slot": "Armor pieces",
+   "gems": [
+    "Spinel",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 64,
+   "effect": "Crit Multi +10",
+   "slot": "Any gear",
+   "twoHandedEffect": "Crit Multi +20",
+   "gems": [
+    "Citrine",
+    "Citrine"
+   ]
+  },
+  {
+   "id": 65,
+   "effect": "30% more total Movement Speed.",
+   "slot": "Boots",
+   "gems": [
+    "Citrine",
+    "Opal"
+   ]
+  },
+  {
+   "id": 66,
+   "effect": "Attacks with this weapon cannot miss if your chance to hit is at least 90%.",
+   "slot": "Weapon",
+   "gems": [
+    "Citrine",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 67,
+   "effect": "Restore 1 Endurance upon hitting an enemy.",
+   "slot": "Weapon",
+   "twoHandedEffect": "Restore 2 Endurance upon hitting an enemy.",
+   "gems": [
+    "Citrine",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 68,
+   "effect": "Restore 2 Endurance upon being hit by an enemy.",
+   "slot": "Armor pieces",
+   "gems": [
+    "Citrine",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 69,
+   "effect": "All Speed +3",
+   "slot": "Any gear",
+   "twoHandedEffect": "All Speed +6",
+   "gems": [
+    "Opal",
+    "Opal"
+   ]
+  },
+  {
+   "id": 70,
+   "effect": "Your Movement Speed cannot fall below 3.00 while underwater.",
+   "slot": "Boots",
+   "gems": [
+    "Opal",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 71,
+   "effect": "Recovery from your Rest skill is also applied to your Mana.",
+   "slot": "Helmet",
+   "gems": [
+    "Opal",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 72,
+   "effect": "You can always escape from combat.",
+   "slot": "Boots",
+   "gems": [
+    "Opal",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 73,
+   "effect": "Top Damage +6",
+   "slot": "Any gear",
+   "twoHandedEffect": "Top Damage +12",
+   "gems": [
+    "Aquamarine",
+    "Aquamarine"
+   ]
+  },
+  {
+   "id": 74,
+   "effect": "Reduces extra damage taken from enemy critical hits by 50%.",
+   "slot": "Body armor",
+   "gems": [
+    "Aquamarine",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 75,
+   "effect": "20% of Thorns is triggered upon parrying.",
+   "slot": "Cloak",
+   "gems": [
+    "Aquamarine",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 76,
+   "effect": "Crit Bonus +25",
+   "slot": "Any gear",
+   "twoHandedEffect": "Crit Bonus +50",
+   "gems": [
+    "Beryl",
+    "Beryl"
+   ]
+  },
+  {
+   "id": 77,
+   "effect": "Restore 1 hitpoints upon hitting an enemy.",
+   "slot": "Weapon",
+   "twoHandedEffect": "Restore 2 hitpoints upon hitting an enemy.",
+   "gems": [
+    "Beryl",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 78,
+   "effect": "Thorns +5",
+   "slot": "Any gear",
+   "twoHandedEffect": "Thorns +10",
+   "gems": [
+    "Zircon",
+    "Zircon"
+   ]
+  },
+  {
+   "id": 79,
+   "effect": "5% more damage dealt.",
+   "slot": "Accessory",
+   "gems": [
+    "Sapphire",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 80,
+   "effect": "5% less damage taken.",
+   "slot": "Accessory",
+   "gems": [
+    "Ruby",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 81,
+   "effect": "Enemies beside and behind you no longer gain a bonus to hitting you.",
+   "slot": "Body armor",
+   "gems": [
+    "Amethyst",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 82,
+   "effect": "Your Perception skill is 50% stronger.",
+   "slot": "Helmet",
+   "gems": [
+    "Topaz",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 83,
+   "effect": "20% reduced damage taken from damage over time.",
+   "slot": "Accessory",
+   "gems": [
+    "Emerald",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 84,
+   "effect": "2% more total attributes.",
+   "slot": "Any gear",
+   "twoHandedEffect": "4% more total attributes.",
+   "gems": [
+    "Diamond",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 85,
+   "effect": "Your Glow score affects your minions instead of you.",
+   "slot": "Helmet",
+   "gems": [
+    "Spinel",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 86,
+   "effect": "10% more effect of heals and regens you apply.",
+   "slot": "Gloves",
+   "gems": [
+    "Citrine",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 87,
+   "effect": "10% more total Spellpower Bonus.",
+   "slot": "Weapon",
+   "twoHandedEffect": "20% more total Spellpower Bonus.",
+   "gems": [
+    "Opal",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 88,
+   "effect": "50% less damage taken from being underwater.",
+   "slot": "Boots",
+   "gems": [
+    "Aquamarine",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 89,
+   "effect": "10% increased maximum Hitpoints.",
+   "slot": "Armor pieces",
+   "gems": [
+    "Beryl",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 90,
+   "effect": "20% more effect of recovery from all sources.",
+   "slot": "Body armor",
+   "gems": [
+    "Zircon",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 91,
+   "effect": "Cooldown +5",
+   "slot": "Any gear",
+   "twoHandedEffect": "Cooldown +10",
+   "gems": [
+    "Sphalerite",
+    "Sphalerite"
+   ]
+  },
+  {
+   "id": 92,
+   "effect": "25% of Armor Value granted by Magic Shield is granted as additional Weapon Value.",
+   "slot": null,
+   "source": "God enchantment (Skua)"
+  },
+  {
+   "id": 93,
+   "effect": "4% of total Glow score is granted as additional spell modifier.",
+   "slot": null,
+   "source": "God enchantment (Skua)"
+  },
+  {
+   "id": 94,
+   "effect": "Your hits inflict a self-scaling Slow, reducing enemy action speed.",
+   "slot": null,
+   "source": "God enchantment (Skua)"
+  },
+  {
+   "id": 95,
+   "effect": "Your hits inflict a self-scaling Scorch, causing enemies to take additional damage.",
+   "slot": null,
+   "source": "God enchantment (Skua)"
+  },
+  {
+   "id": 96,
+   "effect": "3% of total hit score is granted as extra parry score.",
+   "slot": null,
+   "source": "God enchantment (Kwai)"
+  },
+  {
+   "id": 97,
+   "effect": "3% of total parry score is granted as extra hit score.",
+   "slot": null,
+   "source": "God enchantment (Kwai)"
+  },
+  {
+   "id": 98,
+   "effect": "Your hits inflict a self-scaling Curse, reducing enemy attributes.",
+   "slot": null,
+   "source": "God enchantment (Kwai)"
+  },
+  {
+   "id": 99,
+   "effect": "Your hits inflict a self-scaling Weaken, reducing enemy weapon value.",
+   "slot": null,
+   "source": "God enchantment (Kwai)"
+  },
+  {
+   "id": 100,
+   "effect": "20% of damage dealt with hits is also dealt to enemy mana.",
+   "slot": null,
+   "source": "God enchantment (Gorn)"
+  },
+  {
+   "id": 101,
+   "effect": "1% of damage dealt with damage over time is leeched as hitpoints, endurance and mana.",
+   "slot": null,
+   "source": "God enchantment (Gorn)"
+  },
+  {
+   "id": 102,
+   "effect": "Your hits inflict a self-scaling Poison, dealing damage over time.",
+   "slot": null,
+   "source": "God enchantment (Gorn)"
+  },
+  {
+   "id": 103,
+   "effect": "Your hits inflict a self-scaling Fatigue, causing enemies to deal less damage.",
+   "slot": null,
+   "source": "God enchantment (Gorn)"
+  },
+  {
+   "id": 104,
+   "effect": "1% of damage dealt with hits is leeched as hitpoints, endurance and mana.",
+   "slot": null,
+   "source": "God enchantment (The Purple One)"
+  },
+  {
+   "id": 105,
+   "effect": "10% of current endurance value is granted as additional damage on hit.",
+   "slot": null,
+   "source": "God enchantment (The Purple One)"
+  },
+  {
+   "id": 106,
+   "effect": "Your hits inflict a self-scaling Blind, reducing enemy perception, hit and parry.",
+   "slot": null,
+   "source": "God enchantment (The Purple One)"
+  },
+  {
+   "id": 107,
+   "effect": "Your hits inflict a self-scaling Frostburn, reserving enemy health, endurance and mana.",
+   "slot": null,
+   "source": "God enchantment (The Purple One)"
+  },
+  {
+   "id": 108,
+   "effect": "Restore 2 Hitpoints upon being hit by an enemy.",
+   "slot": "Offhand",
+   "source": "Offhand enchantment"
+  },
+  {
+   "id": 109,
+   "effect": "10% of weapon value is granted as additional rapid mana regeneration.",
+   "slot": "Offhand",
+   "source": "Offhand enchantment"
+  },
+  {
+   "id": 110,
+   "effect": "20% of damage taken from hits is staggered over 5 seconds.",
+   "slot": "Offhand",
+   "source": "Offhand enchantment"
+  },
+  {
+   "id": 111,
+   "effect": "Reduces extra damage taken from enemy critical hits by 50%.",
+   "slot": "Offhand",
+   "source": "Offhand enchantment"
+  },
+  {
+   "id": 112,
+   "effect": "Weakens inflicted on you are 50% weaker.",
+   "slot": null,
+   "source": null
+  },
+  {
+   "id": 113,
+   "effect": "Slows inflicted on you are 50% weaker.",
+   "slot": null,
+   "source": null
+  },
+  {
+   "id": 114,
+   "effect": "Curses inflicted on you are 50% weaker.",
+   "slot": null,
+   "source": null
+  },
+  {
+   "id": 115,
+   "effect": "Blinds inflicted on you are 50% weaker.",
+   "slot": null,
+   "source": null
+  },
+  {
+   "id": 116,
+   "effect": "8% chance to half damage taken.",
+   "slot": null,
+   "source": null
+  }
+ ]
+}
