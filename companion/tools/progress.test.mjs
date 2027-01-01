@@ -42,3 +42,21 @@ test('broken or blocked storage leaves it working, and says it is not saving', (
   assert.equal(blocked.isDone('x'), true);
   assert.equal(blocked.saves, false);
 });
+test('a file carries every character over, and joins one that is already here', () => {
+  const from = new Progress(memory()), to = new Progress(memory());
+  from.add('Asha', 'Skald');
+  from.mark('a', true);
+  from.add('Bram');
+  to.add('asha');
+  to.mark('b', true);
+  assert.deepEqual(to.fromFile(from.toFile()), ['asha', 'Bram']);
+  assert.deepEqual(to.characters.map(entry => entry.done), [['b', 'a'], []]);
+});
+test('a wrong file changes nothing', () => {
+  const progress = new Progress(memory());
+  progress.add('Asha');
+  for (const text of ['', '{}', 'null', '{"format":"last-gate-characters","version":1,"characters":[{"name":"Bram","done":[]},{"name":5}]}']) {
+    assert.throws(() => progress.fromFile(text));
+  }
+  assert.deepEqual(progress.characters.map(entry => entry.name), ['Asha']);
+});

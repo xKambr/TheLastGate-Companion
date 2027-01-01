@@ -18,7 +18,7 @@ After the first visit it works offline. To install it as an app, use the install
 |---|---|
 | `model.js` | Links the data together (quests to places, skills to teachers) and searches it. No page code, so Node can test it |
 | `app.js`, `atlas.js` | The pages, and the map |
-| `progress.js` | Characters and the quests each has finished, saved in the browser (`localStorage`). Quests are saved by a key made from their giver and reward, so adding quests doesn't move the checks |
+| `progress.js` | Characters and the quests each has finished, saved in the browser (`localStorage`). They can be saved to a file and loaded on another device. Quests are saved by a key made from their giver and reward, so adding quests doesn't move the checks |
 | `sw.js` | The offline copy. A new file the app loads has to be added to its list |
 | `icons/`, `data/sprites.json` | Sprites packed from `Resources/Gfx Compiler/gfx` by `tools/build_icons.py` (needs Pillow) |
 | `fonts/` | Pixelify Sans and Alegreya Sans, under the SIL Open Font License |

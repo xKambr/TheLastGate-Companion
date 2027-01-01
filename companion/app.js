@@ -58,6 +58,11 @@ function questRows() {
 
 const checkbox = (quest, id, text = '') => `<label class="done" title="Done"><input type="checkbox" id="${id}-${quest.id}" data-key="${esc(quest.key)}"${progress.isDone(quest.key) ? ' checked' : ''}${text ? '' : ` aria-label="${esc(questTitle(quest))} done"`}>${text}</label>`;
 
+// An embedded page can't start a download, so the preview offers loading only.
+const canDownload = self === top;
+const fileButtons = saved => `<div class="files">${saved ? (canDownload ? '<button type="button" id="c-save">Save to file</button>' : '<span class="soft">Saving to a file works in the app, not in this preview.</span>') : ''}
+  <button type="button" id="c-load">Load from file</button><input type="file" id="c-file" accept=".json,application/json" hidden aria-label="Progress file"><span id="c-told" role="status"></span></div>`;
+
 function characterBar() {
   const current = progress.current;
   const mine = model.quests.filter(quest => !current?.cls || !quest.classes || quest.classes.includes(current.cls));
@@ -66,12 +71,12 @@ function characterBar() {
     <label>Class<select id="c-cls">${options([['', 'Not set'], ...CLASSES.map(name => [name, name])], '')}</select></label>
     <button>Add character</button>${current ? '<button type="button" id="c-cancel">Cancel</button>' : ''}<p id="c-error" role="alert"></p></form>`;
   const notice = progress.saves ? '' : '<p role="alert">This browser isn’t saving, so your checks will be gone when you close the page. Private windows often do this.</p>';
-  if (!current) return `<h2>Track your quests</h2><p>Add a character to check off quests as you finish them. It stays on this device.</p>${form}${notice}`;
+  if (!current) return `<h2>Track your quests</h2><p>Add a character to check off quests as you finish them. It stays on this device.</p>${form}${fileButtons(false)}${notice}`;
   return `<div class="filters" id="c-bar"><label class="wide">Character<select id="c-pick">${options(progress.characters.map(entry => [entry.id, entry.cls ? `${entry.name}, ${entry.cls}` : entry.name]), current.id)}</select></label>
     <button type="button" id="c-add">Add another</button><button type="button" id="c-remove">Remove</button></div>
     <div id="c-sure" class="filters" hidden><p>Remove ${esc(current.name)} and their ${current.done.length} checked quests?</p><button type="button" id="c-yes">Remove ${esc(current.name)}</button><button type="button" id="c-no">Keep</button></div>
     ${form}<label for="c-meter"><b>${done} of ${mine.length}</b> quests done${current.cls ? ` for ${esc(current.cls)}` : ''}</label><progress id="c-meter" max="${mine.length}" value="${done}"></progress>
-    <label class="done"><input type="checkbox" id="c-left"${kept.quests.left ? ' checked' : ''}> Hide finished quests</label>${notice}`;
+    <label class="done"><input type="checkbox" id="c-left"${kept.quests.left ? ' checked' : ''}> Hide finished quests</label>${fileButtons(true)}${notice}`;
 }
 
 // Draws the bar and keeps it working; `changed` runs after another character is picked, added or removed.
@@ -88,6 +93,28 @@ function setUpCharacters(changed) {
     on('c-no', 'click', () => { open(['c-bar'], ['c-sure']); $('c-remove').focus(); });
     on('c-yes', 'click', () => { progress.remove(progress.current.id); switched(); });
     on('c-left', 'change', event => { kept.quests.left = event.target.checked; changed(); });
+    on('c-save', 'click', () => {
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(new Blob([progress.toFile()], { type: 'application/json' }));
+      link.download = 'last-gate-characters.json';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+    });
+    on('c-load', 'click', () => $('c-file').click());
+    on('c-file', 'change', async event => {
+      const [file] = event.target.files;
+      if (!file) return;
+      let told;
+      try {
+        const names = progress.fromFile(await file.text());
+        switched();
+        told = names.length ? `Loaded ${names.join(', ')}.` : 'That file has no characters in it.';
+      } catch {
+        event.target.value = '';
+        told = 'That isn’t a progress file from this app. Nothing was changed.';
+      }
+      $('c-told').textContent = told;
+    });
     on('c-form', 'submit', event => {
       event.preventDefault();
       const problem = progress.add($('c-name').value, $('c-cls').value);
