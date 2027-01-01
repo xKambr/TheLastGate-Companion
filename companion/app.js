@@ -1,4 +1,5 @@
 import { TABLES, buildModel, mixGems, questTitle, search, slug, talismanSprite } from './model.js';
+import { NAME_LENGTH, Progress } from './progress.js';
 import { MARKS, drawAtlas } from './atlas.js';
 
 const $ = id => document.getElementById(id);
@@ -16,8 +17,8 @@ const SECTIONS = [
 ];
 const CLASSES = ['Templar', 'Mercenary', 'Harakim', "Seyan'du", 'Arch-Templar', 'Skald', 'Warrior', 'Sorcerer', 'Summoner',
   'Arch-Harakim', 'Braver', 'Lycanthrope'];
-let model, sprites;
-const kept = { quests: { text: '', cls: '', from: '', kind: '' }, enchant: { slot: '', text: '' }, gems: ['Ruby', 'Topaz'], hidden: new Set() };
+let model, sprites, progress, pendingKey = null;
+const kept = { quests: { text: '', cls: '', from: '', kind: '', left: false }, enchant: { slot: '', text: '' }, gems: ['Ruby', 'Topaz'], hidden: new Set() };
 
 const sprite = id => {
   const index = sprites.get(id);
@@ -48,16 +49,64 @@ function home() {
 }
 
 function questRows() {
-  const { text, cls, from, kind } = kept.quests, low = text.toLowerCase();
+  const { text, cls, from, kind, left } = kept.quests, low = text.toLowerCase();
   return model.quests.filter(quest =>
     (!cls || !quest.classes || quest.classes.includes(cls)) && (!kind || (kind === 'repeat' ? quest.repeatable : quest.kind === kind)) &&
-    (from === '' || quest.rank === Number(from)) &&
+    (!left || !progress.isDone(quest.key)) && (from === '' || quest.rank === Number(from)) &&
     (!low || [questTitle(quest), quest.location, quest.reward?.name, quest.request].join(' ').toLowerCase().includes(low)));
+}
+
+const checkbox = (quest, id, text = '') => `<label class="done" title="Done"><input type="checkbox" id="${id}-${quest.id}" data-key="${esc(quest.key)}"${progress.isDone(quest.key) ? ' checked' : ''}${text ? '' : ` aria-label="${esc(questTitle(quest))} done"`}>${text}</label>`;
+
+function characterBar() {
+  const current = progress.current;
+  const mine = model.quests.filter(quest => !current?.cls || !quest.classes || quest.classes.includes(current.cls));
+  const done = mine.filter(quest => progress.isDone(quest.key)).length;
+  const form = `<form id="c-form" class="filters"${current ? ' hidden' : ''}><label class="wide">Character name<input id="c-name" maxlength="${NAME_LENGTH}" autocomplete="off" required></label>
+    <label>Class<select id="c-cls">${options([['', 'Not set'], ...CLASSES.map(name => [name, name])], '')}</select></label>
+    <button>Add character</button>${current ? '<button type="button" id="c-cancel">Cancel</button>' : ''}<p id="c-error" role="alert"></p></form>`;
+  const notice = progress.saves ? '' : '<p role="alert">This browser isn’t saving, so your checks will be gone when you close the page. Private windows often do this.</p>';
+  if (!current) return `<h2>Track your quests</h2><p>Add a character to check off quests as you finish them. It stays on this device.</p>${form}${notice}`;
+  return `<div class="filters" id="c-bar"><label class="wide">Character<select id="c-pick">${options(progress.characters.map(entry => [entry.id, entry.cls ? `${entry.name}, ${entry.cls}` : entry.name]), current.id)}</select></label>
+    <button type="button" id="c-add">Add another</button><button type="button" id="c-remove">Remove</button></div>
+    <div id="c-sure" class="filters" hidden><p>Remove ${esc(current.name)} and their ${current.done.length} checked quests?</p><button type="button" id="c-yes">Remove ${esc(current.name)}</button><button type="button" id="c-no">Keep</button></div>
+    ${form}<label for="c-meter"><b>${done} of ${mine.length}</b> quests done${current.cls ? ` for ${esc(current.cls)}` : ''}</label><progress id="c-meter" max="${mine.length}" value="${done}"></progress>
+    <label class="done"><input type="checkbox" id="c-left"${kept.quests.left ? ' checked' : ''}> Hide finished quests</label>${notice}`;
+}
+
+// Draws the bar and keeps it working; `changed` runs after another character is picked, added or removed.
+function setUpCharacters(changed) {
+  const bar = $('characters');
+  const on = (id, kind, act) => $(id)?.addEventListener(kind, act);
+  const draw = () => {
+    bar.innerHTML = characterBar();
+    const open = (show, hide) => { show.forEach(id => { $(id).hidden = false; }); hide.forEach(id => { $(id).hidden = true; }); };
+    on('c-pick', 'change', event => { progress.choose(event.target.value); switched(); $('c-pick').focus(); });
+    on('c-add', 'click', () => { open(['c-form'], ['c-bar']); $('c-name').focus(); });
+    on('c-cancel', 'click', () => { open(['c-bar'], ['c-form']); $('c-add').focus(); });
+    on('c-remove', 'click', () => { open(['c-sure'], ['c-bar']); $('c-no').focus(); });
+    on('c-no', 'click', () => { open(['c-bar'], ['c-sure']); $('c-remove').focus(); });
+    on('c-yes', 'click', () => { progress.remove(progress.current.id); switched(); });
+    on('c-left', 'change', event => { kept.quests.left = event.target.checked; changed(); });
+    on('c-form', 'submit', event => {
+      event.preventDefault();
+      const problem = progress.add($('c-name').value, $('c-cls').value);
+      if (problem) { $('c-error').textContent = problem; return; }
+      if (pendingKey) progress.mark(pendingKey, true);
+      pendingKey = null;
+      navigator.storage?.persist?.().catch(() => {});
+      switched();
+    });
+  };
+  const switched = () => { kept.quests.cls = progress.current?.cls || ''; draw(); changed(); };
+  draw();
+  return draw;
 }
 
 function questDetail(quest) {
   const reward = quest.reward ? `${esc(quest.reward.name)}${quest.reward.type === 'item' ? '' : ` <span class="soft">(${esc(quest.reward.type)})</span>`}` : 'Exp only';
   return `<div class="panel"><h2>${esc(questTitle(quest))}</h2>
+    ${checkbox(quest, 'mark', progress.current ? ` Done by ${esc(progress.current.name)}` : ' Done')}
     ${quest.request ? `<blockquote>“${speech(quest.request)}”</blockquote>` : '<p class="soft">The game code has no request text for this one.</p>'}
     ${tipBox(quest.tip)}
     <dl><dt>Place</dt><dd>${quest.area ? areaLink(quest.area) : esc(quest.location)}</dd>
@@ -72,7 +121,7 @@ function questDetail(quest) {
 
 function quests(chosen) {
   const filter = kept.quests;
-  main.innerHTML = `<h1>Quests</h1><div class="filters">
+  main.innerHTML = `<h1>Quests</h1><section class="panel" id="characters" aria-label="Your characters"></section><div class="filters">
     <label class="wide">Find<input id="q-text" type="search" value="${esc(filter.text)}" placeholder="Giver, place or reward"></label>
     <label>Class<select id="q-cls">${options([['', 'Any class'], ...CLASSES.map(name => [name, name])], filter.cls)}</select></label>
     <label>Rank<select id="q-from">${options([['', 'Any rank'], ...model.ranks.map(rank => [rank.rank, rank.name])], filter.from)}</select></label>
@@ -81,14 +130,33 @@ function quests(chosen) {
   const draw = () => {
     const found = questRows(), groups = Map.groupBy ? Map.groupBy(found, quest => quest.rankName) : found.reduce((map, quest) => map.set(quest.rankName, [...(map.get(quest.rankName) || []), quest]), new Map());
     $('q-list').innerHTML = `<p class="count">${found.length} of ${model.quests.length} entries</p>` + [...groups].map(([rank, list]) =>
-      `<h2>${esc(rank)}</h2><ul class="rows">${list.map(quest => `<li><a href="#quest-${quest.id}"${quest.id === chosen ? ' aria-current="true"' : ''}>
+      `<h2>${esc(rank)}</h2><ul class="rows">${list.map(quest => `<li${progress.isDone(quest.key) ? ' class="finished"' : ''}>${checkbox(quest, 'row')}<a href="#quest-${quest.id}"${quest.id === chosen ? ' aria-current="true"' : ''}>
         <span><b>${esc(quest.goal || quest.giver)}</b><small>${esc(quest.goal ? quest.giver : quest.location)}</small></span>
         <span class="mid">${quest.reward ? esc(quest.reward.name) : 'Exp only'}${quest.repeatable ? '<small>Repeatable</small>' : quest.rebirth ? '<small>After rebirth</small>' : ''}</span>
         <span class="end">${quest.exp ? number(quest.exp) + ' exp' : ''}</span></a></li>`).join('')}</ul>`).join('');
   };
   for (const key of ['text', 'cls', 'from', 'kind']) $(`q-${key}`).addEventListener('input', event => { filter[key] = event.target.value; draw(); });
+  const side = () => { $('q-side').innerHTML = chosen ? questDetail(model.quest(chosen)) : '<div class="panel"><h2>Pick a quest</h2><p>You’ll see what the giver says, the places they mention and which classes can take it.</p></div>'; };
+  const redraw = () => { $('q-cls').value = filter.cls; draw(); side(); };
+  const drawBar = setUpCharacters(redraw);
   draw();
-  $('q-side').innerHTML = chosen ? questDetail(model.quest(chosen)) : '<div class="panel"><h2>Pick a quest</h2><p>You’ll see what the giver says, the places they mention and which classes can take it.</p></div>';
+  side();
+  main.querySelector('.split').addEventListener('change', event => {
+    const { key } = event.target.dataset, { id, checked } = event.target;
+    if (!key) return;
+    if (!progress.current) {
+      event.target.checked = false;
+      pendingKey = key;
+      $('characters').scrollIntoView({ block: 'center' });
+      $('c-error').textContent = 'Add your character first, and this quest will be checked off for them.';
+      $('c-name').focus({ preventScroll: true });
+      return;
+    }
+    const boxes = [...$('q-list').querySelectorAll('input')], next = boxes[boxes.indexOf(event.target) + 1]?.id;
+    progress.mark(key, checked);
+    drawBar(); draw(); side();
+    ($(id) || $(next))?.focus({ preventScroll: true });
+  });
 }
 
 function areaNotes(area) {
@@ -101,7 +169,7 @@ function areaNotes(area) {
 }
 
 function areaDetail(area) {
-  const list = items => `<ul class="plain">${items.map(quest => `<li><a href="#quest-${quest.id}">${esc(questTitle(quest))}</a> <span class="soft">${esc(quest.rankName)}</span></li>`).join('')}</ul>`;
+  const list = items => `<ul class="plain">${items.map(quest => `<li><a href="#quest-${quest.id}">${esc(questTitle(quest))}</a> <span class="soft">${esc(quest.rankName)}${progress.isDone(quest.key) ? ', done' : ''}</span></li>`).join('')}</ul>`;
   const [x1, y1, x2, y2] = area.boxes[0];
   const houses = model.quests.filter(quest => quest.map && quest.area !== area && area.name.startsWith(quest.giver));
   return `<div class="panel"><h2>${esc(area.name)}</h2>
@@ -311,6 +379,12 @@ try {
   })));
   model = buildModel(tables);
   sprites = new Map(model.sprites.map((id, index) => [id, index]));
+  let storage = null;
+  try { storage = localStorage; } catch { /* Blocked storage throws here; Progress then reports that it can't save. */ }
+  progress = new Progress(storage);
+  kept.quests.cls = progress.current?.cls || '';
+  // Another tab saved: show what it saved.
+  addEventListener('storage', () => { progress.load(); if (previous === 'quests') route(); });
   setUpSearch();
   addEventListener('hashchange', route);
   route();

@@ -58,10 +58,18 @@ export function buildModel(tables) {
     return found;
   };
 
+  // Quest ids count the quests in order, so a new quest shifts them. Saved progress needs a key that stays put.
+  const keysUsed = new Map();
+  const questKey = quest => {
+    const base = slug([quest.giver, quest.goal, quest.reward?.name].filter(Boolean).join(' '));
+    const count = (keysUsed.get(base) || 0) + 1;
+    keysUsed.set(base, count);
+    return count > 1 ? `${base}-${count}` : base;
+  };
   model.quests = tables.quests.map(quest => {
     const place = quest.kind === 'labyrinth' ? model.area(`${quest.giver}, ${quest.location}`) : model.area(quest.location);
     const mentions = quest.request ? mentioned(quest.request).filter(area => area !== place) : [];
-    const entry = { ...quest, area: place || null, mentions };
+    const entry = { ...quest, key: questKey(quest), area: place || null, mentions };
     place?.quests.push(entry);
     mentions.forEach(area => area.mentions.push(entry));
     return entry;

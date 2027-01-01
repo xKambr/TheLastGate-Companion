@@ -4,7 +4,7 @@ const CACHE = 'last-gate';
 const DATA = ['areas', 'challenges', 'community', 'contracts', 'corruptors', 'dialogue', 'enchants', 'enemy_groups', 'exploration',
   'formulas', 'item_effects', 'quests', 'ranks', 'skill_trees', 'skills', 'sprites', 'stats', 'tarot', 'waypoints',
   'wiki_index'];
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'model.js', 'atlas.js', 'manifest.webmanifest',
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'model.js', 'atlas.js', 'progress.js', 'manifest.webmanifest',
   'icons/app-192.png', 'icons/app-512.png', 'icons/sprites.png', 'fonts/pixelify-sans-latin-500-normal.woff2',
   'fonts/alegreya-sans-latin-400-normal.woff2', 'fonts/alegreya-sans-latin-700-normal.woff2',
   ...DATA.map(name => `data/${name}.json`)];

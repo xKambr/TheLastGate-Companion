@@ -47,3 +47,8 @@ test('LazyMap notes join the quest, the place its item lies in and the area', ()
 test('every puzzle square is on its board', () => {
   for (const puzzle of model.puzzles) assert.ok(puzzle.rows.flat().every(column => column >= 1 && column <= puzzle.columns), puzzle.name);
 });
+test('quest keys are unique and do not depend on the order number', () => {
+  const keys = model.quests.map(quest => quest.key);
+  assert.equal(new Set(keys).size, keys.length);
+  assert.equal(model.quests.find(quest => quest.giver === 'Jamil').key, 'jamil-economize');
+});
