@@ -22,13 +22,13 @@ def load(name):
 
 def app_icon(size):
     """A gate: a pale arch with its door ajar. Drawn large, then shrunk, for smooth edges."""
-    image = Image.new("RGB", (1024, 1024), "#ff7a59")
+    image = Image.new("RGB", (1024, 1024), "#26282c")
     draw = ImageDraw.Draw(image)
-    for left, top, right, colour in ((232, 180, 792, "#24100a"), (322, 270, 702, "#ffe9e2")):
+    for left, top, right, colour in ((232, 180, 792, "#d3d6db"), (322, 270, 702, "#17181b")):
         radius = (right - left) // 2
         draw.ellipse((left, top, right, top + 2 * radius), fill=colour)
         draw.rectangle((left, top + radius, right, 844), fill=colour)
-    draw.polygon(((322, 400), (530, 480), (530, 844), (322, 844)), fill="#24100a")
+    draw.polygon(((322, 400), (530, 480), (530, 844), (322, 844)), fill="#8b9098")
     image.resize((size, size), Image.LANCZOS).save(COMPANION / "icons" / f"app-{size}.png", optimize=True)
 
 
