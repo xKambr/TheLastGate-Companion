@@ -1,6 +1,6 @@
 // Turns the data files into linked records. No DOM here, so tests can run it in Node.
 
-export const TABLES = ['areas', 'challenges', 'contracts', 'corruptors', 'dialogue', 'enchants', 'enemy_groups',
+export const TABLES = ['areas', 'challenges', 'community', 'contracts', 'corruptors', 'dialogue', 'enchants', 'enemy_groups',
   'exploration', 'item_effects', 'quests', 'ranks', 'skill_trees', 'skills', 'sprites', 'stats', 'tarot', 'waypoints',
   'wiki_index'];
 
@@ -38,7 +38,7 @@ export function buildModel(tables) {
   const model = { ...tables };
   const areaSize = area => area.boxes.reduce((sum, [x1, y1, x2, y2]) => sum + (x2 - x1 + 1) * (y2 - y1 + 1), 0);
   model.areas = tables.areas.map(area => ({
-    ...area, slug: slug(area.name), kind: areaKind(area.name), size: areaSize(area), quests: [], mentions: [], waypoints: [], poles: null,
+    ...area, slug: slug(area.name), kind: areaKind(area.name), size: areaSize(area), quests: [], mentions: [], waypoints: [], marks: [], poles: null,
   })).sort((a, b) => a.name.localeCompare(b.name));
   const byBare = new Map(model.areas.map(area => [bare(area.name), area]));
   const areaBySlug = new Map(model.areas.map(area => [area.slug, area]));
@@ -80,6 +80,29 @@ export function buildModel(tables) {
     return entry;
   });
 
+  const smallest = (x, y) => model.areas.filter(area => area.boxes.some(([x1, y1, x2, y2]) =>
+    x >= x1 && x <= x2 && y >= y1 && y <= y2)).sort((a, b) => a.size - b.size)[0];
+  const place = (mark, x = mark.x, y = mark.y) => {
+    mark.area = smallest(x, y) || null;
+    mark.area?.marks.push(mark);
+    return mark;
+  };
+  const notes = tables.community;
+  model.marks = notes.markers.map(mark => place({ ...mark }));
+  model.givers = notes.givers.map(giver => {
+    const label = giver.wants ? `${giver.giver} wants: ${giver.wants}` : giver.giver;
+    const entry = place({ ...giver, kind: 'giver', label });
+    model.quests.filter(quest => quest.giver === giver.giver).forEach(quest => { quest.tip = entry; });
+    return entry;
+  });
+  model.paths = notes.paths.map(path => place({ ...path, kind: 'route' }, path.lines[0][0], path.lines[0][1]));
+  const words = text => text.toLowerCase().replace(/^the /, '').replace(/['’]s?\b/g, '').replace(/[^a-z]+/g, ' ').trim();
+  for (const giver of model.givers) {
+    giver.found = giver.wants ? model.marks.filter(mark => mark.kind === 'item' && words(mark.label) === words(giver.wants)) : [];
+  }
+  model.items = notes.items.map(item => ({ ...item, slug: slug(item.name) }));
+  model.puzzles = notes.puzzles;
+
   const wiki = new Map(tables.wiki_index.filter(page => page.textLength > 20 || page.images).map(page => [bare(page.title), page]));
   model.wiki = name => wiki.get(bare(name)) || wiki.get(bare(name.split(',')[0]));
   model.skills = tables.skills.map(skill => ({
@@ -118,6 +141,10 @@ function buildIndex(model) {
   for (const card of model.tarot) add('Tarot card', card.name, `${card.upright.effect} ${card.reversed.effect}`, `#tarot-${slug(card.name)}`);
   for (const item of model.item_effects) if (item.serverNote) add('Item effect', item.serverNote, item.effect, `#item-${item.itemId}`);
   for (const topic of model.topics) for (const answer of topic.answers) add('NPC answer', answer.keywords[0], answer.answer, `#talk-${topic.slug}`);
+  for (const item of model.items) add('Item', item.name, [item.description, ...item.stats.map(stat => stat.name)].join(' '), `#gear-${item.slug}`);
+  for (const mark of model.marks) if (mark.area && /[a-z]{3}/i.test(mark.label)) add('Map note', mark.label, mark.area.name, `#area-${mark.area.slug}`);
+  for (const giver of model.givers) if (giver.area && giver.wants) add('Map note', giver.label, giver.area.name, `#area-${giver.area.slug}`);
+  for (const puzzle of model.puzzles) add('Puzzle', puzzle.name, 'solution Tower Abyss', '#puzzles');
   for (const stat of model.stats) add('Stat', stat.name, stat.description, '#ranks');
   for (const mod of model.contracts.unique) add('Contract', `Contract ${mod.name}`, `${mod.drawback} ${mod.bonus}`, '#contracts');
   return rows;

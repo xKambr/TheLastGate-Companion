@@ -97,3 +97,19 @@ summary{padding:10px 0;cursor:pointer;min-height:44px}
 @media(max-width:900px){.hero,.split{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none;order:-1}.side:empty{display:none}}
 @media(max-width:600px){header{gap:12px}.brand{font-size:0;gap:0}.rows a{grid-template-columns:minmax(0,1fr) auto}.rows a .mid{grid-column:1/-1;grid-row:2}.filters label{flex:1 1 44%}.atlas svg{height:58vh}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.pin{stroke:#070d24;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.route{fill:none;stroke:#d7a6ff;stroke-width:3;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.layers{display:flex;flex-wrap:wrap;gap:0 16px;margin:10px 0 4px;padding:0;border:0}
+.layers label{display:flex;align-items:center;gap:7px;min-height:44px;font-size:16px;cursor:pointer}
+.layers input{width:20px;min-height:20px;height:20px;accent-color:var(--gold)}
+.layers i{width:13px;height:13px;border:1px solid #070d24}
+.tip{background:var(--deep);padding:12px 14px;margin:0 0 14px}
+.tip p:last-child{margin:0}
+.source{font-size:15px;color:var(--soft)}
+.stats{margin:6px 0;grid-template-columns:minmax(0,1fr) auto auto;font-size:16px}
+.stats dd{text-align:right;font-variant-numeric:tabular-nums}
+.grid{width:auto;border:2px solid var(--gold);margin:0 auto}
+.grid td{width:34px;height:34px;padding:0;text-align:center;border:1px solid #2b3868}
+.grid td.hot{background:var(--gold);color:#150a05;font-weight:700}
+.end-mark{text-align:center;margin:6px 0;color:var(--teal);font-weight:700}
+.cards.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr))}

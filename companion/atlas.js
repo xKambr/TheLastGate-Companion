@@ -1,6 +1,12 @@
 // The map: named areas drawn from the server's own coordinates. The server's x runs south and its y runs east,
 // so the map is drawn with y across and x down, which puts north at the top.
 const SPACE = 'http://www.w3.org/2000/svg';
+export const MARKS = {
+  giver: ['Quest givers', '#ffffff'], reward: ['Rewards', '#ffd84d'], item: ['Quest items', '#ff9d3c'], repeat: ['Repeatable quests', '#ffb7d5'],
+  key: ['Keys', '#ffe98a'], door: ['Locked doors', '#c08a5a'], wall: ['Fake walls', '#b9b9c9'], pole: ['Poles', '#69d2ff'],
+  rebirth: ['Rebirth poles', '#3a8dff'], seyan: ["Seyan'du doors", '#ff5a5a'], potion: ['Potions', '#8cf07a'], trap: ['Traps', '#ff3fb4'],
+  guide: ['Guide marks', '#d7a6ff'], route: ['Routes', '#d7a6ff'],
+};
 const HOME = [200, 200, 780, 780];
 
 function node(name, attributes, parent) {
@@ -10,11 +16,11 @@ function node(name, attributes, parent) {
   return element;
 }
 
-export function drawAtlas(holder, model, { still = false, focus = null, onPick } = {}) {
+export function drawAtlas(holder, model, { still = false, focus = null, hidden = new Set(), onPick } = {}) {
   holder.classList.add('atlas');
   holder.classList.toggle('still', still);
   const svg = node('svg', { role: 'img', 'aria-label': 'Map of the named areas', preserveAspectRatio: 'xMidYMid slice' }, holder);
-  const boxes = node('g', {}, svg), marks = node('g', {}, svg), labels = node('g', {}, svg);
+  const boxes = node('g', {}, svg), routes = node('g', {}, svg), notes = node('g', {}, svg), marks = node('g', {}, svg), labels = node('g', {}, svg);
   const sorted = [...model.areas].sort((a, b) => b.size - a.size);
   const shapes = new Map();
   for (const area of sorted) {
@@ -31,6 +37,19 @@ export function drawAtlas(holder, model, { still = false, focus = null, onPick }
     return dot;
   });
 
+  const pins = [];
+  if (!still) {
+    for (const path of model.paths) {
+      const line = node('path', { d: path.lines.map(([x1, y1, x2, y2]) => `M${y1 + .5} ${x1 + .5}L${y2 + .5} ${x2 + .5}`).join(''), class: 'route' }, routes);
+      node('title', {}, line).textContent = `Route: ${path.label || path.area?.name || ''}`;
+    }
+    for (const mark of [...model.marks, ...model.givers]) {
+      const pin = node('rect', { class: 'pin', fill: MARKS[mark.kind][1] }, notes);
+      node('title', {}, pin).textContent = `${MARKS[mark.kind][0]}: ${mark.label || mark.area?.name || ''}`;
+      pins.push([pin, mark]);
+    }
+  }
+
   const middle = area => {
     const [x1, y1, x2, y2] = area.boxes.reduce((big, box) =>
       (box[2] - box[0]) * (box[3] - box[1]) > (big[2] - big[0]) * (big[3] - big[1]) ? box : big);
@@ -42,6 +61,14 @@ export function drawAtlas(holder, model, { still = false, focus = null, onPick }
     const scale = Math.max(svg.clientWidth / view[2], svg.clientHeight / view[3]) || 1;
     const size = 14 / scale;
     dots.forEach(dot => dot.setAttribute('r', 5 / scale));
+    const close = scale > 1.1;
+    routes.style.display = close && !hidden.has('route') ? '' : 'none';
+    notes.style.display = close ? '' : 'none';
+    if (close) for (const [pin, mark] of pins) {
+      const side = Math.max(.9, 9 / scale);
+      pin.style.display = hidden.has(mark.kind) ? 'none' : '';
+      for (const [key, value] of Object.entries({ x: mark.y + .5 - side / 2, y: mark.x + .5 - side / 2, width: side, height: side })) pin.setAttribute(key, value);
+    }
     labels.replaceChildren();
     const taken = [];
     for (const area of [...(focus ? [focus] : []), ...sorted]) {
@@ -119,5 +146,5 @@ export function drawAtlas(holder, model, { still = false, focus = null, onPick }
   const resize = new ResizeObserver(paint);
   resize.observe(svg);
   show(focus);
-  return { show };
+  return { show, repaint: paint };
 }

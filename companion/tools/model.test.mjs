@@ -38,3 +38,12 @@ test('every file the offline copy lists exists, and covers all the data', () => 
   for (const name of TABLES) assert.ok(source.includes(`'${name}'`), name);
   for (const [, file] of source.matchAll(/'([\w/-]+\.\w+)'/g)) readFileSync(new URL(`../${file}`, import.meta.url));
 });
+test('LazyMap notes join the quest, the place its item lies in and the area', () => {
+  const cherri = model.quests.find(quest => quest.giver === 'Cherri');
+  assert.equal(cherri.tip.wants, "Spider's Fang");
+  assert.deepEqual(cherri.tip.found.map(mark => mark.area.name), ['Webbed Bush']);
+  assert.ok([...model.marks, ...model.givers, ...model.paths].every(mark => mark.area));
+});
+test('every puzzle square is on its board', () => {
+  for (const puzzle of model.puzzles) assert.ok(puzzle.rows.flat().every(column => column >= 1 && column <= puzzle.columns), puzzle.name);
+});

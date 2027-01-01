@@ -1,5 +1,5 @@
 import { TABLES, buildModel, mixGems, questTitle, search, slug, talismanSprite } from './model.js';
-import { drawAtlas } from './atlas.js';
+import { MARKS, drawAtlas } from './atlas.js';
 
 const $ = id => document.getElementById(id);
 const main = $('main');
@@ -11,13 +11,13 @@ const SECTIONS = [
   ['skills', 'Skills', 'What each does and who teaches it'], ['trees', 'Class trees', 'Every node of every tree'],
   ['enchants', 'Enchants', 'Gem pairs and their effect'], ['corruptors', 'Corruptors', 'Effects you can corrupt with'],
   ['tarot', 'Tarot', 'Upright and reversed cards'], ['contracts', 'Contracts', 'Objectives and modifiers'],
-  ['items', 'Item effects', 'Special effects of unique gear'], ['talk', 'NPC answers', 'What to ask and what they say'],
+  ['items', 'Items', 'Inspected gear and special effects'], ['puzzles', 'Puzzles', 'Candle and spike floors'], ['talk', 'NPC answers', 'What to ask and what they say'],
   ['ranks', 'Ranks and stats', 'Exp needed, poles and stats'],
 ];
 const CLASSES = ['Templar', 'Mercenary', 'Harakim', "Seyan'du", 'Arch-Templar', 'Skald', 'Warrior', 'Sorcerer', 'Summoner',
   'Arch-Harakim', 'Braver', 'Lycanthrope'];
 let model, sprites;
-const kept = { quests: { text: '', cls: '', from: '', kind: '' }, enchant: { slot: '', text: '' }, gems: ['Ruby', 'Topaz'] };
+const kept = { quests: { text: '', cls: '', from: '', kind: '' }, enchant: { slot: '', text: '' }, gems: ['Ruby', 'Topaz'], hidden: new Set() };
 
 const sprite = id => {
   const index = sprites.get(id);
@@ -33,10 +33,15 @@ const options = (list, chosen) => list.map(([value, label]) =>
 const card = (id, icon, title, body, extra = '') =>
   `<article class="card" id="${id}">${icon}<div><h3>${title}</h3>${body}${extra}</div></article>`;
 
+const LAZY = '<p class="source">From LazyMap, map notes a community member shared on the Discord. Not checked against the server.</p>';
+const tipBox = tip => tip ? `<div class="tip"><h3>Player notes on ${esc(tip.giver)}</h3>
+  ${tip.wants ? `<p>Wants: <b>${esc(tip.wants)}</b>${tip.found.length ? `, marked in ${tip.found.map(mark => areaLink(mark.area)).join(' and ')}` : ''}</p>` : ''}
+  ${(tip.rewards || []).map(row => `<p>Reward: <b>${esc(row.reward)}</b>${row.place ? ` <span class="soft">(${esc(row.place)})</span>` : ''}</p>`).join('')}${LAZY}</div>` : '';
+
 function home() {
   main.innerHTML = `<div class="hero"><div><h1>The Last Gate companion</h1>
     <p>Look up quests, places, skills and enchantments. Search above, or press <b>/</b> from any page.</p>
-    <p class="soft">Items, monsters and the build planner are still to come.</p></div>
+    <p class="soft">Full item stats, monsters and the build planner are still to come.</p></div>
     <div id="atlas"></div></div>
     <div class="doors">${SECTIONS.map(([id, name, about]) => `<a href="#${id}"><b>${name}</b>${about}</a>`).join('')}</div>`;
   drawAtlas($('atlas'), model, { still: true, onPick: pick => { location.hash = `area-${pick}`; } });
@@ -54,6 +59,7 @@ function questDetail(quest) {
   const reward = quest.reward ? `${esc(quest.reward.name)}${quest.reward.type === 'item' ? '' : ` <span class="soft">(${esc(quest.reward.type)})</span>`}` : 'Exp only';
   return `<div class="panel"><h2>${esc(questTitle(quest))}</h2>
     ${quest.request ? `<blockquote>“${speech(quest.request)}”</blockquote>` : '<p class="soft">The game code has no request text for this one.</p>'}
+    ${tipBox(quest.tip)}
     <dl><dt>Place</dt><dd>${quest.area ? areaLink(quest.area) : esc(quest.location)}</dd>
     <dt>Listed at</dt><dd>${esc(quest.rankName)}</dd>
     ${quest.rankSpan ? `<dt>Shown for</dt><dd>${esc(model.ranks[quest.rankSpan[0]].name)} to ${esc(model.ranks[quest.rankSpan[1]].name)}</dd>` : ''}
@@ -85,6 +91,15 @@ function quests(chosen) {
   $('q-side').innerHTML = chosen ? questDetail(model.quest(chosen)) : '<div class="panel"><h2>Pick a quest</h2><p>You’ll see what the giver says, the places they mention and which classes can take it.</p></div>';
 }
 
+function areaNotes(area) {
+  const groups = Object.entries(MARKS).map(([kind, [name, colour]]) => [name, colour, [...area.marks].filter(mark => mark.kind === kind)]).filter(group => group[2].length);
+  if (!groups.length) return '';
+  return `<h3>Player notes</h3><ul class="plain">${groups.map(([name, , marks]) => {
+    const labels = [...new Set(marks.map(mark => mark.label).filter(Boolean))];
+    return `<li>${esc(name)}: ${labels.length ? labels.map(esc).join('; ') : marks.length}</li>`;
+  }).join('')}</ul>${LAZY}`;
+}
+
 function areaDetail(area) {
   const list = items => `<ul class="plain">${items.map(quest => `<li><a href="#quest-${quest.id}">${esc(questTitle(quest))}</a> <span class="soft">${esc(quest.rankName)}</span></li>`).join('')}</ul>`;
   const [x1, y1, x2, y2] = area.boxes[0];
@@ -96,7 +111,7 @@ function areaDetail(area) {
     ${area.mentions.length ? `<h3>Quests that mention it</h3>${list(area.mentions)}` : ''}
     ${area.poles ? `<h3>Exploration poles</h3><p>${area.poles.exp.length} for about ${[...new Set(area.poles.exp)].map(number).join(', ')} exp${area.poles.rebirthPoles ? `, and ${area.poles.rebirthPoles} more after rebirth` : ''}</p>` : ''}
     ${area.waypoints.length ? `<h3>Waypoints</h3><ul class="plain">${area.waypoints.map(point => `<li>${esc(point.name)}</li>`).join('')}</ul>` : ''}
-    ${wikiLink(area.name)}</div>`;
+    ${areaNotes(area)}${wikiLink(area.name)}</div>`;
 }
 
 function map(chosen) {
@@ -104,9 +119,16 @@ function map(chosen) {
   main.innerHTML = `<h1>Map</h1><div class="filters"><label class="wide">Go to<input id="m-find" list="m-names" placeholder="Type an area name" value="${esc(area?.name)}"><datalist id="m-names">${model.areas.map(entry => `<option value="${esc(entry.name)}">`).join('')}</datalist></label></div>
     <div class="split"><div><div id="atlas"></div>
     <p class="key"><span><i style="background:#b9923c"></i>Town</span><span><i style="background:#f0d98a"></i>House or shop</span><span><i style="background:#3e7a55"></i>Wilds</span><span><i style="background:#8e2a2f"></i>Dungeon</span><span><i style="background:#6e4b9a"></i>Labyrinth</span><span><i style="background:#7fd0c4;border-radius:50%"></i>Waypoint</span></p>
+    <fieldset class="layers" aria-label="Player notes to show">${Object.entries(MARKS).map(([kind, [name, colour]]) =>
+      `<label><input type="checkbox" id="layer-${kind}" value="${kind}"${kept.hidden.has(kind) ? '' : ' checked'}><i style="background:${colour}"></i>${esc(name)}</label>`).join('')}</fieldset>
+    <p class="source">These marks come from LazyMap, map notes a community member shared on the Discord, and show once you zoom in.</p>
     <p class="soft">Drawn from the area boundaries in the game code. Dungeons sit beside the towns here because that is where the game stores them. Drag to move, scroll or pinch to zoom.</p></div>
     <aside class="side">${area ? areaDetail(area) : `<div class="panel"><h2>Waypoints</h2><ul class="plain">${model.waypoints.map(point => `<li>${point.area ? `<a href="#area-${point.area.slug}">${esc(point.name)}</a>` : esc(point.name)}</li>`).join('')}</ul></div>`}</aside></div>`;
-  drawAtlas($('atlas'), model, { focus: area || null, onPick: pick => { location.hash = `area-${pick}`; } });
+  const atlas = drawAtlas($('atlas'), model, { focus: area || null, hidden: kept.hidden, onPick: pick => { location.hash = `area-${pick}`; } });
+  main.querySelectorAll('.layers input').forEach(box => box.addEventListener('change', () => {
+    if (box.checked) kept.hidden.delete(box.value); else kept.hidden.add(box.value);
+    atlas.repaint();
+  }));
   $('m-find').addEventListener('change', event => {
     const found = model.area(event.target.value) || model.areas.find(entry => entry.name.toLowerCase().includes(event.target.value.toLowerCase()));
     if (event.target.value && found) location.hash = `area-${found.slug}`;
@@ -180,10 +202,29 @@ const contracts = () => {
     <h2 style="margin-top:28px">Unique modifiers</h2><div class="cards">${data.unique.map(row => card(`contract-${slug(row.name)}`, '', `Contract ${esc(row.name)}`, `<p>${esc(row.drawback)}</p><p>${esc(row.bonus)}</p>`)).join('')}</div>${wikiLink('Contracts')}`;
 };
 
+const amount = (stat, value) => stat.kind === 'Percent' ? `${value > 0 ? '+' : ''}${value / 10}%` : `${value > 0 && stat.kind !== 'Single' ? '+' : ''}${value}`;
+const gear = item => card(`gear-${item.slug}`, item.sprite ? sprite(item.sprite) : '', esc(item.name),
+  `<p>${esc(item.description) || 'Only the name is known so far.'}</p>`,
+  `${item.stats.length ? `<dl class="stats">${item.stats.map(stat => `<dt>${esc(stat.name)}</dt><dd>${stat.kind === 'Rank' ? esc(stat.rankName)
+    : stat.passive || stat.active || !stat.required ? amount(stat, stat.passive) + (stat.active && stat.active !== stat.passive ? `<br><span class="teal">${amount(stat, stat.active)} active</span>` : '') : ''}</dd>
+    <dd class="soft">${stat.required ? `needs ${stat.required}` : ''}</dd>`).join('')}</dl>` : ''}
+  ${item.effects.map(text => `<p class="teal">${esc(text)}</p>`).join('')}${item.mods.length ? `<p class="soft">${item.mods.map(esc).join('. ')}.</p>` : ''}
+  ${item.blessings.length ? `<p class="soft">Seen blessed by ${item.blessings.map(esc).join(', ')}.</p>` : ''}`);
+
+const puzzles = () => {
+  main.innerHTML = `<h1>Puzzles</h1><p>Gold squares are the solution, drawn as a player’s sheet has them.</p><div class="cards">${model.puzzles.map(puzzle => {
+    const columns = Array.from({ length: puzzle.columns }, (_, index) => index + 1);
+    return `<section class="panel"><h2>${esc(puzzle.name)}</h2><p class="end-mark">${esc(puzzle.top)}</p><table class="grid">${puzzle.rows.map(row =>
+      `<tr>${columns.map(column => row.includes(column) ? `<td class="hot">${puzzle.numbers ? column : '<span aria-label="Gold">●</span>'}</td>` : '<td></td>').join('')}</tr>`).join('')}</table><p class="end-mark">${esc(puzzle.bottom)}</p></section>`;
+  }).join('')}</div><p class="source">Copied from a player’s candle and spike sheet, made in 2024. Not checked against the server.</p>`;
+};
+
 const items = () => {
   const named = model.item_effects.filter(item => item.serverNote), rest = model.item_effects.filter(item => !item.serverNote);
   const show = item => card(`item-${item.itemId}`, '', esc(item.serverNote || `Item ${item.itemId}`), `<p>${esc(item.effect)}</p>`, item.limitOne ? '<span class="tag">One at a time</span>' : '');
-  main.innerHTML = `<h1>Item effects</h1><p class="notice">The game code holds these effects but not most item names or stats. Names fill in once current item data is available.</p>
+  main.innerHTML = `<h1>Items</h1><section><h2>Inspected in game</h2><p class="source">Exact stats, saved by the Godot client when a player looked at the item. This list is short until more items are inspected.</p>
+    <div class="cards wide">${model.items.map(gear).join('')}</div></section>
+    <h2>Special effects</h2><p class="notice">The game code holds these effects but not most item names or stats. Names fill in once current item data is available.</p>
     <section><h2>Known by name or note</h2><div class="cards">${named.map(show).join('')}</div></section>
     <section><h2>Known by number only</h2><div class="cards">${rest.map(show).join('')}</div></section>`;
 };
@@ -204,11 +245,11 @@ const ranks = () => {
     <section><h2>Stats</h2><dl>${model.stats.map(stat => `<dt>${esc(stat.name)}</dt><dd>${esc(stat.description)}</dd>`).join('')}</dl></section>`;
 };
 
-const VIEWS = { home, quests, map, skills, trees, enchants, corruptors, tarot, contracts, items, talk, ranks };
+const VIEWS = { home, quests, map, skills, trees, enchants, corruptors, tarot, contracts, items, puzzles, talk, ranks };
 const DETAILS = {
   quest: ['quests', id => quests(model.quest(Number(id)) ? Number(id) : null)], area: ['map', map], tree: ['trees', trees],
   skill: ['skills', skills], enchant: ['enchants', () => { kept.enchant = { slot: '', text: '' }; enchants(); }],
-  corruptor: ['corruptors', corruptors], tarot: ['tarot', tarot], item: ['items', items], talk: ['talk', talk], contract: ['contracts', contracts],
+  corruptor: ['corruptors', corruptors], tarot: ['tarot', tarot], item: ['items', items], gear: ['items', items], talk: ['talk', talk], contract: ['contracts', contracts],
 };
 let previous = '';
 

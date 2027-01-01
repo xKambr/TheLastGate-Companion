@@ -24,7 +24,7 @@ After the first visit it works offline. To install it as an app, use the install
 
 ## Data
 
-`data/*.json` is generated from the server source in this repository. Don't edit it by hand. Each file has a `source` that names where its `data` came from.
+`data/*.json` is generated, all but `community.json` and `wiki_index.json` from the server source in this repository. Don't edit it by hand. Each file has a `source` that names where its `data` came from.
 
 | File | Holds |
 |---|---|
@@ -36,6 +36,7 @@ After the first visit it works offline. To install it as an app, use the install
 | `contracts.json`, `challenges.json`, `ranks.json`, `stats.json` | Contract objectives and modifiers, season challenges, ranks with their exp, and stat descriptions |
 | `areas.json`, `waypoints.json`, `enemy_groups.json` | Named areas with map coordinates, waypoints, and enemy group names |
 | `formulas.json` | The raise costs the planner needs, and the Godot client files (`src/TheLastGate.Rules/`) that hold the rest |
+| `community.json` | LazyMap, map notes a community member shared on the game's Discord (quest givers, quest items, keys, doors, poles, routes), a player's candle and spike solutions, and items inspected in the Godot client with their exact stats. Player notes aren't checked against the server, and the app says so |
 | `wiki_index.json` | Titles, links and edit dates of the community wiki's pages. Its text isn't copied, because its licence isn't confirmed. |
 
 ## What is missing
@@ -52,6 +53,7 @@ Needs Python 3 and gcc.
 python3 companion/tools/build_data.py
 python3 companion/tools/build_data.py --wiki <export.xml>   # also refreshes the wiki index
 python3 companion/tools/build_icons.py                      # after enchants, trees, corruptors or tarot change
+python3 companion/tools/build_community.py <TLGNotes file> <TLGSeenItems file> 'Resources/Gfx Compiler/gfx'   # after build_icons.py
 python3 -m unittest discover -s companion/tools -p 'test_*.py'
 node --test companion/tools/model.test.mjs
 ```

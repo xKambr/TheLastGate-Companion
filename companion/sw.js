@@ -1,7 +1,7 @@
 // Keeps the whole app for offline use. Online, each file is fetched fresh and the copy replaced,
 // so an update shows on the next load without changing this file.
 const CACHE = 'last-gate';
-const DATA = ['areas', 'challenges', 'contracts', 'corruptors', 'dialogue', 'enchants', 'enemy_groups', 'exploration',
+const DATA = ['areas', 'challenges', 'community', 'contracts', 'corruptors', 'dialogue', 'enchants', 'enemy_groups', 'exploration',
   'formulas', 'item_effects', 'quests', 'ranks', 'skill_trees', 'skills', 'sprites', 'stats', 'tarot', 'waypoints',
   'wiki_index'];
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'model.js', 'atlas.js', 'manifest.webmanifest',
