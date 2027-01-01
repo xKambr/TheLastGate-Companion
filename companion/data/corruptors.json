@@ -1,0 +1,610 @@
+{
+ "source": "skill.c sk_corrupt[]",
+ "data": [
+  {
+   "name": "False Accuracy",
+   "effect": "(+2) to Hit Score.",
+   "icon": 6685
+  },
+  {
+   "name": "False Expertise",
+   "effect": "(+1) to all Attributes.",
+   "icon": 6602
+  },
+  {
+   "name": "False Avoidance",
+   "effect": "(+2) to Parry Score.",
+   "icon": 6624
+  },
+  {
+   "name": "False Absolution",
+   "effect": "(+1%) more damage dealt for each buff or debuff on you.",
+   "icon": 6604
+  },
+  {
+   "name": "False Rigor",
+   "effect": "(+2%) increased total Hit Score.",
+   "icon": 6689
+  },
+  {
+   "name": "False Scorn",
+   "effect": "Your skills and spells ignore (+10%) of enemy immunity.",
+   "icon": 6606
+  },
+  {
+   "name": "False Determination",
+   "effect": "Gain (+1) to Weapon and Armor Value for every 150 total attributes.",
+   "icon": 6615
+  },
+  {
+   "name": "Master of None",
+   "effect": "(+5) to all Skill limits.",
+   "icon": 6704
+  },
+  {
+   "name": "False Brilliance",
+   "effect": "Gain (+1) to Spellpower Bonus for every 150 total attributes.",
+   "icon": 6623
+  },
+  {
+   "name": "False Enigmatic",
+   "effect": "(+10%) less effect of debuffs on you.",
+   "icon": 6610
+  },
+  {
+   "name": "False Flexibility",
+   "effect": "(+2%) increased total Parry Score.",
+   "icon": 6695
+  },
+  {
+   "name": "False Penance",
+   "effect": "(+1%) less damage taken for each buff or debuff on you.",
+   "icon": 6612
+  },
+  {
+   "name": "False Ravager",
+   "effect": "(+3) to Top Damage.",
+   "icon": 6697
+  },
+  {
+   "name": "False Might",
+   "effect": "(+3) to Strength.",
+   "icon": 6614
+  },
+  {
+   "name": "False Toughness",
+   "effect": "(+2) to Armor Value.",
+   "icon": 6603
+  },
+  {
+   "name": "False Bulwark",
+   "effect": "(+15%) less Top Damage taken from enemies attacking you.",
+   "icon": 6612
+  },
+  {
+   "name": "False Vanquisher",
+   "effect": "(+5%) increased total Top Damage.",
+   "icon": 6701
+  },
+  {
+   "name": "Goliath",
+   "effect": "(+10%) increased effect of stats granted by Greataxes.",
+   "icon": 6630
+  },
+  {
+   "name": "False Barbarism",
+   "effect": "Your active melee skills gain an additional (+10%) Strength bonus.",
+   "icon": 6625
+  },
+  {
+   "name": "False Strength",
+   "effect": "(+3%) increased total Strength. (+5) to Strength Limit.",
+   "icon": 6620
+  },
+  {
+   "name": "False Overlord",
+   "effect": "(+1%) increased effect of Warcry for every 20 total Strength.",
+   "icon": 6619
+  },
+  {
+   "name": "Full Cover",
+   "effect": "(+15%) incresed effect of stats granted by Shields.",
+   "icon": 6621
+  },
+  {
+   "name": "False Unbreakable",
+   "effect": "(+5%) increased total Armor Value.",
+   "icon": 6611
+  },
+  {
+   "name": "False Fortitude",
+   "effect": "(+1%) increased effect of Safeguard for every 20 total Armor Value.",
+   "icon": 6622
+  },
+  {
+   "name": "False Decisiveness",
+   "effect": "(+1%) to Base Critical Hit Chance.",
+   "icon": 6688
+  },
+  {
+   "name": "False Dexterity",
+   "effect": "(+3) to Agility.",
+   "icon": 6626
+  },
+  {
+   "name": "False Sanctity",
+   "effect": "(+2) to Immunity.",
+   "icon": 6667
+  },
+  {
+   "name": "False Litheness",
+   "effect": "(+25%) reduced extra damage taken from enemy critical strikes.",
+   "icon": 6634
+  },
+  {
+   "name": "False Brutality",
+   "effect": "(+10%) to Critical Hit Multiplier.",
+   "icon": 6631
+  },
+  {
+   "name": "Monkey Grip",
+   "effect": "(+10%) increased effect of stats granted by Twohanders.",
+   "icon": 6630
+  },
+  {
+   "name": "False Nocturne",
+   "effect": "(+1%) increased effect of Precision for every 20 total Agility.",
+   "icon": 6687
+  },
+  {
+   "name": "False Agility",
+   "effect": "(+3%) increased total Agility. (+5) to Agility Limit.",
+   "icon": 6632
+  },
+  {
+   "name": "False Celerity",
+   "effect": "Your active melee skills gain an additional (+10%) Agility bonus.",
+   "icon": 6625
+  },
+  {
+   "name": "Towering Presence",
+   "effect": "(+15%) increased effect of passive aura abilities.",
+   "icon": 6672
+  },
+  {
+   "name": "False Indifference",
+   "effect": "(+5%) increased total Immunity.",
+   "icon": 6681
+  },
+  {
+   "name": "False Bastion",
+   "effect": "(+10%) reduced reservation of hitpoints, endurance, or mana.",
+   "icon": 6628
+  },
+  {
+   "name": "False Rapidity",
+   "effect": "(+3) to Attack speed.",
+   "icon": 6637
+  },
+  {
+   "name": "False Ruffian",
+   "effect": "(+2) to Strength & (+2) to Agility.",
+   "icon": 6638
+  },
+  {
+   "name": "False Stamina",
+   "effect": "(+15) to Maximum Endurance.",
+   "icon": 6627
+  },
+  {
+   "name": "False Dismissal",
+   "effect": "(+1%) increased effect of Immunity for every 20 uncapped Attack Speed.",
+   "icon": 6648
+  },
+  {
+   "name": "False Swiftness",
+   "effect": "(+10%) incressed total Attack Speed.",
+   "icon": 6641
+  },
+  {
+   "name": "Axeman",
+   "effect": "(+15%) increased effect of stats granted by Axes.",
+   "icon": 6630
+  },
+  {
+   "name": "False Slayer",
+   "effect": "(+1%) increased power of Leap for every 20 total Strength.",
+   "icon": 6696
+  },
+  {
+   "name": "False Harrier",
+   "effect": "(+2%) increased total Agility and Strength.",
+   "icon": 6644
+  },
+  {
+   "name": "False Antagonizer",
+   "effect": "(+1%) increased power of Blind for every 20 total Agility.",
+   "icon": 6643
+  },
+  {
+   "name": "Severance",
+   "effect": "(+15%) increased effect of stats granted by Dual Swords.",
+   "icon": 6685
+  },
+  {
+   "name": "False Perseverance",
+   "effect": "(+10%) increased Maximum Endurance. (+1%) of damage dealt is leeched as Endurance.",
+   "icon": 6635
+  },
+  {
+   "name": "False Tenacity",
+   "effect": "(+15%) of damage taken is dealt to your Endurance before Hitpoints.",
+   "icon": 6636
+  },
+  {
+   "name": "False Passion",
+   "effect": "(+2) to Spell Aptitude.",
+   "icon": 6639
+  },
+  {
+   "name": "False Potency",
+   "effect": "(+2) to Willpower & (+2) to Intuition.",
+   "icon": 6650
+  },
+  {
+   "name": "False Quickstep",
+   "effect": "(+3) to Movement Speed.",
+   "icon": 6651
+  },
+  {
+   "name": "False Introspection",
+   "effect": "Gain (+1) to Spellpower Bonus for every 50 total Spell Aptitude.",
+   "icon": 6623
+  },
+  {
+   "name": "False Zealotry",
+   "effect": "(+5%) increased total Spell Aptitude.",
+   "icon": 6647
+  },
+  {
+   "name": "Assassin",
+   "effect": "(+15%) increased effect of stats granted by Daggers.",
+   "icon": 6630
+  },
+  {
+   "name": "False Toxins",
+   "effect": "(+1%) increased power of Poison for every 20 total Intuition.",
+   "icon": 6652
+  },
+  {
+   "name": "False Pragmatism",
+   "effect": "(+2%) increased total Willpower and Intuition.",
+   "icon": 6656
+  },
+  {
+   "name": "False Hex Master",
+   "effect": "(+1%) increased power of Lethargy for every 20 total Willpower.",
+   "icon": 6655
+  },
+  {
+   "name": "Skip Ahead",
+   "effect": "Up to (+15%) of missing Health, Endurance & Mana is recovered when skill exhaustion ends.",
+   "icon": 6660
+  },
+  {
+   "name": "False Fleet-Foot",
+   "effect": "(+10%) increased total Movement Speed.",
+   "icon": 6659
+  },
+  {
+   "name": "False Dodging",
+   "effect": "(+1%) increased effect of Resistance for every 20 uncapped Movement Speed.",
+   "icon": 6648
+  },
+  {
+   "name": "False Nimbleness",
+   "effect": "(+3) to Cast Speed.",
+   "icon": 6661
+  },
+  {
+   "name": "False Wisdom",
+   "effect": "(+3) to Willpower.",
+   "icon": 6662
+  },
+  {
+   "name": "False Barrier",
+   "effect": "(+2) to Resistance.",
+   "icon": 6667
+  },
+  {
+   "name": "Harpooner",
+   "effect": "(+10%) increased effect of stats granted by Spears.",
+   "icon": 6630
+  },
+  {
+   "name": "False Spellslinger",
+   "effect": "(+10%) increased total Cast Speed.",
+   "icon": 6665
+  },
+  {
+   "name": "False Tactician",
+   "effect": "(+1%) increased effect of Tactics for every 20 uncapped Cast Speed.",
+   "icon": 6666
+  },
+  {
+   "name": "False Mysticism",
+   "effect": "Your active magic spells gain an additional (+10%) Willpower bonus.",
+   "icon": 6629
+  },
+  {
+   "name": "False Willpower",
+   "effect": "(+3%) increased total Willpower. (+5) to Willpower Limit.",
+   "icon": 6668
+  },
+  {
+   "name": "False Shaper",
+   "effect": "(+1%) increased effect of Companion Mastery for every 20 total Willpower.",
+   "icon": 6669
+  },
+  {
+   "name": "Wraithlord",
+   "effect": "(+2%) of damage dealt by you is leeched to your companions as Hitpoints.",
+   "icon": 6708
+  },
+  {
+   "name": "False Constitution",
+   "effect": "(+5%) increased total Resistance.",
+   "icon": 6681
+  },
+  {
+   "name": "False Necromancy",
+   "effect": "(+1%) of damage dealt by your companions is leeched by them and to you as Hitpoints.",
+   "icon": 6703
+  },
+  {
+   "name": "False Composure",
+   "effect": "(+2) to Cooldown Rate.",
+   "icon": 6673
+  },
+  {
+   "name": "False Intellect",
+   "effect": "(+3) to Intuition.",
+   "icon": 6674
+  },
+  {
+   "name": "False Wellspring",
+   "effect": "(+15) to Maximum Mana.",
+   "icon": 6675
+  },
+  {
+   "name": "Repurpose",
+   "effect": "(+15%) of uncapped Maximum Mana is converted into Maximum Hitpoints.",
+   "icon": 6682
+  },
+  {
+   "name": "False Serenity",
+   "effect": "(+5%) increased total Cooldown Rate.",
+   "icon": 6677
+  },
+  {
+   "name": "Warlock",
+   "effect": "(+15%) increased effect of stats granted by Staffs.",
+   "icon": 6630
+  },
+  {
+   "name": "False Psychosis",
+   "effect": "(+1%) increased power of Pulse for every 20 total Intuition.",
+   "icon": 6679
+  },
+  {
+   "name": "False Intuition",
+   "effect": "(+3%) increased total Intuition. (+5) to Intuition Limit.",
+   "icon": 6680
+  },
+  {
+   "name": "False Concentration",
+   "effect": "Your active magic spells gain an additional (+10%) Intuition bonus.",
+   "icon": 6629
+  },
+  {
+   "name": "False Flow",
+   "effect": "Gain (+1) Spellpower bonus for every 200 uncapped Maximum Mana.",
+   "icon": 6623
+  },
+  {
+   "name": "False Perpetuity",
+   "effect": "(+10%) increased Maximum Mana. (+1%) of damage dealt is leeched as Mana.",
+   "icon": 6683
+  },
+  {
+   "name": "False Resourcefulness",
+   "effect": "(+15%) of damage taken is dealt to your Mana before Hitpoints.",
+   "icon": 6684
+  },
+  {
+   "name": "False Muscle",
+   "effect": "(+2) to Weapon Value.",
+   "icon": 6601
+  },
+  {
+   "name": "False Boldness",
+   "effect": "(+3) to Braveness.",
+   "icon": 6686
+  },
+  {
+   "name": "False Mindfulness",
+   "effect": "(+2) to Spellpower Bonus.",
+   "icon": 6642
+  },
+  {
+   "name": "False Perfectionism",
+   "effect": "(+1%) increased effect of Finesse for every 20 total Weapon Value.",
+   "icon": 6691
+  },
+  {
+   "name": "False Valor",
+   "effect": "(+5%) increased total Weapon Value.",
+   "icon": 6605
+  },
+  {
+   "name": "Madness",
+   "effect": "(+2) to Spellpower Multiplier.",
+   "icon": 6699
+  },
+  {
+   "name": "False Virtuosity",
+   "effect": "Your passive skills gain an additional (+10%) Braveness bonus.",
+   "icon": 6645
+  },
+  {
+   "name": "False Braveness",
+   "effect": "(+3%) increased total Braveness. (+5) to Braveness Limit.",
+   "icon": 6692
+  },
+  {
+   "name": "False Alacrity",
+   "effect": "(+1%) increased power of Zephyr for every 20 total Braveness.",
+   "icon": 6640
+  },
+  {
+   "name": "Swordsman",
+   "effect": "(+15%) increased effect of stats granted by Swords.",
+   "icon": 6630
+  },
+  {
+   "name": "False Wizardry",
+   "effect": "(10%) increased total Spellpower Bonus.",
+   "icon": 6707
+  },
+  {
+   "name": "Guardian Angel",
+   "effect": "(+1%) increased power of Bless for every 20 total Braveness.",
+   "icon": 6694
+  },
+  {
+   "name": "False Expanse",
+   "effect": "(+1) to Area of Effect.",
+   "icon": 6649
+  },
+  {
+   "name": "False Feast",
+   "effect": "(+15) to Maximum Hitpoints.",
+   "icon": 6663
+  },
+  {
+   "name": "False Sharkskin",
+   "effect": "(+3) to Thorns.",
+   "icon": 6613
+  },
+  {
+   "name": "Martial Artist",
+   "effect": "(+5%) to Base Critical Hit Chance while unarmed.",
+   "icon": 6698
+  },
+  {
+   "name": "False Pride",
+   "effect": "(+25%) increased total Area of Effect.",
+   "icon": 6653
+  },
+  {
+   "name": "False Greed",
+   "effect": "Enemies affected by your debuffs grant (+1%) of damage taken as Hitpoints to the attacker.",
+   "icon": 6700
+  },
+  {
+   "name": "False Lust",
+   "effect": "(+25%) increased effect of recovery from all sources.",
+   "icon": 6706
+  },
+  {
+   "name": "False Gluttony",
+   "effect": "(+10%) increased Maximum Hitpoints. (+1%) of damage dealt is leeched as Hitpoints.",
+   "icon": 6671
+  },
+  {
+   "name": "False Wrath",
+   "effect": "(+1%) increased effect of bonus from Pact for every 100 uncapped Maximum Hitpoints.",
+   "icon": 6705
+  },
+  {
+   "name": "False Sloth",
+   "effect": "(+15%) of Thorns is triggered upon parrying.",
+   "icon": 6618
+  },
+  {
+   "name": "False Envy",
+   "effect": "(+10%) increased total Thorns score.",
+   "icon": 6617
+  },
+  {
+   "name": "Wild Child",
+   "effect": "(+10%) increased effect of stats granted by Claws.",
+   "icon": 6630
+  },
+  {
+   "name": "Shackle",
+   "effect": "(+1%) increased power of Slow for every 20 total Willpower.",
+   "icon": 6646
+  },
+  {
+   "name": "Famine",
+   "effect": "(+1%) increased power of Curse for every 20 total Intuition.",
+   "icon": 6657
+  },
+  {
+   "name": "Burden",
+   "effect": "(+1%) increased power of Weaken for every 20 total Agility.",
+   "icon": 6669
+  },
+  {
+   "name": "Conquest",
+   "effect": "(+1%) increased power of Cleave for every 20 total Strength.",
+   "icon": 6616
+  },
+  {
+   "name": "Torment",
+   "effect": "Damage dealt by Damage Over Time is dealt (+15%) faster.",
+   "icon": 6652
+  },
+  {
+   "name": "Courage",
+   "effect": "(+25%) reduced damage taken from enemy Thorns.",
+   "icon": 6690
+  },
+  {
+   "name": "Ambidexterity",
+   "effect": "(+5%) of total Weapon Value is granted as additional Cooldown Rate.",
+   "icon": 6664
+  },
+  {
+   "name": "Razor Shell",
+   "effect": "(+5%) of total Armor Value is granted as additional Thorns.",
+   "icon": 6618
+  },
+  {
+   "name": "Redemption",
+   "effect": "(+15%) of total Weapon and Armor Value is granted to your companions.",
+   "icon": 6609
+  },
+  {
+   "name": "Steadfast",
+   "effect": "Magic Shields and Shells affecting you take (+15%) reduced damage from enemies.",
+   "icon": 6621
+  },
+  {
+   "name": "Censure",
+   "effect": "(+5%) of damage taken from hits is staggered over 5 seconds.",
+   "icon": 6622
+  },
+  {
+   "name": "Pestilence",
+   "effect": "Your skills and spells ignore (+10%) of enemy resistance.",
+   "icon": 6606
+  },
+  {
+   "name": "Ignorance",
+   "effect": "(+20%) reduced effect of healing sickness on you.",
+   "icon": 6694
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "source": "helper.c rank_name[], rank2points",
+ "data": [
+  {
+   "rank": 0,
+   "expRequired": 0,
+   "name": "Private"
+  },
+  {
+   "rank": 1,
+   "expRequired": 250,
+   "name": "Private First Class"
+  },
+  {
+   "rank": 2,
+   "expRequired": 1750,
+   "name": "Lance Corporal"
+  },
+  {
+   "rank": 3,
+   "expRequired": 7000,
+   "name": "Corporal"
+  },
+  {
+   "rank": 4,
+   "expRequired": 21000,
+   "name": "Sergeant"
+  },
+  {
+   "rank": 5,
+   "expRequired": 52500,
+   "name": "Staff Sergeant"
+  },
+  {
+   "rank": 6,
+   "expRequired": 115500,
+   "name": "Master Sergeant"
+  },
+  {
+   "rank": 7,
+   "expRequired": 231000,
+   "name": "First Sergeant"
+  },
+  {
+   "rank": 8,
+   "expRequired": 429000,
+   "name": "Sergeant Major"
+  },
+  {
+   "rank": 9,
+   "expRequired": 750750,
+   "name": "Second Lieutenant"
+  },
+  {
+   "rank": 10,
+   "expRequired": 1251250,
+   "name": "First Lieutenant"
+  },
+  {
+   "rank": 11,
+   "expRequired": 2002000,
+   "name": "Captain"
+  },
+  {
+   "rank": 12,
+   "expRequired": 3094000,
+   "name": "Major"
+  },
+  {
+   "rank": 13,
+   "expRequired": 4641000,
+   "name": "Lieutenant Colonel"
+  },
+  {
+   "rank": 14,
+   "expRequired": 6783000,
+   "name": "Colonel"
+  },
+  {
+   "rank": 15,
+   "expRequired": 9690000,
+   "name": "Brigadier General"
+  },
+  {
+   "rank": 16,
+   "expRequired": 13566000,
+   "name": "Major General"
+  },
+  {
+   "rank": 17,
+   "expRequired": 18653250,
+   "name": "Lieutenant General"
+  },
+  {
+   "rank": 18,
+   "expRequired": 25236750,
+   "name": "General"
+  },
+  {
+   "rank": 19,
+   "expRequired": 33649000,
+   "name": "Field Marshal"
+  },
+  {
+   "rank": 20,
+   "expRequired": 44275000,
+   "name": "Knight of Astonia"
+  },
+  {
+   "rank": 21,
+   "expRequired": 57557500,
+   "name": "Baron of Astonia"
+  },
+  {
+   "rank": 22,
+   "expRequired": 74002500,
+   "name": "Earl of Astonia"
+  },
+  {
+   "rank": 23,
+   "expRequired": 94185000,
+   "name": "Marquess of Astonia"
+  },
+  {
+   "rank": 24,
+   "expRequired": 118755000,
+   "name": "Warlord of Astonia"
+  }
+ ]
+}

@@ -1,0 +1,2589 @@
+{
+ "source": "svr_do.c do_questlist",
+ "data": [
+  {
+   "giver": "Jamil",
+   "location": "Bluebird Tavern",
+   "kind": "quest",
+   "rank": 0,
+   "rankName": "Private",
+   "exp": 100,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Economize"
+   },
+   "request": "Hello, {name}. Some thieves across the north road stole my gold amulet from me. I'd teach you ECONOMIZE if you could get it back for me.",
+   "id": 1
+  },
+  {
+   "giver": "Inga",
+   "location": "First Street",
+   "kind": "quest",
+   "rank": 1,
+   "rankName": "Private First Class",
+   "exp": 200,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Taunt"
+   },
+   "classes": [
+    "Templar",
+    "Seyan'du",
+    "Arch-Templar",
+    "Skald",
+    "Lycanthrope"
+   ],
+   "request": "Greetings, {name}. I was attacked and lost my Stone Dagger in the park across the street. If you could return it, I'd teach you TAUNT and POISON.",
+   "map": {
+    "x": 761,
+    "y": 271
+   },
+   "id": 2
+  },
+  {
+   "giver": "Inga",
+   "location": "First Street",
+   "kind": "quest",
+   "rank": 1,
+   "rankName": "Private First Class",
+   "exp": 200,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Poison"
+   },
+   "classes": [
+    "Mercenary",
+    "Seyan'du",
+    "Warrior",
+    "Sorcerer",
+    "Lycanthrope"
+   ],
+   "request": "Greetings, {name}. I was attacked and lost my Stone Dagger in the park across the street. If you could return it, I'd teach you TAUNT and POISON.",
+   "map": {
+    "x": 761,
+    "y": 271
+   },
+   "id": 3
+  },
+  {
+   "giver": "Inga",
+   "location": "First Street",
+   "kind": "quest",
+   "rank": 1,
+   "rankName": "Private First Class",
+   "exp": 200,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Staff"
+   },
+   "classes": [
+    "Harakim",
+    "Seyan'du",
+    "Summoner",
+    "Arch-Harakim"
+   ],
+   "request": "Greetings, {name}. I was attacked and lost my Stone Dagger in the park across the street. If you could return it, I'd teach you STAFF.",
+   "map": {
+    "x": 761,
+    "y": 271
+   },
+   "id": 4
+  },
+  {
+   "giver": "Inga",
+   "location": "First Street",
+   "kind": "quest",
+   "rank": 1,
+   "rankName": "Private First Class",
+   "exp": 200,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Magic Shield"
+   },
+   "classes": [
+    "Braver"
+   ],
+   "request": "Greetings, {name}. I was attacked and lost my Stone Dagger in the park across the street. If you could return it, I'd teach you MAGIC SHIELD.",
+   "map": {
+    "x": 761,
+    "y": 271
+   },
+   "id": 5
+  },
+  {
+   "giver": "Sirjan",
+   "location": "First Street",
+   "kind": "quest",
+   "rank": 1,
+   "rankName": "Private First Class",
+   "exp": 300,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Enhance"
+   },
+   "classes": [
+    "Mercenary",
+    "Harakim",
+    "Seyan'du",
+    "Warrior",
+    "Sorcerer",
+    "Summoner",
+    "Arch-Harakim",
+    "Braver",
+    "Lycanthrope"
+   ],
+   "request": "Hello, {name}. There is an ancient weapon hiding in the cursed tomb past the crossroad. Bring it to me and I shall teach you ENHANCE.",
+   "map": {
+    "x": 761,
+    "y": 286
+   },
+   "id": 6
+  },
+  {
+   "giver": "Sirjan",
+   "location": "First Street",
+   "kind": "quest",
+   "rank": 1,
+   "rankName": "Private First Class",
+   "exp": 300,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Magic Shield"
+   },
+   "classes": [
+    "Templar",
+    "Seyan'du",
+    "Arch-Templar",
+    "Skald"
+   ],
+   "request": "Hello, {name}. There is an ancient weapon hiding in the cursed tomb past the crossroad. Bring it to me and I shall teach you MAGIC SHIELD.",
+   "map": {
+    "x": 761,
+    "y": 286
+   },
+   "id": 7
+  },
+  {
+   "giver": "Amity",
+   "location": "Lynbore Library",
+   "kind": "quest",
+   "rank": 2,
+   "rankName": "Lance Corporal",
+   "exp": 450,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Weaken"
+   },
+   "classes": [
+    "Templar",
+    "Seyan'du",
+    "Arch-Templar",
+    "Skald",
+    "Lycanthrope"
+   ],
+   "request": "Hello, {name}. Crazed Harakim have taken over the library, and stole a precious belt from me. Return it, and I shall teach you WEAKEN and SLOW.",
+   "id": 8
+  },
+  {
+   "giver": "Amity",
+   "location": "Lynbore Library",
+   "kind": "quest",
+   "rank": 2,
+   "rankName": "Lance Corporal",
+   "exp": 450,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Slow"
+   },
+   "classes": [
+    "Mercenary",
+    "Harakim",
+    "Seyan'du",
+    "Warrior",
+    "Sorcerer",
+    "Summoner",
+    "Arch-Harakim",
+    "Lycanthrope"
+   ],
+   "request": "Hello, {name}. Crazed Harakim have taken over the library, and stole a precious belt from me. Return it, and I shall teach you WEAKEN and SLOW.",
+   "id": 9
+  },
+  {
+   "giver": "Amity",
+   "location": "Lynbore Library",
+   "kind": "quest",
+   "rank": 2,
+   "rankName": "Lance Corporal",
+   "exp": 450,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Curse"
+   },
+   "classes": [
+    "Braver"
+   ],
+   "request": "Hello, {name}. Crazed Harakim have taken over the library, and stole a precious belt from me. Return it, and I shall teach you CURSE.",
+   "id": 10
+  },
+  {
+   "giver": "Jefferson",
+   "location": "Second Street",
+   "kind": "quest",
+   "rank": 2,
+   "rankName": "Lance Corporal",
+   "exp": 600,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Repair"
+   },
+   "request": "Bring me the Bronze Ruby Armor Joe stole from me, {name}, and I'll teach you REPAIR.",
+   "map": {
+    "x": 794,
+    "y": 306
+   },
+   "id": 11
+  },
+  {
+   "giver": "Steven",
+   "location": "Second Street",
+   "kind": "quest",
+   "rank": 2,
+   "rankName": "Lance Corporal",
+   "exp": 800,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Lockpicking"
+   },
+   "request": "Greetings, {name}. Give me the Barbarian Sword from the Templar Outlaws and I would teach you how to pick locks.",
+   "map": {
+    "x": 793,
+    "y": 343
+   },
+   "id": 12
+  },
+  {
+   "giver": "Ingrid",
+   "location": "Castle Way",
+   "kind": "quest",
+   "rank": 3,
+   "rankName": "Corporal",
+   "exp": 1000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Immunity"
+   },
+   "classes": [
+    "Templar",
+    "Mercenary",
+    "Seyan'du",
+    "Arch-Templar",
+    "Skald",
+    "Warrior",
+    "Sorcerer",
+    "Lycanthrope"
+   ],
+   "request": "Welcome, {name}. Bring me the Decorative Sword from the Skeleton Lord and I'll teach you IMMUNITY.",
+   "map": {
+    "x": 838,
+    "y": 357
+   },
+   "id": 13
+  },
+  {
+   "giver": "Ingrid",
+   "location": "Castle Way",
+   "kind": "quest",
+   "rank": 3,
+   "rankName": "Corporal",
+   "exp": 1000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Dispel"
+   },
+   "classes": [
+    "Harakim",
+    "Seyan'du",
+    "Summoner",
+    "Arch-Harakim",
+    "Braver"
+   ],
+   "request": "Welcome, {name}. Bring me the Decorative Sword from the Skeleton Lord and I'll teach you DISPEL.",
+   "map": {
+    "x": 838,
+    "y": 357
+   },
+   "id": 14
+  },
+  {
+   "giver": "Leopold",
+   "location": "Castle Way",
+   "kind": "quest",
+   "rank": 3,
+   "rankName": "Corporal",
+   "exp": 1250,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Surround Hit"
+   },
+   "classes": [
+    "Templar",
+    "Seyan'du",
+    "Arch-Templar",
+    "Skald",
+    "Braver",
+    "Lycanthrope"
+   ],
+   "request": "Hi, {name}. Bring me a pair of Rusted Spikes from the Haunted Castle and I'll teach you SURROUND HIT and CURSE.",
+   "map": {
+    "x": 819,
+    "y": 324
+   },
+   "id": 15
+  },
+  {
+   "giver": "Leopold",
+   "location": "Castle Way",
+   "kind": "quest",
+   "rank": 3,
+   "rankName": "Corporal",
+   "exp": 1250,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Curse"
+   },
+   "classes": [
+    "Mercenary",
+    "Harakim",
+    "Seyan'du",
+    "Warrior",
+    "Sorcerer",
+    "Summoner",
+    "Arch-Harakim",
+    "Lycanthrope"
+   ],
+   "request": "Hi, {name}. Bring me a pair of Rusted Spikes from the Haunted Castle and I'll teach you SURROUND HIT and CURSE.",
+   "map": {
+    "x": 819,
+    "y": 324
+   },
+   "id": 16
+  },
+  {
+   "giver": "Gunther",
+   "location": "Castle Way",
+   "kind": "quest",
+   "rank": 3,
+   "rankName": "Corporal",
+   "exp": 1500,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Heal"
+   },
+   "request": "Greetings, {name}. I would teach you HEAL if you bring me the Amulet of Immunity from the Dungeon of Doors.",
+   "map": {
+    "x": 820,
+    "y": 308
+   },
+   "id": 17
+  },
+  {
+   "giver": "Manfred",
+   "location": "Silver Avenue",
+   "kind": "quest",
+   "rank": 3,
+   "rankName": "Corporal",
+   "exp": 1800,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Sense Magic"
+   },
+   "request": "Hello, {name}. If you bring me a silver ring adorned with a small ruby, I'll teach you Sense Magic. You can find these in the mines!",
+   "map": {
+    "x": 808,
+    "y": 307
+   },
+   "id": 18
+  },
+  {
+   "giver": "Serena",
+   "location": "Second Street",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 2100,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Resistance"
+   },
+   "request": "Give me the sword from that stone, and I'll teach you RESISTANCE, {name}.",
+   "map": {
+    "x": 776,
+    "y": 274
+   },
+   "id": 19
+  },
+  {
+   "giver": "Cirrus",
+   "location": "Bluebird Tavern",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 2450,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Bless"
+   },
+   "request": "Greetings, {name}. Bring me the Agate Amulet from the Thieves House and I'll teach you BLESS.",
+   "id": 20
+  },
+  {
+   "giver": "Gordon",
+   "location": "Shore Crescent",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 2800,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Rest"
+   },
+   "request": "Hello, {name}. I am very ill. If you would bring me a Potion of Life, I would teach you REST.",
+   "map": {
+    "x": 794,
+    "y": 242
+   },
+   "id": 21
+  },
+  {
+   "giver": "Edna",
+   "location": "Shore Crescent",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 3300,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Shield"
+   },
+   "classes": [
+    "Templar",
+    "Mercenary",
+    "Seyan'du",
+    "Arch-Templar",
+    "Skald",
+    "Warrior",
+    "Sorcerer",
+    "Braver"
+   ],
+   "request": "Hello, {name}. Bring me the Oak Buckler from the hedge maze next door, and I shall teach you how to use a SHIELD!",
+   "map": {
+    "x": 811,
+    "y": 242
+   },
+   "id": 22
+  },
+  {
+   "giver": "Edna",
+   "location": "Shore Crescent",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 3300,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Tactics"
+   },
+   "classes": [
+    "Harakim",
+    "Seyan'du",
+    "Summoner",
+    "Arch-Harakim",
+    "Lycanthrope"
+   ],
+   "request": "Hello, {name}. Bring me the Oak Buckler from the hedge maze next door, and I shall teach you TACTICS and BLIND!",
+   "map": {
+    "x": 811,
+    "y": 242
+   },
+   "id": 23
+  },
+  {
+   "giver": "Edna",
+   "location": "Shore Crescent",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 3300,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Blind"
+   },
+   "classes": [
+    "Lycanthrope"
+   ],
+   "request": "Hello, {name}. Bring me the Oak Buckler from the hedge maze next door, and I shall teach you TACTICS and BLIND!",
+   "map": {
+    "x": 811,
+    "y": 242
+   },
+   "id": 24
+  },
+  {
+   "giver": "Nasir",
+   "location": "Shore Crescent",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 3800,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Identify"
+   },
+   "request": "Hello, {name}. In the Magic Maze, across from here, Jane has created a cruel weapon. Bring it to me and I shall teach you IDENTIFY.",
+   "map": {
+    "x": 811,
+    "y": 281
+   },
+   "id": 25
+  },
+  {
+   "giver": "Garna",
+   "location": "First Street",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 125,
+   "repeatable": true,
+   "rankSpan": [
+    0,
+    6
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": null,
+   "map": {
+    "x": 740,
+    "y": 337
+   },
+   "id": 26
+  },
+  {
+   "giver": "Gene",
+   "location": "South End",
+   "kind": "quest",
+   "rank": 4,
+   "rankName": "Sergeant",
+   "exp": 125,
+   "repeatable": true,
+   "rankSpan": [
+    0,
+    6
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": null,
+   "map": {
+    "x": 646,
+    "y": 467
+   },
+   "id": 27
+  },
+  {
+   "giver": "Guard Captain",
+   "location": "South Aston",
+   "kind": "quest",
+   "rank": 5,
+   "rankName": "Staff Sergeant",
+   "exp": 8000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Greetings, {name}. I am trying to track down Argha, in the Weeping Woods south of here. Have you found anything of his in your travels?",
+   "id": 28
+  },
+  {
+   "giver": "April",
+   "location": "Marble Lane",
+   "kind": "quest",
+   "rank": 5,
+   "rankName": "Staff Sergeant",
+   "exp": 5750,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Potion"
+   },
+   "request": "Welcome, {name}. If you would bring me a Yellow Tulip from the park behind my house, I would make you a Pure Tulip Potion in return.",
+   "map": {
+    "x": 608,
+    "y": 532
+   },
+   "id": 29
+  },
+  {
+   "giver": "Richie",
+   "location": "Marble Lane",
+   "kind": "quest",
+   "rank": 5,
+   "rankName": "Staff Sergeant",
+   "exp": 6250,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Value Appraisal"
+   },
+   "request": "Greetings, {name}! I have a request. If you could bring me the Ruby Kite Shield from the mansion behind this house, I would teach you how to APPRAISE items!",
+   "map": {
+    "x": 588,
+    "y": 553
+   },
+   "id": 30
+  },
+  {
+   "giver": "Alphonse",
+   "location": "Rose Street",
+   "kind": "quest",
+   "rank": 5,
+   "rankName": "Staff Sergeant",
+   "exp": 7000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Ring"
+   },
+   "request": "Oh, hi {name}. There are rumors of a ghastly butcher living in the bell house behind me. If you could bring me this butcher's weapon, I would reward you with a Glow Ring.",
+   "map": {
+    "x": 511,
+    "y": 552
+   },
+   "id": 31
+  },
+  {
+   "giver": "Lab I",
+   "location": "Grolm Gorge",
+   "kind": "labyrinth",
+   "rank": 6,
+   "rankName": "Master Sergeant",
+   "exp": 19500,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 32
+  },
+  {
+   "giver": "Ratling",
+   "location": "Underground",
+   "kind": "quest",
+   "rank": 6,
+   "rankName": "Master Sergeant",
+   "exp": 10000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Gem"
+   },
+   "request": null,
+   "id": 33
+  },
+  {
+   "giver": "Lab II",
+   "location": "Lizard Gorge",
+   "kind": "labyrinth",
+   "rank": 6,
+   "rankName": "Master Sergeant",
+   "exp": 28000,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 34
+  },
+  {
+   "giver": "Robin",
+   "location": "South End",
+   "kind": "quest",
+   "rank": 7,
+   "rankName": "First Sergeant",
+   "exp": 10000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Potion"
+   },
+   "request": "Hello, {name}. I'm researching the monsters in the underground. If you could, bring me the strange green plants that grow there... I'd pay you well.",
+   "map": {
+    "x": 646,
+    "y": 447
+   },
+   "id": 35
+  },
+  {
+   "giver": "Cherri",
+   "location": "Merchant's Way",
+   "kind": "quest",
+   "rank": 7,
+   "rankName": "First Sergeant",
+   "exp": 14500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Hello... {name}. Please bring me a Spider's Fang... from the Webbed Bush south of the Strange Forest... I would give you an Amulet of Resistance in exchange...",
+   "map": {
+    "x": 626,
+    "y": 472
+   },
+   "id": 36
+  },
+  {
+   "giver": "Lab III",
+   "location": "Undead Gorge",
+   "kind": "labyrinth",
+   "rank": 7,
+   "rankName": "First Sergeant",
+   "exp": 38500,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 37
+  },
+  {
+   "giver": "Oscar",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 7,
+   "rankName": "First Sergeant",
+   "exp": 16000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Hello, {name}... Do you have a moment? Could you retrieve my Templar Heater from the bandits in the forgotten canyon? I'd give you my Serpentine Amulet in return.",
+   "map": {
+    "x": 529,
+    "y": 444
+   },
+   "id": 38
+  },
+  {
+   "giver": "Elric",
+   "location": "Merchant's Way",
+   "kind": "quest",
+   "rank": 7,
+   "rankName": "First Sergeant",
+   "exp": 17000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Potion"
+   },
+   "request": "Hi, {name}. There is a mad hermit living in the Strange Forest. He possesses a rare Pink Orchid in his garden. If you could bring me this rose, I would make you a Pure Orchid Potion.",
+   "map": {
+    "x": 614,
+    "y": 467
+   },
+   "id": 39
+  },
+  {
+   "giver": "Lab IV",
+   "location": "Caster Gorge",
+   "kind": "labyrinth",
+   "rank": 8,
+   "rankName": "Sergeant Major",
+   "exp": 53500,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 40
+  },
+  {
+   "giver": "Bradley",
+   "location": "Astonia Penitentiary",
+   "kind": "quest",
+   "rank": 8,
+   "rankName": "Sergeant Major",
+   "exp": 20500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Belt"
+   },
+   "request": "Greetings, {name}. The warden of this prison is up to no good and has holed himself away in his office. Please bring me evidence of his crimes, and I would reward you.",
+   "id": 41
+  },
+  {
+   "giver": "Rocky",
+   "location": "Merchant's Way",
+   "kind": "quest",
+   "rank": 8,
+   "rankName": "Sergeant Major",
+   "exp": 21500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Ring"
+   },
+   "request": "Welcome, {name}. Deep in the second level of the mines, golems hide a secret spring of mud. If you would bring me a flask of this, I would reward you with a Moodstone Ring.",
+   "map": {
+    "x": 581,
+    "y": 467
+   },
+   "id": 42
+  },
+  {
+   "giver": "Lab V",
+   "location": "Knight Gorge",
+   "kind": "labyrinth",
+   "rank": 8,
+   "rankName": "Sergeant Major",
+   "exp": 66000,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 43
+  },
+  {
+   "giver": "Castor",
+   "location": "Marble Lane",
+   "kind": "quest",
+   "rank": 8,
+   "rankName": "Sergeant Major",
+   "exp": 25000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Book"
+   },
+   "request": "Salutations! {name}, if you could, please find me an old book called The Traveller's Guide. If you would, I'd give you a signed copy of my own book!",
+   "map": {
+    "x": 588,
+    "y": 569
+   },
+   "id": 44
+  },
+  {
+   "giver": "Grover",
+   "location": "Marble Lane",
+   "kind": "quest",
+   "rank": 9,
+   "rankName": "Second Lieutenant",
+   "exp": 27500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Ah, {name}. Do come in. I've a request - could you retrive my Sapphire Golden Helmet from the bandits in the Jagged pass? I'd reward you handsomely.",
+   "map": {
+    "x": 608,
+    "y": 565
+   },
+   "id": 45
+  },
+  {
+   "giver": "Lab VI",
+   "location": "Desert Gorge",
+   "kind": "labyrinth",
+   "rank": 9,
+   "rankName": "Second Lieutenant",
+   "exp": 87000,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 46
+  },
+  {
+   "giver": "Faiza",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 9,
+   "rankName": "Second Lieutenant",
+   "exp": 750,
+   "repeatable": true,
+   "rankSpan": [
+    7,
+    10
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Salutations, {name}. There are many scorpions in the canyon and desert south of here. I pay good prices for their heads!",
+   "map": {
+    "x": 530,
+    "y": 570
+   },
+   "id": 47
+  },
+  {
+   "giver": "Lucci",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 9,
+   "rankName": "Second Lieutenant",
+   "exp": 30500,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Metabolism"
+   },
+   "request": "Hello, {name}! Under the lake in the southern Strange Forest, there's said to be a valuable glittering cleaver. Bring it to me and I will teach you METABOLISM!",
+   "map": {
+    "x": 550,
+    "y": 437
+   },
+   "id": 48
+  },
+  {
+   "giver": "Lab VII",
+   "location": "Light/Dark Gorge",
+   "kind": "labyrinth",
+   "rank": 9,
+   "rankName": "Second Lieutenant",
+   "exp": 106500,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 49
+  },
+  {
+   "giver": "Roxie",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 10,
+   "rankName": "First Lieutenant",
+   "exp": 36000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Hello, {name}. Deep in the Pentagram quest there is said to be a laboratory guarded by a cowardly grolm. Bring me a Ruby Axe from this lab, and I would reward you.",
+   "map": {
+    "x": 526,
+    "y": 463
+   },
+   "id": 50
+  },
+  {
+   "giver": "Ludolf",
+   "location": "Astonian Farms",
+   "kind": "quest",
+   "rank": 10,
+   "rankName": "First Lieutenant",
+   "exp": 37000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Those dang cultists ruined my farm, {name}. Bring me their leader's dagger and I would reward you with a tarot card of good fortune.",
+   "map": {
+    "x": 526,
+    "y": 609
+   },
+   "id": 51
+  },
+  {
+   "giver": "Gomez",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 10,
+   "rankName": "First Lieutenant",
+   "exp": 37500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Welcome, {name}! Would you mind sparing the time to fetch me a Golden Ring adorned with a Huge Diamond? I'd reward you with this lovely tarot card.",
+   "map": {
+    "x": 550,
+    "y": 553
+   },
+   "id": 52
+  },
+  {
+   "giver": "Lab VIII",
+   "location": "Underwater Gorge",
+   "kind": "labyrinth",
+   "rank": 10,
+   "rankName": "First Lieutenant",
+   "exp": 135000,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 53
+  },
+  {
+   "giver": "Oswald",
+   "location": "Astonian Farms",
+   "kind": "quest",
+   "rank": 10,
+   "rankName": "First Lieutenant",
+   "exp": 38000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "'Ello, mate. Bring me some of the water from the ol' well cistern and I'd reward you with this here leather necklace.",
+   "map": {
+    "x": 595,
+    "y": 617
+   },
+   "id": 54
+  },
+  {
+   "giver": "Regal",
+   "location": "Winding Valley",
+   "kind": "quest",
+   "rank": 10,
+   "rankName": "First Lieutenant",
+   "exp": 40000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Haste"
+   },
+   "classes": [
+    "Mercenary",
+    "Warrior",
+    "Sorcerer",
+    "Seyan'du"
+   ],
+   "request": "A visitor? Far too inexperienced... Fetch me the blade from those golems, would you? I would teach you HASTE in return.",
+   "map": {
+    "x": 795,
+    "y": 686
+   },
+   "id": 55
+  },
+  {
+   "giver": "Regal",
+   "location": "Winding Valley",
+   "kind": "quest",
+   "rank": 10,
+   "rankName": "First Lieutenant",
+   "exp": 40000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Book"
+   },
+   "classes": [
+    "Templar",
+    "Harakim",
+    "Arch-Templar",
+    "Skald",
+    "Summoner",
+    "Arch-Harakim",
+    "Braver",
+    "Lycanthrope"
+   ],
+   "request": "A visitor? Are you here to challenge me to a duel? If not, fetch me the blade from those golems, would you? You can have a book on swords in return.",
+   "map": {
+    "x": 795,
+    "y": 686
+   },
+   "id": 56
+  },
+  {
+   "giver": "Lab IX",
+   "location": "Riddle Gorge",
+   "kind": "labyrinth",
+   "rank": 11,
+   "rankName": "Captain",
+   "exp": 173000,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 57
+  },
+  {
+   "giver": "Faiza",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 11,
+   "rankName": "Captain",
+   "exp": 1000,
+   "repeatable": true,
+   "rankSpan": [
+    11,
+    13
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Salutations, {name}. There are many scorpions in the canyon and desert south of here. I pay good prices for their heads!",
+   "map": {
+    "x": 530,
+    "y": 570
+   },
+   "id": 58
+  },
+  {
+   "giver": "Donna",
+   "location": "Merchant's Way",
+   "kind": "quest",
+   "rank": 11,
+   "rankName": "Captain",
+   "exp": 42500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Hello, {name}. In the lowest floor of the mines there's said to be a striking Gargoyle Statuette. I'd reward you with this devilish tarot card.",
+   "map": {
+    "x": 550,
+    "y": 472
+   },
+   "id": 59
+  },
+  {
+   "giver": "Flanders",
+   "location": "Astonian Farms",
+   "kind": "quest",
+   "rank": 11,
+   "rankName": "Captain",
+   "exp": 45000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Howdy do, {name}. A while back I lost a family heirloom to the striders in the east. If you could return it I'd give you my lonely tarot card.",
+   "map": {
+    "x": 577,
+    "y": 595
+   },
+   "id": 60
+  },
+  {
+   "giver": "Lab X",
+   "location": "Forest Gorge",
+   "kind": "labyrinth",
+   "rank": 11,
+   "rankName": "Captain",
+   "exp": 202000,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 61
+  },
+  {
+   "giver": "Western Watch",
+   "location": "West Barracks",
+   "kind": "quest",
+   "rank": 11,
+   "rankName": "Captain",
+   "exp": 47000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Hello, {name}. Malte, one of our spies deployed to the Black Stronghold, has been missing for some time. If you could bring proof of his rescue, I would reward you with this tarot card.",
+   "id": 62
+  },
+  {
+   "giver": "Rufus",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 12,
+   "rankName": "Major",
+   "exp": 50000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Ahoy, {name}. Ay've a request. Thar's un ol' shield holed away un de Gargoyle Nest. Bring ut to me an I'll reward ye wit a tarot card o' Strength.",
+   "map": {
+    "x": 530,
+    "y": 552
+   },
+   "id": 63
+  },
+  {
+   "giver": "Lab XI",
+   "location": "Seasons Gorge",
+   "kind": "labyrinth",
+   "rank": 12,
+   "rankName": "Major",
+   "exp": 251000,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 64
+  },
+  {
+   "giver": "Eastern Watch",
+   "location": "East Barracks",
+   "kind": "quest",
+   "rank": 12,
+   "rankName": "Major",
+   "exp": 51000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Greetings, {name}. There have been sightings of a living gargoyle made of snow to the east, carrying a Sapphire Chalice. Bring this chalice back to me, and I will reward you well.",
+   "id": 65
+  },
+  {
+   "giver": "Marline",
+   "location": "Marble Lane",
+   "kind": "quest",
+   "rank": 12,
+   "rankName": "Major",
+   "exp": 52000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Welcome, {name}. In the Southern Swamp some lizards fashioned themselves a staff called Rattan Bo. Fetch it for me and I'll give you a special tarot card.",
+   "map": {
+    "x": 608,
+    "y": 551
+   },
+   "id": 66
+  },
+  {
+   "giver": "Topham",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 12,
+   "rankName": "Major",
+   "exp": 62500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Gem"
+   },
+   "request": "Good day to you, {name}. Those pesky thugs to the far east stole a very sturdy shield from my collection. Return it and I would reward you handsomely.",
+   "id": 67
+  },
+  {
+   "giver": "Superintendant",
+   "location": "South Aston",
+   "kind": "quest",
+   "rank": 12,
+   "rankName": "Major",
+   "exp": 55000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Welcome, {name}. The thugs to the far east stole an important Ruby Chalice, and have hidden it away deep in their camp. Return it, and I would reward you well.",
+   "id": 68
+  },
+  {
+   "giver": "Rose",
+   "location": "Blue Ogre Tavern",
+   "kind": "quest",
+   "rank": 12,
+   "rankName": "Major",
+   "exp": 10000,
+   "repeatable": true,
+   "rankSpan": [
+    12,
+    16
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": null,
+   "id": 69
+  },
+  {
+   "giver": "Monica",
+   "location": "South End",
+   "kind": "quest",
+   "rank": 13,
+   "rankName": "Lieutenant Colonel",
+   "exp": 48000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Potion"
+   },
+   "request": "Greetings, {name}. If you could bring me a completed Greenling Eye Collection, I would present you a Greenling Eye Essense in return.",
+   "map": {
+    "x": 652,
+    "y": 433
+   },
+   "id": 70
+  },
+  {
+   "giver": "Shera",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 13,
+   "rankName": "Lieutenant Colonel",
+   "exp": 62000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Cloak"
+   },
+   "request": "Welcome, {name}! If you'd bring me the Fire Egg from the Gargoyle Nest, I'd reward you with a Cloak of Fire of my own creation.",
+   "map": {
+    "x": 519,
+    "y": 435
+   },
+   "id": 71
+  },
+  {
+   "giver": "Maude",
+   "location": "Astonian Farms",
+   "kind": "quest",
+   "rank": 13,
+   "rankName": "Lieutenant Colonel",
+   "exp": 63000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "'Ello there, {name}. If you'd bring me the emerald chalice from the Buried Brush, I'd pay you mighty finely.",
+   "id": 72
+  },
+  {
+   "giver": "Lab XII",
+   "location": "Ascent Gorge",
+   "kind": "labyrinth",
+   "rank": 13,
+   "rankName": "Lieutenant Colonel",
+   "exp": 293000,
+   "repeatable": false,
+   "reward": null,
+   "request": null,
+   "id": 73
+  },
+  {
+   "giver": "Lab XIII",
+   "location": "Gatekeeper's Gorge",
+   "kind": "labyrinth",
+   "rank": 13,
+   "rankName": "Lieutenant Colonel",
+   "exp": 0,
+   "repeatable": false,
+   "reward": {
+    "type": "class",
+    "name": "Promotion to an arch class"
+   },
+   "request": null,
+   "id": 74
+  },
+  {
+   "giver": "Tacticia",
+   "location": "West Gate",
+   "kind": "quest",
+   "rank": 13,
+   "rankName": "Lieutenant Colonel",
+   "exp": 66000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Ring"
+   },
+   "request": "Greetings, {name}. We need HELP against the forces of the Black Stronghold. Please kill its master, Shiva, and bring me his staff. We'd all be forever in your debt.",
+   "id": 75
+  },
+  {
+   "giver": "Diplomat",
+   "location": "East Gate",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 71000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Belt"
+   },
+   "request": "Salutations, {name}. Lizards to the north east have stolen a valuable ornament, The Sign of Skua, and stashed it away in their temple. Bring it back to me, and I will reward you with a special belt.",
+   "id": 76
+  },
+  {
+   "giver": "Jamie",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 73000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Warcry"
+   },
+   "classes": [
+    "Arch-Templar",
+    "Seyan'du"
+   ],
+   "request": "Greetings, {name}! Bring me the Star Amulet from the Northern Mountains and I would teach you WARCRY.",
+   "id": 77
+  },
+  {
+   "giver": "Sierra",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 73000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Precision"
+   },
+   "classes": [
+    "Skald",
+    "Seyan'du"
+   ],
+   "request": "Greetings, {name}! Bring me the Star Amulet from the Northern Mountains and I would teach you PRECISION.",
+   "id": 78
+  },
+  {
+   "giver": "Ellis",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 73000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Leap"
+   },
+   "classes": [
+    "Warrior",
+    "Seyan'du"
+   ],
+   "request": "Greetings, {name}! Bring me the Star Amulet from the Northern Mountains and I would teach you LEAP.",
+   "id": 79
+  },
+  {
+   "giver": "Boris",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 73000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Lethargy"
+   },
+   "classes": [
+    "Sorcerer",
+    "Seyan'du"
+   ],
+   "request": "Greetings, {name}! Bring me the Star Amulet from the Northern Mountains and I would teach you LETHARGY.",
+   "id": 80
+  },
+  {
+   "giver": "Roger",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 73000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Companion Mastery"
+   },
+   "classes": [
+    "Summoner",
+    "Seyan'du"
+   ],
+   "request": "Greetings, {name}! Bring me the Star Amulet from the Northern Mountains and I would teach you COMPANION MASTERY.",
+   "id": 81
+  },
+  {
+   "giver": "Kaleigh",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 73000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Pulse"
+   },
+   "classes": [
+    "Arch-Harakim",
+    "Seyan'du"
+   ],
+   "request": "Greetings, {name}! Bring me the Star Amulet from the Northern Mountains and I would teach you PULSE.",
+   "id": 82
+  },
+  {
+   "giver": "Terri",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 73000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Zephyr"
+   },
+   "classes": [
+    "Braver",
+    "Seyan'du"
+   ],
+   "request": "Greetings, {name}! Bring me the Star Amulet from the Northern Mountains and I would teach you ZEPHYR.",
+   "id": 83
+  },
+  {
+   "giver": "Mystery",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 73000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Pact"
+   },
+   "classes": [
+    "Lycanthrope",
+    "Seyan'du"
+   ],
+   "request": "Greetings, {name}! Bring me the Star Amulet from the Northern Mountains and I would teach you PACT.",
+   "id": 84
+  },
+  {
+   "giver": "Iggy",
+   "location": "Bulwark Avenue",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 74000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill",
+    "name": "Spell Knowledge"
+   },
+   "request": "Greetings and salutations, {name}! I'm in need of a very odd book which I believe you may find in the deepest part of the Mines. Bring it to me, and I would teach you how to better understand the effects of spells!",
+   "map": {
+    "x": 501,
+    "y": 435
+   },
+   "id": 85
+  },
+  {
+   "giver": "Vincent",
+   "location": "Turtle Road",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 75000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Velcome, {name}. Zhere are evil creaturez in ze park north of my houze. I plunged a zilver dagger into the heart of their queen, but... Vell, return it to me, and I vould revard you with zis zimple tarot card.",
+   "map": {
+    "x": 696,
+    "y": 778
+   },
+   "id": 86
+  },
+  {
+   "giver": "Aster",
+   "location": "Astonian Farms",
+   "kind": "quest",
+   "rank": 14,
+   "rankName": "Colonel",
+   "exp": 78000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Good day, {name}. Please find me the Lion's Paws in the Ice Gargoyle Nest, and I would reward you with this magical tarot card.",
+   "map": {
+    "x": 640,
+    "y": 597
+   },
+   "id": 87
+  },
+  {
+   "giver": "Tsulu",
+   "location": "Settlement",
+   "kind": "quest",
+   "rank": 15,
+   "rankName": "Brigadier General",
+   "exp": 80000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Isssh. Human, if you sssee a man named Regal, please defeat him. Bring me hisss sssword, and I would reward you thisss red amulet.",
+   "id": 88
+  },
+  {
+   "giver": "Brenna",
+   "location": "Victory Road",
+   "kind": "quest",
+   "rank": 15,
+   "rankName": "Brigadier General",
+   "exp": 85000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Well howdy, {name}. The marauders in the Empty Outset stole a fancy-lookin' Khopesh. If you'd bring it here, I can give you this hardy tarot card for the trouble.",
+   "map": {
+    "x": 762,
+    "y": 782
+   },
+   "id": 89
+  },
+  {
+   "giver": "Faiza",
+   "location": "Temple Street",
+   "kind": "quest",
+   "rank": 15,
+   "rankName": "Brigadier General",
+   "exp": 1875,
+   "repeatable": true,
+   "rankSpan": [
+    14,
+    16
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Salutations, {name}. There are many scorpions in the canyon and desert south of here. I pay good prices for their heads!",
+   "map": {
+    "x": 530,
+    "y": 570
+   },
+   "id": 90
+  },
+  {
+   "giver": "Rikus",
+   "location": "Victory Road",
+   "kind": "quest",
+   "rank": 15,
+   "rankName": "Brigadier General",
+   "exp": 90000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Greetings, {name}. A foul necromancer is raising an army in the Ziggurat in the Basalt Desert. Bring me their dagger, and I would reward you with this dubious tarot card.",
+   "map": {
+    "x": 762,
+    "y": 797
+   },
+   "id": 91
+  },
+  {
+   "giver": "Shafira",
+   "location": "Settlement",
+   "kind": "quest",
+   "rank": 16,
+   "rankName": "Major General",
+   "exp": 96250,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Hello, human. There isss a ssscary beassst of a lizard in the Emerald Cave we call Ssshadefang. Bring me itsss clawsss, and you may have thisss green amulet.",
+   "id": 92
+  },
+  {
+   "giver": "Navarre",
+   "location": "Settlement",
+   "kind": "quest",
+   "rank": 16,
+   "rankName": "Major General",
+   "exp": 96250,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Welcome, human. The foul lizard Venominousss hasss blinded and killed many of our children. Bring me the source of his poisonsss, and I will give you thisss blue amulet.",
+   "id": 93
+  },
+  {
+   "giver": "Vora",
+   "location": "Settlement",
+   "kind": "quest",
+   "rank": 16,
+   "rankName": "Major General",
+   "exp": 102500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Belt"
+   },
+   "request": "Isssh... Human, bring me... the Necronomicon from the Demilich under your human Abandoned Archivesss. I may give you thisss belt in exchange.",
+   "id": 94
+  },
+  {
+   "giver": "Makira",
+   "location": "Settlement",
+   "kind": "quest",
+   "rank": 16,
+   "rankName": "Major General",
+   "exp": 102500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Belt"
+   },
+   "request": "Welcome, Human. I would give you thisss belt if you could climb the Volcano to the Eassst and bring me the sssword sssleeping at the sssummit.",
+   "id": 95
+  },
+  {
+   "giver": "Lab XIV",
+   "location": "Miner's Gorge",
+   "kind": "labyrinth",
+   "rank": 16,
+   "rankName": "Major General",
+   "exp": 340000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill point",
+    "name": "1 skill point"
+   },
+   "rebirth": false,
+   "request": null,
+   "id": 96
+  },
+  {
+   "giver": "Lab XIV",
+   "location": "Miner's Gorge",
+   "kind": "labyrinth",
+   "rank": 16,
+   "rankName": "Major General",
+   "exp": 340000,
+   "repeatable": false,
+   "reward": null,
+   "rebirth": true,
+   "request": null,
+   "id": 97
+  },
+  {
+   "giver": "Jabilo",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 16,
+   "rankName": "Major General",
+   "exp": 105000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Ello, {name}. There is a nasty thaumaturge living in the Violet Bog in his own hut. Bring me his staff, and I would reward you with this blessed tarot card.",
+   "map": {
+    "x": 818,
+    "y": 850
+   },
+   "id": 98
+  },
+  {
+   "giver": "Dwyn",
+   "location": "Titan Street",
+   "kind": "quest",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 5000,
+   "repeatable": true,
+   "rankSpan": [
+    16,
+    24
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Greetings, {name}. I'd like you to halt a smuggler operation north of here. I would reward you for each antique you can retrieve.",
+   "map": {
+    "x": 663,
+    "y": 811
+   },
+   "id": 99
+  },
+  {
+   "giver": "Zorani",
+   "location": "Settlement",
+   "kind": "quest",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 120000,
+   "repeatable": true,
+   "rankSpan": [
+    17,
+    24
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Greetingsss, human! Pleassse bring me rare, black herbsss from treacherousss placesss. I would pay you very well.",
+   "id": 100
+  },
+  {
+   "giver": "Jasper",
+   "location": "The Ravaged Prairie",
+   "kind": "quest",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 112500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Howdy, {name}. Some smugglers stole mah antique amulet. Bring 'er back and you cun 'ave this here howlin' ol' tarot card.",
+   "map": {
+    "x": 629,
+    "y": 836
+   },
+   "id": 101
+  },
+  {
+   "giver": "Caine",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 115000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Scroll"
+   },
+   "request": "Hello there, {name}. Deep in the Violet Bog lies the Violet Thicket, teaming with vilelings. Kill their queen, and bring me its scythe, and I would reward you with a Scroll of Hitpoints.",
+   "map": {
+    "x": 840,
+    "y": 865
+   },
+   "id": 102
+  },
+  {
+   "giver": "Calliope",
+   "location": "Turtle Road",
+   "kind": "quest",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 120000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Book"
+   },
+   "request": "'Sup, {name}. Past the Emerald Cavern to the north east, they say there's an old catacomb full of lizard remains. A magical emerald sword is said to be in there somewhere... Can you bring it here?",
+   "map": {
+    "x": 717,
+    "y": 795
+   },
+   "id": 103
+  },
+  {
+   "giver": "Danica",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 92000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Potion"
+   },
+   "request": "Hi, {name}... Bring me a completed Sogling Eye Collection, and... would a Sogling Eye Essense be okay...?",
+   "map": {
+    "x": 840,
+    "y": 729
+   },
+   "id": 104
+  },
+  {
+   "giver": "Lab XV",
+   "location": "Vantablack Gorge",
+   "kind": "labyrinth",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 407500,
+   "repeatable": false,
+   "reward": {
+    "type": "skill point",
+    "name": "1 skill point"
+   },
+   "rebirth": false,
+   "request": null,
+   "id": 105
+  },
+  {
+   "giver": "Lab XV",
+   "location": "Vantablack Gorge",
+   "kind": "labyrinth",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 407500,
+   "repeatable": false,
+   "reward": null,
+   "rebirth": true,
+   "request": null,
+   "id": 106
+  },
+  {
+   "giver": "Wicker",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 17,
+   "rankName": "Lieutenant General",
+   "exp": 120000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Scroll"
+   },
+   "request": "Hmm... {name}, I've been tortured by awful noises coming from Merlin's shop, but I need proof. Find me some, and I would reward you with a Scroll of Mana.",
+   "id": 107
+  },
+  {
+   "giver": "Blanche",
+   "location": "Turtle Road",
+   "kind": "quest",
+   "rank": 18,
+   "rankName": "General",
+   "exp": 127500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Cloak"
+   },
+   "request": "Hello, {name}! If you'd bring me the Ice Egg from the Ice Gargoyle Nest, I'd reward you with a Cloak of Ice in return.",
+   "map": {
+    "x": 718,
+    "y": 777
+   },
+   "id": 108
+  },
+  {
+   "giver": "Marco",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 18,
+   "rankName": "General",
+   "exp": 132500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Ahoy there, {name}. There be a pirate named ol' Blue Beard to the cavern south o' here. Bring me his sword, and I would give you this angry ol' tarot card in return.",
+   "map": {
+    "x": 840,
+    "y": 794
+   },
+   "id": 109
+  },
+  {
+   "giver": "Kid",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 18,
+   "rankName": "General",
+   "exp": 135000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Scroll"
+   },
+   "request": "Hmph. {name}, was it? There's a cave to the south. Some dead pirate lord's in there. Bring me his flag, and I'll give you something good.",
+   "map": {
+    "x": 840,
+    "y": 747
+   },
+   "id": 110
+  },
+  {
+   "giver": "Dracus",
+   "location": "Settlement",
+   "kind": "quest",
+   "rank": 18,
+   "rankName": "General",
+   "exp": 135000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Helmet"
+   },
+   "request": "Come in and ssstay quiet. The Lizard Emperor is a fool of a man. Bring me hisss helmet, and you may have thisss old crown, and the honor if our kin.",
+   "id": 111
+  },
+  {
+   "giver": "Lab XVI",
+   "location": "Pirate's Gorge",
+   "kind": "labyrinth",
+   "rank": 18,
+   "rankName": "General",
+   "exp": 475000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill point",
+    "name": "1 skill point"
+   },
+   "rebirth": false,
+   "request": null,
+   "id": 112
+  },
+  {
+   "giver": "Lab XVI",
+   "location": "Pirate's Gorge",
+   "kind": "labyrinth",
+   "rank": 18,
+   "rankName": "General",
+   "exp": 475000,
+   "repeatable": false,
+   "reward": null,
+   "rebirth": true,
+   "request": null,
+   "id": 113
+  },
+  {
+   "giver": "Trafalgar",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 18,
+   "rankName": "General",
+   "exp": 142500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Scroll"
+   },
+   "request": "Hi, {name}. On the southern shore is a gathering of pirates under the banner of the dreaded Cap'n Kuro. Bring me their claws and I shall reward you with a Scroll of Intuition.",
+   "map": {
+    "x": 840,
+    "y": 763
+   },
+   "id": 114
+  },
+  {
+   "giver": "Gilligan",
+   "location": "Titan Street",
+   "kind": "quest",
+   "rank": 19,
+   "rankName": "Field Marshal",
+   "exp": 10000,
+   "repeatable": true,
+   "rankSpan": [
+    18,
+    24
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Welcome, {name}. Somewhere far away is an island full of juicy coconuts... If you ever, well, find any... Would'n you mind bringing some here?",
+   "map": {
+    "x": 817,
+    "y": 832
+   },
+   "id": 115
+  },
+  {
+   "giver": "Charlotte",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 19,
+   "rankName": "Field Marshal",
+   "exp": 150000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Greetings, {name}... There is a witch hiding to the south whose foul magics have twisted adventurers. Bring me her memoire, and I will give you this venomous tarot card.",
+   "map": {
+    "x": 839,
+    "y": 810
+   },
+   "id": 116
+  },
+  {
+   "giver": "Soyala",
+   "location": "Last Avenue",
+   "kind": "quest",
+   "rank": 19,
+   "rankName": "Field Marshal",
+   "exp": 155000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Welcome, {name}... The howling cold of the cavern to the north-east hides a shining shield. Bring it and you may have this fiery tarot card.",
+   "map": {
+    "x": 665,
+    "y": 833
+   },
+   "id": 117
+  },
+  {
+   "giver": "Luna",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 19,
+   "rankName": "Field Marshal",
+   "exp": 155000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Welcome, {name}... To the south, they say they found an island teaming with Lizards... They say they worship the moon? Could you bring me proof?",
+   "map": {
+    "x": 839,
+    "y": 834
+   },
+   "id": 118
+  },
+  {
+   "giver": "Solaire",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 19,
+   "rankName": "Field Marshal",
+   "exp": 155000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Salutations, {name}! Far to the south, they discovered an island teaming with Lizardkin! They say they worship the sun! Can you bring me proof?",
+   "map": {
+    "x": 840,
+    "y": 851
+   },
+   "id": 119
+  },
+  {
+   "giver": "Lab XVII",
+   "location": "Gargoyle's Gorge",
+   "kind": "labyrinth",
+   "rank": 19,
+   "rankName": "Field Marshal",
+   "exp": 540000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill point",
+    "name": "1 skill point"
+   },
+   "rebirth": false,
+   "request": null,
+   "id": 120
+  },
+  {
+   "giver": "Lab XVII",
+   "location": "Gargoyle's Gorge",
+   "kind": "labyrinth",
+   "rank": 19,
+   "rankName": "Field Marshal",
+   "exp": 540000,
+   "repeatable": false,
+   "reward": null,
+   "rebirth": true,
+   "request": null,
+   "id": 121
+  },
+  {
+   "giver": "Marshall",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 19,
+   "rankName": "Field Marshal",
+   "exp": 160000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Scroll"
+   },
+   "request": "Welcome, {name}! There's an underwater Aqueduct somewhere to the south, home of a terrible Barnacle King! Bring me its shield, would you? Zehahaha!",
+   "map": {
+    "x": 840,
+    "y": 778
+   },
+   "id": 122
+  },
+  {
+   "giver": "Belle",
+   "location": "Turtle Road",
+   "kind": "quest",
+   "rank": 20,
+   "rankName": "Knight of Astonia",
+   "exp": 7500,
+   "repeatable": true,
+   "rankSpan": [
+    19,
+    24
+   ],
+   "reward": {
+    "type": "item",
+    "name": "Gold"
+   },
+   "request": "Howdy there, {name}. They say there's some lovely blue flowers made of ice to the north. Oh, I wish I could see some.",
+   "map": {
+    "x": 697,
+    "y": 809
+   },
+   "id": 123
+  },
+  {
+   "giver": "Runa",
+   "location": "Last Avenue",
+   "kind": "quest",
+   "rank": 20,
+   "rankName": "Knight of Astonia",
+   "exp": 168750,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Oh, hello {name}. Rumor has it there are ninjas to the north-east. Bring me one of their books and you may have my flaunty tarot card.",
+   "map": {
+    "x": 665,
+    "y": 850
+   },
+   "id": 124
+  },
+  {
+   "giver": "Zephan",
+   "location": "Last Avenue",
+   "kind": "quest",
+   "rank": 20,
+   "rankName": "Knight of Astonia",
+   "exp": 168750,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Tarot"
+   },
+   "request": "Well lookie here. {name}, bring me the ninja lord's fancy lil' dagger and I'd reward you with this here devilish tarot card!",
+   "map": {
+    "x": 665,
+    "y": 865
+   },
+   "id": 125
+  },
+  {
+   "giver": "Brye",
+   "location": "Warlock Way",
+   "kind": "quest",
+   "rank": 20,
+   "rankName": "Knight of Astonia",
+   "exp": 172500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Scroll"
+   },
+   "request": "Welcome, {name}. Legends tell of a temple floating on the clouds, and a legendary shield housed deep inside. If you found it for me, I would give you a Scroll of Strength for your efforts. Alas...",
+   "map": {
+    "x": 818,
+    "y": 865
+   },
+   "id": 126
+  },
+  {
+   "giver": "Lab XVIII",
+   "location": "Commandment Gorge",
+   "kind": "labyrinth",
+   "rank": 20,
+   "rankName": "Knight of Astonia",
+   "exp": 592500,
+   "repeatable": false,
+   "reward": {
+    "type": "skill point",
+    "name": "1 skill point"
+   },
+   "rebirth": false,
+   "request": null,
+   "id": 127
+  },
+  {
+   "giver": "Lab XVIII",
+   "location": "Commandment Gorge",
+   "kind": "labyrinth",
+   "rank": 20,
+   "rankName": "Knight of Astonia",
+   "exp": 592500,
+   "repeatable": false,
+   "reward": null,
+   "rebirth": true,
+   "request": null,
+   "id": 128
+  },
+  {
+   "giver": "Hamako",
+   "location": "Titan Street",
+   "kind": "quest",
+   "rank": 20,
+   "rankName": "Knight of Astonia",
+   "exp": 177500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Scroll"
+   },
+   "request": "Greetings, {name}. Long ago I fought a nasty Seagrel King deep in the Pentagram Quest. If you could defeat it, and bring me its axe, I would give you a Scroll of Braveness in return.",
+   "map": {
+    "x": 775,
+    "y": 811
+   },
+   "id": 129
+  },
+  {
+   "giver": "Rassa",
+   "location": "Settlement",
+   "kind": "quest",
+   "rank": 21,
+   "rankName": "Baron of Astonia",
+   "exp": 180000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Cloak"
+   },
+   "request": "Human... Bring me an Onyx Egg from the Onyx Gargoyle Nessst, and I would give you a Cloak of Onyx... If you sssurvive, that isss.",
+   "id": 130
+  },
+  {
+   "giver": "Ichi",
+   "location": "Titan Street",
+   "kind": "quest",
+   "rank": 21,
+   "rankName": "Baron of Astonia",
+   "exp": 185000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Amulet"
+   },
+   "request": "Hello, {name}. Far to the north is a land filled with dragons, called The Edge of the World. I failed to slay their king, and it stole a precious lance from me. Bring it back, and I would reward you.",
+   "map": {
+    "x": 685,
+    "y": 809
+   },
+   "id": 131
+  },
+  {
+   "giver": "Marle",
+   "location": "Turtle Road",
+   "kind": "quest",
+   "rank": 21,
+   "rankName": "Baron of Astonia",
+   "exp": 187500,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Ring"
+   },
+   "request": "Hello there, {name}. Some say there is a legendary shield on top of the Desolate Peak far to the north. If you could bring it to me, I would reward you.",
+   "map": {
+    "x": 695,
+    "y": 794
+   },
+   "id": 132
+  },
+  {
+   "giver": "Lab XIX",
+   "location": "Divinity Gorge",
+   "kind": "labyrinth",
+   "rank": 21,
+   "rankName": "Baron of Astonia",
+   "exp": 625000,
+   "repeatable": false,
+   "reward": {
+    "type": "skill point",
+    "name": "1 skill point"
+   },
+   "rebirth": false,
+   "request": null,
+   "id": 133
+  },
+  {
+   "giver": "Lab XIX",
+   "location": "Divinity Gorge",
+   "kind": "labyrinth",
+   "rank": 21,
+   "rankName": "Baron of Astonia",
+   "exp": 625000,
+   "repeatable": false,
+   "reward": null,
+   "rebirth": true,
+   "request": null,
+   "id": 134
+  },
+  {
+   "giver": "Damor",
+   "location": "Damor's Magic Shop",
+   "kind": "quest",
+   "rank": 21,
+   "rankName": "Baron of Astonia",
+   "exp": 190000,
+   "repeatable": false,
+   "reward": {
+    "type": "item",
+    "name": "Ring"
+   },
+   "request": "{name}. It's about time. Bring me a candle from the deepest part of the Black Stronghold, and I would reward you with this ring.",
+   "id": 135
+  },
+  {
+   "giver": "Lab XX",
+   "location": "Final Gorge",
+   "kind": "labyrinth",
+   "rank": 22,
+   "rankName": "Earl of Astonia",
+   "exp": 0,
+   "repeatable": false,
+   "reward": {
+    "type": "skill point",
+    "name": "1 skill point"
+   },
+   "rebirth": false,
+   "request": null,
+   "id": 136
+  },
+  {
+   "giver": "Pandium",
+   "location": "The Archon's Trial",
+   "kind": "trial",
+   "rank": 23,
+   "rankName": "Marquess of Astonia",
+   "exp": 0,
+   "repeatable": false,
+   "reward": null,
+   "goal": "Reach depth 1",
+   "request": null,
+   "id": 137
+  },
+  {
+   "giver": "Pandium",
+   "location": "The Archon's Trial",
+   "kind": "trial",
+   "rank": 23,
+   "rankName": "Marquess of Astonia",
+   "exp": 0,
+   "repeatable": false,
+   "reward": null,
+   "goal": "Reach depth 10",
+   "request": null,
+   "id": 138
+  },
+  {
+   "giver": "Pandium",
+   "location": "The Archon's Trial",
+   "kind": "trial",
+   "rank": 23,
+   "rankName": "Marquess of Astonia",
+   "exp": 0,
+   "repeatable": false,
+   "reward": null,
+   "goal": "Reach depth 20",
+   "request": null,
+   "id": 139
+  },
+  {
+   "giver": "Pandium",
+   "location": "The Archon's Trial",
+   "kind": "trial",
+   "rank": 24,
+   "rankName": "Warlord of Astonia",
+   "exp": 0,
+   "repeatable": false,
+   "reward": null,
+   "goal": "Reach depth 30",
+   "request": null,
+   "id": 140
+  },
+  {
+   "giver": "Pandium",
+   "location": "The Archon's Trial",
+   "kind": "trial",
+   "rank": 24,
+   "rankName": "Warlord of Astonia",
+   "exp": 0,
+   "repeatable": false,
+   "reward": null,
+   "goal": "Reach depth 40",
+   "request": null,
+   "id": 141
+  },
+  {
+   "giver": "Pandium",
+   "location": "The Archon's Trial",
+   "kind": "trial",
+   "rank": 24,
+   "rankName": "Warlord of Astonia",
+   "exp": 0,
+   "repeatable": false,
+   "reward": null,
+   "goal": "Reach depth 50",
+   "request": null,
+   "id": 142
+  }
+ ]
+}

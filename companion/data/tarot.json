@@ -1,0 +1,247 @@
+{
+ "source": "look_driver.c; gendefs.h DESC_*",
+ "data": [
+  {
+   "name": "The Fool",
+   "upright": {
+    "itemId": 1513,
+    "effect": "Grants applied soulstone and enchantment while equipped. Soulstones applied to this card behave strangely."
+   },
+   "reversed": {
+    "itemId": 2231,
+    "effect": "When equipped, your attributes become the average of all attributes, plus 5%."
+   }
+  },
+  {
+   "name": "The Magician",
+   "upright": {
+    "itemId": 1514,
+    "effect": "When equipped, secondary effects of Intuition and Strength are equal to the higher of the two."
+   },
+   "reversed": {
+    "itemId": 2232,
+    "effect": "When equipped, your Economize skill no longer reduces the Mana cost of skills, and instead increases your Cooldown rate."
+   }
+  },
+  {
+   "name": "The High Priestess",
+   "upright": {
+    "itemId": 1515,
+    "effect": "When equipped, 30% of damage taken is dealt to Mana before Hitpoints."
+   },
+   "reversed": {
+    "itemId": 2233,
+    "effect": "When equipped, your Magic Shield and Magic Shell are now passive and regenerate quickly, but are more fragile. You cannot gain Magic Shield or Magic Shell from other sources."
+   }
+  },
+  {
+   "name": "The Empress",
+   "upright": {
+    "itemId": 1516,
+    "effect": "When equipped, your Magic Shield spell is replaced with Magic Shell. Magic Shell grants a temporary Resistance and Immunity bonus."
+   },
+   "reversed": {
+    "itemId": 2234,
+    "effect": "When equipped, your Lethargy skill reserves life instead of mana."
+   }
+  },
+  {
+   "name": "The Emperor",
+   "upright": {
+    "itemId": 1517,
+    "effect": "When equipped, your Slow spell is replaced with Stymie. Stymie reduces enemy Cooldown Rate."
+   },
+   "reversed": {
+    "itemId": 2235,
+    "effect": "When equipped, your Warcry skill is replaced with Rally. Rally grants nearby allies a buff which improves all attributes."
+   }
+  },
+  {
+   "name": "The Hierophant",
+   "upright": {
+    "itemId": 1518,
+    "effect": "When equipped, Immunize and Inoculate from your Dispel spell lasts four times as long, but your Dispel spell can only remove a single buff or debuff at a time."
+   },
+   "reversed": {
+    "itemId": 2236,
+    "effect": "When equipped, your Ghost Companion has 20% more Weapon Value and Armor Value, but has a 20% chance to miss when it should have hit."
+   }
+  },
+  {
+   "name": "The Lovers",
+   "upright": {
+    "itemId": 1519,
+    "effect": "When equipped, your Weapon Value and Armor Value become the average of your Weapon Value and Armor Value."
+   },
+   "reversed": {
+    "itemId": 2237,
+    "effect": "When equipped, your Hit Score and Parry Score become the average of your Hit Score and Parry Score."
+   }
+  },
+  {
+   "name": "The Chariot",
+   "upright": {
+    "itemId": 1520,
+    "effect": "When equipped, your Blind skill is replaced with Douse. Douse reduces your target's stealth and spellpower bonus."
+   },
+   "reversed": {
+    "itemId": 2238,
+    "effect": "When equipped, your debuffs ignore 30% of target resistance and immunity, but are 20% weaker once applied."
+   }
+  },
+  {
+   "name": "Strength",
+   "upright": {
+    "itemId": 1521,
+    "effect": "When equipped, reduces your attack speed, cast speed, and cooldown recovery speed by 10%, but grants 25% more damage with hits."
+   },
+   "reversed": {
+    "itemId": 2239,
+    "effect": "When equipped, you have 20% more Weapon Value, but 10% less hit score."
+   }
+  },
+  {
+   "name": "The Hermit",
+   "upright": {
+    "itemId": 1522,
+    "effect": "When equipped, you have 20% more Armor Value, but 20% less Resistance and Immunity."
+   },
+   "reversed": {
+    "itemId": 2240,
+    "effect": "When equipped, your Pact skill reserves and functions based off of reserved mana instead of hitpoints, but provides less of a benefit while active."
+   }
+  },
+  {
+   "name": "Wheel of Fortune",
+   "upright": {
+    "itemId": 1523,
+    "effect": "When equipped, your critical hit chance is reduced by 25%, but you have 25% more critical hit multiplier."
+   },
+   "reversed": {
+    "itemId": 2241,
+    "effect": "When equipped, you take 25% less damage from melee attacks, but have a 25% chance to be hit when you would have parried."
+   }
+  },
+  {
+   "name": "Justice",
+   "upright": {
+    "itemId": 1524,
+    "effect": "When equipped, your Cleave skill no longer inflicts Bleeding and instead inflicts Aggravate, causing the target to take additional damage for 20 seconds."
+   },
+   "reversed": {
+    "itemId": 2242,
+    "effect": "When equipped, your Leap skill no longer repeats. Leap now always deals a critical hit and stuns everything it hits."
+   }
+  },
+  {
+   "name": "The Hanged Man",
+   "upright": {
+    "itemId": 1525,
+    "effect": "When equipped, 33% of your Resistance is instead used to reduce the strength of incoming enemy spells."
+   },
+   "reversed": {
+    "itemId": 2243,
+    "effect": "When equipped, you have 25% more Top Damage, but 10% less Weapon Value."
+   }
+  },
+  {
+   "name": "Death",
+   "upright": {
+    "itemId": 1526,
+    "effect": "When equipped, your Weaken skill is replaced with Crush. Crush reduces a target's Armor Value, but no longer reduces enemy Weapon Value."
+   },
+   "reversed": {
+    "itemId": 2244,
+    "effect": "When equipped, your Zephyr skill no longer triggers on hit, and instead triggers when an enemy attacks you."
+   }
+  },
+  {
+   "name": "Temperance",
+   "upright": {
+    "itemId": 1527,
+    "effect": "When equipped, your Taunts last three times as long, but enemy damage reduction from taunt is halved."
+   },
+   "reversed": {
+    "itemId": 2245,
+    "effect": "When equipped, 10% more Weapon Value per stack of Healing Sickness on you. The maximum healing sickness you can receive is increased by 1 stack."
+   }
+  },
+  {
+   "name": "The Devil",
+   "upright": {
+    "itemId": 1528,
+    "effect": "When equipped, 33% of all skill and spell costs are instead taken from your Hitpoints."
+   },
+   "reversed": {
+    "itemId": 2246,
+    "effect": "When equipped, your Shadow Copy deals 25% more damage and takes 25% less damage, but while your Shadow Copy is active you deal 10% less damage and take 10% more damage."
+   }
+  },
+  {
+   "name": "The Tower",
+   "upright": {
+    "itemId": 1529,
+    "effect": "When equipped, your Curse spell is replaced with Focus. Focus grants additional Cooldown Rate."
+   },
+   "reversed": {
+    "itemId": 2247,
+    "effect": "When equipped, your Poison spell is replaced with Venom. Venom deals half as much damage, but it reduces enemy Immunity and can stack up to three times."
+   }
+  },
+  {
+   "name": "The Star",
+   "upright": {
+    "itemId": 1530,
+    "effect": "When equipped, your Heal spell is replaced with Regen. Regen grants a buff which regenerates the target's Hitpoints over 20 seconds."
+   },
+   "reversed": {
+    "itemId": 2248,
+    "effect": "When equipped, your Spellpower Bonus affects active skills instead of active spells."
+   }
+  },
+  {
+   "name": "The Moon",
+   "upright": {
+    "itemId": 1531,
+    "effect": "When equipped, life regeneration is instead applied as mana regeneration while able to recover mana."
+   },
+   "reversed": {
+    "itemId": 2249,
+    "effect": "When equipped, your Tactics skill has 1% increased effect per 50 uncapped mana, but you lose 0.2% of current mana per second per 50 uncapped mana."
+   }
+  },
+  {
+   "name": "The Sun",
+   "upright": {
+    "itemId": 1532,
+    "effect": "When equipped, endurance regeneration is instead applied as life regeneration while able to recover life."
+   },
+   "reversed": {
+    "itemId": 2250,
+    "effect": "When equipped, the effectiveness of your Regenerate, Rest, and Meditate skills behave as if stationary while fighting, but as if fighting while stationary."
+   }
+  },
+  {
+   "name": "Judgement",
+   "upright": {
+    "itemId": 1533,
+    "effect": "When equipped, your Blast spell deals 10% less damage but inflicts Scorch, causing the target to take additional damage for 20 seconds."
+   },
+   "reversed": {
+    "itemId": 2251,
+    "effect": "When equipped, your Pulse spell no longer deals damage to enemies and instead heals allies with each pulse. It inflicts Charge instead of Shock to allies, granting them additional damage and damage reduction."
+   }
+  },
+  {
+   "name": "The World",
+   "upright": {
+    "itemId": 1534,
+    "effect": "When equipped, mana regeneration is instead applied as endurance regeneration while able to recover endurance."
+   },
+   "reversed": {
+    "itemId": 2252,
+    "effect": "When equipped, all two-handed weapons can be used one-handed, but you have 50% less effect of recovery from all sources."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1132 @@
+{
+ "source": "look_driver.c; gendefs.h DESC_*; numbers.h IT_*",
+ "data": [
+  {
+   "itemId": 488,
+   "constant": "IT_WP_MAGEMASH",
+   "effect": "When equipped, this weapon can be used to cast Dispel. Dispel cast in this way does not affect you or your allies, and instead removes enemy buffs.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 704,
+   "constant": "IT_AMBERANKH",
+   "effect": "When equipped, grants additional passive regeneration bonuses. Grants improved life regeneration.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 705,
+   "constant": "IT_TURQUANKH",
+   "effect": "When equipped, grants additional passive regeneration bonuses. Grants improved endurance regeneration.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 706,
+   "constant": "IT_GARNEANKH",
+   "effect": "When equipped, grants additional passive regeneration bonuses. Grants improved mana regeneration.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 707,
+   "constant": "IT_GL_SERPENT",
+   "effect": "When equipped, your hits inflict a self-scaling Poison, dealing damage over time.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 708,
+   "constant": "IT_GL_CHILLED",
+   "effect": "When equipped, your hits inflict a self-scaling Slow, reducing enemy action speed.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 709,
+   "constant": "IT_GL_SHADOW",
+   "effect": "When equipped, your hits inflict a self-scaling Blind, reducing enemy perception, hit and parry.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 711,
+   "constant": "IT_BT_NATURES",
+   "effect": "When equipped, grants 33% more regeneration rates while idle.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 768,
+   "constant": "IT_ANKHAMULET",
+   "effect": "When equipped, grants additional passive regeneration bonuses.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 981,
+   "constant": "IT_TW_CROWN",
+   "effect": "When equipped, 25% of skill costs are nullified, 25% of mana costs from spells are taken from endurance, and 25% of endurance costs from skills are taken from mana. You no longer lose focus.",
+   "serverNote": "Crown of the First King",
+   "limitOne": false
+  },
+  {
+   "itemId": 982,
+   "constant": "IT_TW_CLOAK",
+   "effect": "When equipped, 20% of damage taken from hits is dealt to Endurance before Hitpoints, and 20% of damage taken from damage over time is dealt to Mana before Hitpoints.",
+   "serverNote": "Cloak of Shadows",
+   "limitOne": false
+  },
+  {
+   "itemId": 983,
+   "constant": "IT_TW_DREAD",
+   "effect": "When equipped, your ghost companion is replaced with a spellcaster companion.",
+   "serverNote": "The Dreadplate",
+   "limitOne": false
+  },
+  {
+   "itemId": 984,
+   "constant": "IT_TW_MARCH",
+   "effect": "When equipped, Stun is turned into a speed reduction of 1.50, and all other speed reductions are reduced by half.",
+   "serverNote": "Commander's March",
+   "limitOne": false
+  },
+  {
+   "itemId": 985,
+   "constant": "IT_TW_BBELT",
+   "effect": "When equipped, being unarmed now grants 50% of your Hand to Hand skill as WV and 3% crit chance per empty hand. Grants half of shield parry bonus if your off-hand is empty.",
+   "serverNote": "The Black Belt",
+   "limitOne": false
+  },
+  {
+   "itemId": 1116,
+   "constant": "IT_GL_CURSED",
+   "effect": "When equipped, your hits inflict a self-scaling Curse, reducing enemy attributes.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1117,
+   "constant": "IT_GL_TITANS",
+   "effect": "When equipped, your hits inflict a self-scaling Weaken, reducing enemy weapon value.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1197,
+   "constant": "IT_TW_OUTSIDE",
+   "effect": "When equipped, enemies no longer gain a bonus to hitting you while you are stunned or not fighting back.",
+   "serverNote": "Outsider's Eye",
+   "limitOne": false
+  },
+  {
+   "itemId": 1202,
+   "constant": "IT_TW_HEAVENS",
+   "effect": "Uses your highest weapon skill for hit and parry scores. When equipped, your highest attribute score is increased by 20%.",
+   "serverNote": "Fists of the Heavens",
+   "limitOne": false
+  },
+  {
+   "itemId": 1243,
+   "constant": "IT_MATHCAP1",
+   "effect": "When equipped, you gain 5% more total Spell Modifier.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1648,
+   "constant": "IT_BOOK_ALCH",
+   "effect": "When equipped, healing items are twice as effective.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1649,
+   "constant": "IT_BOOK_HOLY",
+   "effect": "When equipped, maximum healing sickness you can inflict is reduced by 2 stacks.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1651,
+   "constant": "IT_BOOK_ADVA",
+   "effect": "When equipped, debuffs you cast are more likely to pass resistance checks.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1652,
+   "constant": "IT_BOOK_TRAV",
+   "effect": "When equipped, secondary effects of Braveness and Agility are equal to the higher of the two.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1655,
+   "constant": "IT_BOOK_DAMO",
+   "effect": "When equipped, increases cooldown recovery speed by 11%.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1656,
+   "constant": "IT_BOOK_SHIV",
+   "effect": "When equipped, casting Curse will immediately cast Slow as well. These are less likely to pass resistance checks.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1657,
+   "constant": "IT_BOOK_PROD",
+   "effect": "When equipped, improves the mana effectiveness of the Economize skill.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1658,
+   "constant": "IT_BOOK_VENO",
+   "effect": "When equipped, Poisons and Venoms you inflict deal damage 25% faster.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1659,
+   "constant": "IT_BOOK_NECR",
+   "effect": "When equipped, newly casted Ghost Companions and Shadow Copies become undead monsters.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 1661,
+   "constant": "IT_GL_BURNING",
+   "effect": "When equipped, your hits inflict a self-scaling Scorch, causing enemies to take more damage.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2043,
+   "constant": "IT_GL_BLVIPER",
+   "effect": "When equipped, your hits inflict a self-scaling Frostburn, reserving enemy health, endurance and mana.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2055,
+   "constant": "IT_BOOK_BISH",
+   "effect": "When equipped, casting Bless will immediately cast Protect and Enhance as well.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2056,
+   "constant": "IT_BOOK_GREA",
+   "effect": "When equipped, damage dealt to the duration of your Magic Shield and Magic Shell is halved.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2105,
+   "constant": "IT_AM_BLOODS",
+   "effect": "When equipped, penalizes meditate, but greatly improves the effect of regenerate.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2106,
+   "constant": "IT_AM_VERDANT",
+   "effect": "When equipped, penalizes regenerate, but greatly improves the effect of rest.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2107,
+   "constant": "IT_AM_SEABREZ",
+   "effect": "When equipped, penalizes rest, but greatly improves the effect of meditate.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2295,
+   "constant": "IT_AM_TRUESUN",
+   "effect": "When equipped, you are immune to areas that would disable your magic.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2296,
+   "constant": "IT_AM_FALMOON",
+   "effect": "When equipped, you cannot cast or receive spells of any kind.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2297,
+   "constant": "IT_AM_ECLIPSE",
+   "effect": "When equipped, your immunity has 25% more effectiveness.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2301,
+   "constant": "IT_WP_ANCIAEGIS",
+   "effect": "When equipped, enemies no longer gain a bonus to hitting you while you are stunned or not fighting back.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2306,
+   "constant": "IT_WP_MURAMASA",
+   "effect": "When equipped, your active melee skills gain an additional 20% Agility bonus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2388,
+   "constant": "IT_TRUEANKH",
+   "effect": "When equipped, grants very strong passive regeneration bonuses.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2394,
+   "constant": "IT_TW_DOUSER",
+   "effect": "When equipped, your hits inflict a self-scaling Fatigue, causing enemies to deal less damage.",
+   "serverNote": "Douser Gauntlets",
+   "limitOne": false
+  },
+  {
+   "itemId": 2395,
+   "constant": "IT_BL_SOLAR",
+   "effect": "Grants passive bonuses during the day (6:00 to 18:00), and active bonuses during the night (18:00 to 6:00).",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2396,
+   "constant": "IT_BL_LUNAR",
+   "effect": "Grants passive bonuses during the day (6:00 to 18:00), and active bonuses during the night (18:00 to 6:00).",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2397,
+   "constant": "IT_BL_ECLIPSE",
+   "effect": "Grants passive bonuses during the day (6:00 to 18:00), and active bonuses during the night (18:00 to 6:00).",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2400,
+   "constant": "IT_TW_SINBIND",
+   "effect": "You may only equip one Sinbinder at a time.",
+   "serverNote": "Sinbinder ring",
+   "limitOne": false
+  },
+  {
+   "itemId": 2401,
+   "constant": "IT_TW_ACEDIA",
+   "effect": "When equipped, this weapon grants full damage and shield parry while in the offhand.",
+   "serverNote": "Sin Dagger",
+   "limitOne": false
+  },
+  {
+   "itemId": 2402,
+   "constant": "IT_TW_IRA",
+   "effect": "When equipped, 30% of mana is reserved. Your Blast spell can inflict critical hits.",
+   "serverNote": "Sin Staff",
+   "limitOne": false
+  },
+  {
+   "itemId": 2403,
+   "constant": "IT_TW_INVIDIA",
+   "effect": "When equipped, summons a powerful construct when an enemy is killed by you or your minions. Summoning additional constructs will cause old ones to rapidly decay.",
+   "serverNote": "Sin Spear",
+   "limitOne": false
+  },
+  {
+   "itemId": 2404,
+   "constant": "IT_TW_GULA",
+   "effect": "When equipped, 30% of hitpoints is reserved. You leech 20% of damage dealt with hits as hitpoints.",
+   "serverNote": "Sin Sword",
+   "limitOne": false
+  },
+  {
+   "itemId": 2405,
+   "constant": "IT_TW_LUXURIA",
+   "effect": "When equipped, your hits inflict a self-scaling Aggravate, causing enemies to take more damage.",
+   "serverNote": "Sin Axe",
+   "limitOne": false
+  },
+  {
+   "itemId": 2406,
+   "constant": "IT_TW_AVARITIA",
+   "effect": "When equipped, 30% of endurance is reserved. Your highest attribute is granted as increased Crit Chance, and your lowest attribute is added to your Crit Multiplier.",
+   "serverNote": "Sin Twohander",
+   "limitOne": false
+  },
+  {
+   "itemId": 2407,
+   "constant": "IT_TW_SUPERBIA",
+   "effect": "When equipped, 90% of your total Spell Aptitude is converted into Top Damage.",
+   "serverNote": "Sin Greataxe",
+   "limitOne": false
+  },
+  {
+   "itemId": 2481,
+   "constant": "IT_BONEARMOR",
+   "effect": "When equipped, 30% of damage taken from hits is staggered over 5 seconds.",
+   "serverNote": "Bone Armor",
+   "limitOne": false
+  },
+  {
+   "itemId": 2482,
+   "constant": "IT_MISERRING",
+   "effect": "When equipped and activated, grants 50% more gold from enemies you kill.",
+   "serverNote": "Miser Ring",
+   "limitOne": false
+  },
+  {
+   "itemId": 2483,
+   "constant": "IT_FORTERING",
+   "effect": "When equipped and activated, grants 25% more EXP from enemies you kill.",
+   "serverNote": "Forte Ring",
+   "limitOne": false
+  },
+  {
+   "itemId": 2484,
+   "constant": "IT_GAMBLERFAL",
+   "effect": "When equipped, critical hits award the active stats on this amulet for 5 seconds.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2486,
+   "constant": "IT_WHITEBELT",
+   "effect": "When equipped, being unarmed now grants 33% of your Hand to Hand skill as WV and 2% crit chance per empty hand.",
+   "serverNote": "The White Belt",
+   "limitOne": false
+  },
+  {
+   "itemId": 2512,
+   "constant": "IT_WP_LIFESPRIG",
+   "effect": "When equipped, mana spent is restored as life for 5 seconds. This effect is overwritten by stronger sources.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2514,
+   "constant": "IT_WP_BLOODLET",
+   "effect": "When equipped, your hits inflict a self-scaling Bleed, dealing damage over time.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2515,
+   "constant": "IT_WP_GEMCUTTER",
+   "effect": "When equipped, stats granted by your ring slots are improved by 25%.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2519,
+   "constant": "IT_WP_STARLIGHT",
+   "effect": "When equipped, this weapon can be used to cast 'Starlight', consuming 1/3 of uncapped mana. Starlight grants 1 additional spellpower bonus per 50 mana spent.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2520,
+   "constant": "IT_WP_KELPTRID",
+   "effect": "When equipped, grants +30 to action speed while underwater.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2526,
+   "constant": "IT_WP_PHALANX",
+   "effect": "When equipped, this shield can be used to cast 'Phalanx', consuming 1/3 of uncapped endurance. Phalanx grants 2% damage reduction per 5 endurance spent.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2532,
+   "constant": "IT_WP_EXCALIBUR",
+   "effect": "When equipped, 20% of uncapped attack speed is granted as additional weapon value.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2539,
+   "constant": "IT_WP_CRIMRIP",
+   "effect": "When equipped, your hits inflict a self-scaling Bleed, dealing damage over time.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2543,
+   "constant": "IT_WP_CRESSUN",
+   "effect": "When equipped, endurance spent is restored as life for 5 seconds. This effect is overwritten by stronger sources.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2545,
+   "constant": "IT_WP_GILDSHINE",
+   "effect": "When equipped, grants additional critical hit multiplier based off total Economize score.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2547,
+   "constant": "IT_WP_PHANTASM",
+   "effect": "When equipped, critical hits you inflict also cast Blast on the afflicted target, with power equal to your Blast spell.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2551,
+   "constant": "IT_WP_BRONCHIT",
+   "effect": "When equipped, all of your skill and spell costs are instead taken from a random nearby enemy when cast.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2552,
+   "constant": "IT_WP_VOLCANF",
+   "effect": "When equipped, your hits grant you a self-scaling Fury, granting you additional Top Damage and Thorns.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2760,
+   "constant": "IT_WP_CROSSBLAD",
+   "effect": "When equipped, Surround Hit has a base radius of 4.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2789,
+   "constant": "IT_WP_PUTRIDIRE",
+   "effect": "When equipped, this weapon can be used to cast Poison, with power equal to 1/3 of your uncapped mana.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2790,
+   "constant": "IT_WP_BLOODYSCY",
+   "effect": "When equipped, this weapon can be used to cast Reap, with power equal to 1/2 of your uncapped hitpoints. Reap consumes debuffs on enemies hit to deal additional damage per consumed debuff.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2791,
+   "constant": "IT_WP_RISINGPHO",
+   "effect": "When equipped, this shield can be used to freely cast Immolate, with power equal to 1/3 of your uncapped hitpoints and a base radius of 2. Sources of Leech do not provide healing for Immolate, and instead provide increased damage.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2792,
+   "constant": "IT_WP_MJOLNIR",
+   "effect": "When equipped, this weapon can be used to cast Blast, with power equal to your total Strength. Blasts cast this way will inflict a stack of Shock and grant you a stack of Charge.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2793,
+   "constant": "IT_BOOK_DEVI",
+   "effect": "When equipped, this book can be used to summon a powerful skeleton. Skeletons created this way inherit abilities from the last enemy killed by you or your minions, but they gradually decay over time.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2794,
+   "constant": "IT_BOOK_BURN",
+   "effect": "When equipped, this book can be used to freely cast Immolate, with power equal to 30% of your uncapped hitpoints and a base radius of 2. Sources of Leech do not provide healing for Immolate, and instead provide increased damage.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2795,
+   "constant": "IT_BOOK_VERD",
+   "effect": "When equipped, your Dispel spell loses power less quickly and has no removal limit, but no longer immunizes or inoculates.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2890,
+   "constant": "IT_AM_ANTIQUE",
+   "effect": "Stats on this amulet are applied twice if this amulet has been Soulstoned.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 2921,
+   "constant": "IT_OBSCROWN",
+   "effect": "When equipped, increases all attribute and skill limits by 5.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3201,
+   "constant": "IT_WP_SUNSSKUA",
+   "effect": "When equipped, all increases to attribute limits and skill limits are doubled.",
+   "serverNote": "Skua",
+   "limitOne": false
+  },
+  {
+   "itemId": 3202,
+   "constant": "IT_WP_PURPPLED",
+   "effect": "When equipped, all increases to attribute limits and skill limits are halved. Increases to attribute limits and skill limits also affect their modifiers.",
+   "serverNote": "Purple",
+   "limitOne": false
+  },
+  {
+   "itemId": 3203,
+   "constant": "IT_WP_IDOLISHT",
+   "effect": "When equipped, grants 1% additional Critial Hit Multiplier for every 20 uncapped Maximum Mana.",
+   "serverNote": "Ishtar",
+   "limitOne": false
+  },
+  {
+   "itemId": 3204,
+   "constant": "IT_WP_SLIVANKH",
+   "effect": "When equipped in your main-hand, you get 25% less skill cooldown, but 25% less buff and debuff duration. In your off-hand, you get 50% more buff and debuff duration, but 50% more skill cooldown.",
+   "serverNote": "Ankh",
+   "limitOne": false
+  },
+  {
+   "itemId": 3205,
+   "constant": "IT_WP_GESTGORN",
+   "effect": "When equipped, grants 1 additional Spellpower Bonus for every 100 uncapped Maximum Hitpoints.",
+   "serverNote": "Gorn",
+   "limitOne": false
+  },
+  {
+   "itemId": 3206,
+   "constant": "IT_WP_CUDGKWAI",
+   "effect": "When equipped, your Hit and Parry scores are the higher of the two.",
+   "serverNote": "Kwai",
+   "limitOne": false
+  },
+  {
+   "itemId": 3337,
+   "constant": "IT_BOOK_MALT",
+   "effect": "When equipped, you no longer lose focus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3338,
+   "constant": "IT_BOOK_GRAN",
+   "effect": "When equipped, your highest attribute score is increased by 10%.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3355,
+   "constant": "IT_SIGN_SKUA",
+   "effect": "When equipped, all negative values on gear become positive.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3372,
+   "constant": "IT_WP_QUICKSILV",
+   "effect": "When equipped, grants 1 additional Hit and Parry score for every 20 uncapped Movement Speed.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3425,
+   "constant": "IT_SIGN_SHOU",
+   "effect": "When equipped, your Warcry shocks enemies, and your Rally charges allies.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3426,
+   "constant": "IT_SIGN_SLAY",
+   "effect": "When equipped, your Leap repeats an additional time. If Leap no longer repeats, it instead gains +1 AoE per two repeats it would have made.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3427,
+   "constant": "IT_SIGN_STOR",
+   "effect": "When equipped, your Blind and Douse also applies a stack of Zephyr every 3 seconds.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3428,
+   "constant": "IT_SIGN_SICK",
+   "effect": "When equipped, your Poisons last twice as long and reduce enemy cooldown rate by 10%.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3429,
+   "constant": "IT_SIGN_SHAD",
+   "effect": "When equipped, your Shadow Copy automatically teleports to its attack targets.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3430,
+   "constant": "IT_SIGN_SPAR",
+   "effect": "When equipped, your Blast hits an additional nearby target when its cooldown expires.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3431,
+   "constant": "IT_SIGN_SYMM",
+   "effect": "When equipped, this ring will copy the effects of your other ring slot.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3432,
+   "constant": "IT_SIGN_SONG",
+   "effect": "When equipped, your Aria additionally grants yourself and nearby allies 10% of your Weapon and Armor Values.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3433,
+   "constant": "IT_SIGN_SCRE",
+   "effect": "When equipped, casting Curse will also inflict Aggravate.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3447,
+   "constant": "IT_WB_STONEDAGG",
+   "effect": "When equipped, this weapon can be used to cast 'Sacrifice', converting 25% of your current Hitpoints into Mana.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3448,
+   "constant": "IT_WB_ARGHAKNIFE",
+   "effect": "When equipped, grants 1% increased power of your Slow spell for every 10 total Stealth.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3449,
+   "constant": "IT_WB_LIFESPRIG",
+   "effect": "When equipped, mana spent is restored as life for 5 seconds. This effect is overwritten by stronger sources.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3450,
+   "constant": "IT_WB_SPIDERFANG",
+   "effect": "When equipped, this weapon can be used to cast Venom, with power equal to your Poison spell.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3452,
+   "constant": "IT_WB_MAGEMASH",
+   "effect": "When equipped, this weapon can be used to cast Dispel. Dispel cast in this way does not affect you or your allies, and instead removes enemy buffs.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3453,
+   "constant": "IT_WB_BLOODLET",
+   "effect": "When equipped, your hits inflict a self-scaling Bleed, dealing damage over time. You deal 10% more damage with hits against bleeding enemies.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3455,
+   "constant": "IT_WB_JANESOBLIT",
+   "effect": "When equipped, this weapon can be used to cast 'Obliterate', consuming 1/3 of your uncapped mana for power. Obliterate has a base radius of 4, centered at your target's location.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3456,
+   "constant": "IT_WB_VIOLETGAZE",
+   "effect": "When equipped, grants 4% increased total Willpower and Intuition.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3457,
+   "constant": "IT_WB_RATTANBO",
+   "effect": "When equipped, this weapon can be used to cast a buff version of Zephyr, with power equal to your Staff skill modifier.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3459,
+   "constant": "IT_WB_SHIVASCEPT",
+   "effect": "When equipped, your active spell skills gain an additional 10% Intuition bonus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3460,
+   "constant": "IT_WB_KUROKO",
+   "effect": "When equipped, 15% of damage taken is dealt to your Mana before Hitpoints.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3461,
+   "constant": "IT_WB_PUTRIDIRE",
+   "effect": "When equipped, this weapon can be used to cast Poison, with power equal to 1/3 of your uncapped mana.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3462,
+   "constant": "IT_WB_GOLDGLAIVE",
+   "effect": "When equipped, your Ghost Companion will use Warcry instead of Taunt, based on its Taunt skill modifier.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3463,
+   "constant": "IT_WB_KELPTRID",
+   "effect": "When equipped, grants +30 to action speed while underwater.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3467,
+   "constant": "IT_WB_COBALTLANC",
+   "effect": "When equipped, your passive skills gain an additional 20% Braveness bonus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3474,
+   "constant": "IT_WB_ARCHTOWER",
+   "effect": "When equipped, enemies beside and behind you no longer gain a bonus to hitting you.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3475,
+   "constant": "IT_WB_PHALANX",
+   "effect": "When equipped, this shield can be used to cast 'Phalanx', consuming 1/3 of uncapped endurance. Phalanx grants 2% damage reduction per 5 endurance spent.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3476,
+   "constant": "IT_WB_RISINGPHO",
+   "effect": "When equipped, this shield can be used to freely cast Immolate, with power equal to 1/3 of your uncapped hitpoints and a base radius of 2. Sources of Leech do not provide healing for Immolate, and instead provide increased damage.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3477,
+   "constant": "IT_WB_BARBSWORD",
+   "effect": "When equipped, your active melee skills gain an additional 10% Strength bonus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3479,
+   "constant": "IT_WB_QARMZI",
+   "effect": "When equipped, critical hits you inflict also cast Blast on the afflicted target, with power equal to your Blast spell.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3482,
+   "constant": "IT_WB_WHITEODA",
+   "effect": "When equipped, grants additional armor value equal to your total Spellpower Bonus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3487,
+   "constant": "IT_WB_FELLNIGHT",
+   "effect": "When equipped, your active melee skills gain an additional 10% Strength bonus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3489,
+   "constant": "IT_WB_BLACKTAC",
+   "effect": "When equipped, grants additional weapon value  equal to your total Spellpower Bonus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3490,
+   "constant": "IT_WB_RUSTSPIKES",
+   "effect": "When equipped, your hits inflict a self-scaling Poison, dealing damage over time.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3491,
+   "constant": "IT_WB_ANCIENTORN",
+   "effect": "When equipped, your minions gain 50% more effect of recovery from all sources.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3493,
+   "constant": "IT_WB_NEICLAW",
+   "effect": "When equipped, grants 1 additional Spellpower Bonus for every 100 uncapped Maximum Mana.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3494,
+   "constant": "IT_WB_LIONSPAWS",
+   "effect": "When equipped, your passive skills gain an additional 20% Braveness bonus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3497,
+   "constant": "IT_WB_CRIMRIP",
+   "effect": "When equipped, your hits inflict a self-scaling Bleed, dealing damage over time. Bleeds you inflict deal 1% more damage per 25 uncapped maximum Hitpoints.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3499,
+   "constant": "IT_WB_THEBUTCHER",
+   "effect": "When equipped, your Cleave hits an additional time when its cooldown expires.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3501,
+   "constant": "IT_WB_GULLOXI",
+   "effect": "When equipped, grants 30% less Top Damage taken from enemies attacking you.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3503,
+   "constant": "IT_WB_AJAXBLUE",
+   "effect": "When equipped, additions and increases to your Braveness also affect your Strength.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3504,
+   "constant": "IT_WB_PEARLAXE",
+   "effect": "When equipped, recovery from all sources is increased by half of your total Spell Aptitude.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3505,
+   "constant": "IT_WB_CRESSUN",
+   "effect": "When equipped, endurance spent is restored as life for 5 seconds. This effect is overwritten by stronger sources.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3506,
+   "constant": "IT_WB_DECOSWORD",
+   "effect": "When equipped, grants 30% increased effect of passive aura abilities.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3508,
+   "constant": "IT_WB_LAVA2HND",
+   "effect": "When equipped, your hits inflict a self-scaling Weaken, reducing enemy weapon value.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3509,
+   "constant": "IT_WB_GILDSHINE",
+   "effect": "When equipped, grants additional critical hit multiplier based off total Economize score.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3510,
+   "constant": "IT_WB_BURN2HND",
+   "effect": "When equipped, your hits inflict a self-scaling Scorch, causing enemies to take more damage.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3512,
+   "constant": "IT_WB_ICE2HND",
+   "effect": "When equipped, your hits inflict a self-scaling Slow, reducing enemy action speed.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3513,
+   "constant": "IT_WB_PHANTASM",
+   "effect": "When equipped, critical hits you inflict also cast Blast on the afflicted target, with power equal to your Blast spell.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3520,
+   "constant": "IT_WB_BRONCHIT",
+   "effect": "When equipped, all of your skill and spell costs are instead taken from a random nearby enemy when cast.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3521,
+   "constant": "IT_WB_VIKINGMALT",
+   "effect": "When equipped, this weapon can be used to cast 'Slam', dealing damage based on Strength around you and stunning enemies with a base radius of 2 around your target. Stun duration with Slam is determined by your crit multiplier.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3522,
+   "constant": "IT_IMBK_ALCH",
+   "effect": "When equipped, healing items are twice as effective.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3523,
+   "constant": "IT_IMBK_HOLY",
+   "effect": "When equipped, maximum healing sickness you can inflict is reduced by 2 stacks.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3525,
+   "constant": "IT_IMBK_TRAV",
+   "effect": "When equipped, secondary effects of Braveness and Agility are equal to the higher of the two.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3526,
+   "constant": "IT_IMBK_ADVA",
+   "effect": "When equipped, debuffs you cast are more likely to pass resistance checks.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3529,
+   "constant": "IT_IMBK_MALT",
+   "effect": "When equipped, you no longer lose focus.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3530,
+   "constant": "IT_IMBK_DAMO",
+   "effect": "When equipped, increases cooldown recovery speed by 11%.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3531,
+   "constant": "IT_IMBK_SHIV",
+   "effect": "When equipped, casting Curse will immediately cast Slow as well. These are less likely to pass resistance checks.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3532,
+   "constant": "IT_IMBK_BISH",
+   "effect": "When equipped, casting Bless will immediately cast Protect and Enhance as well.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3534,
+   "constant": "IT_IMBK_GREA",
+   "effect": "When equipped, damage dealt to the duration of your Magic Shield and Magic Shell is halved.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3535,
+   "constant": "IT_IMBK_PROD",
+   "effect": "When equipped, improves the mana effectiveness of the Economize skill.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3577,
+   "constant": "IT_WP_FLAGBEAR",
+   "effect": "When equipped, this weapon can be used to freely cast Rally, with power equal to half of your total Willpower.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3578,
+   "constant": "IT_WP_THEWALL",
+   "effect": "When equipped, your Shield skill becomes Shield Bash. Shield Bash inflicts Stun and deals damage based on your Armor Value.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3580,
+   "constant": "IT_WP_EVERGREEN",
+   "effect": "When equipped, grants 1 additional weapon value per 10 Agility, and 1 additional armor value per 10 Strength.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3581,
+   "constant": "IT_WP_GUNGNIR",
+   "effect": "When equipped, your Cleave damage is exclusively dealt as bleeding, and bleeding you inflict deals its damage twice as fast.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3582,
+   "constant": "IT_RINGWARMTH",
+   "effect": "When equipped and activated, grants additional health, endurance, and mana regeneration.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3583,
+   "constant": "IT_LIZCROWN",
+   "effect": "When equipped, your maximum hitpoints and maximum mana are swapped. Overcap bonuses occur after this swap.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3634,
+   "constant": "IT_WB_JADEHALLOW",
+   "effect": "When equipped, your Leap repeats an additional time. If Leap no longer repeats, it instead gains +1 AoE per two repeats it would have made.",
+   "serverNote": null,
+   "limitOne": false
+  },
+  {
+   "itemId": 3639,
+   "constant": "IT_SIGN_SAFE",
+   "effect": "When equipped, your Magic Shield can be cast on allies. Only one Magic Shield owned by you can be active at a time.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3640,
+   "constant": "IT_SIGN_SLAS",
+   "effect": "When equipped, your Cleave skill now hits all nearby enemies in an area around you.",
+   "serverNote": null,
+   "limitOne": true
+  },
+  {
+   "itemId": 3641,
+   "constant": "IT_SIGN_SKIR",
+   "effect": "When equipped, enemies Taunted by you have 10% less hit score.",
+   "serverNote": null,
+   "limitOne": true
+  }
+ ]
+}
