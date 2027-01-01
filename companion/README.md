@@ -1,6 +1,26 @@
 # The Last Gate companion
 
-A searchable reference and build planner for The Last Gate. This folder holds the game data; the app comes next.
+A searchable reference for The Last Gate: quests, map, skills, class trees, enchantments, corruptors, tarot, contracts, item effects and NPC answers. The build planner comes next.
+
+## Run the app
+
+It is a plain web app with no build step. Serve this folder and open it:
+
+```sh
+python3 -m http.server 8000 --directory companion
+```
+
+Then go to http://localhost:8000. Opening `index.html` straight from disk doesn't work, because browsers block its data files there.
+
+After the first visit it works offline. To install it as an app, use the install button in the address bar of Chrome, Chromium, Edge or Brave, on Windows or any Linux distribution. Installing needs `localhost` or an HTTPS address, such as GitHub Pages. In Firefox on Linux it runs as a normal page.
+
+| File | Holds |
+|---|---|
+| `model.js` | Links the data together (quests to places, skills to teachers) and searches it. No page code, so Node can test it |
+| `app.js`, `atlas.js` | The pages, and the map |
+| `sw.js` | The offline copy. A new file the app loads has to be added to its list |
+| `icons/`, `data/sprites.json` | Sprites packed from `Resources/Gfx Compiler/gfx` by `tools/build_icons.py` (needs Pillow) |
+| `fonts/` | Pixelify Sans and Alegreya Sans, under the SIL Open Font License |
 
 ## Data
 
@@ -31,5 +51,7 @@ Needs Python 3 and gcc.
 ```sh
 python3 companion/tools/build_data.py
 python3 companion/tools/build_data.py --wiki <export.xml>   # also refreshes the wiki index
+python3 companion/tools/build_icons.py                      # after enchants, trees, corruptors or tarot change
 python3 -m unittest discover -s companion/tools -p 'test_*.py'
+node --test companion/tools/model.test.mjs
 ```

@@ -1,0 +1,284 @@
+import { TABLES, buildModel, mixGems, questTitle, search, slug, talismanSprite } from './model.js';
+import { drawAtlas } from './atlas.js';
+
+const $ = id => document.getElementById(id);
+const main = $('main');
+const esc = value => String(value ?? '').replace(/[&<>"']/g, mark => `&#${mark.charCodeAt(0)};`);
+const number = value => value.toLocaleString('en');
+const speech = text => esc(text).replaceAll('{name}', 'adventurer').replaceAll('{number}', 'some');
+const SECTIONS = [
+  ['quests', 'Quests', 'Who wants what, and the reward'], ['map', 'Map', 'Named areas and waypoints'],
+  ['skills', 'Skills', 'What each does and who teaches it'], ['trees', 'Class trees', 'Every node of every tree'],
+  ['enchants', 'Enchants', 'Gem pairs and their effect'], ['corruptors', 'Corruptors', 'Effects you can corrupt with'],
+  ['tarot', 'Tarot', 'Upright and reversed cards'], ['contracts', 'Contracts', 'Objectives and modifiers'],
+  ['items', 'Item effects', 'Special effects of unique gear'], ['talk', 'NPC answers', 'What to ask and what they say'],
+  ['ranks', 'Ranks and stats', 'Exp needed, poles and stats'],
+];
+const CLASSES = ['Templar', 'Mercenary', 'Harakim', "Seyan'du", 'Arch-Templar', 'Skald', 'Warrior', 'Sorcerer', 'Summoner',
+  'Arch-Harakim', 'Braver', 'Lycanthrope'];
+let model, sprites;
+const kept = { quests: { text: '', cls: '', from: '', kind: '' }, enchant: { slot: '', text: '' }, gems: ['Ruby', 'Topaz'] };
+
+const sprite = id => {
+  const index = sprites.get(id);
+  return index === undefined ? '' : `<span class="sprite" style="background-position:${-(index % 16) * 32}px ${-Math.floor(index / 16) * 32}px"></span>`;
+};
+const areaLink = area => `<a href="#area-${area.slug}">${esc(area.name)}</a>`;
+const wikiLink = name => {
+  const page = model.wiki(name);
+  return page ? `<p><a href="${esc(page.url)}">${esc(page.title)} on the wiki</a> <span class="soft">edited ${esc(page.lastEdited)}</span></p>` : '';
+};
+const options = (list, chosen) => list.map(([value, label]) =>
+  `<option value="${esc(value)}"${String(value) === String(chosen) ? ' selected' : ''}>${esc(label)}</option>`).join('');
+const card = (id, icon, title, body, extra = '') =>
+  `<article class="card" id="${id}">${icon}<div><h3>${title}</h3>${body}${extra}</div></article>`;
+
+function home() {
+  main.innerHTML = `<div class="hero"><div><h1>The Last Gate companion</h1>
+    <p>Look up quests, places, skills and enchantments. Search above, or press <b>/</b> from any page.</p>
+    <p class="soft">Items, monsters and the build planner are still to come.</p></div>
+    <div id="atlas"></div></div>
+    <div class="doors">${SECTIONS.map(([id, name, about]) => `<a href="#${id}"><b>${name}</b>${about}</a>`).join('')}</div>`;
+  drawAtlas($('atlas'), model, { still: true, onPick: pick => { location.hash = `area-${pick}`; } });
+}
+
+function questRows() {
+  const { text, cls, from, kind } = kept.quests, low = text.toLowerCase();
+  return model.quests.filter(quest =>
+    (!cls || !quest.classes || quest.classes.includes(cls)) && (!kind || (kind === 'repeat' ? quest.repeatable : quest.kind === kind)) &&
+    (from === '' || quest.rank === Number(from)) &&
+    (!low || [questTitle(quest), quest.location, quest.reward?.name, quest.request].join(' ').toLowerCase().includes(low)));
+}
+
+function questDetail(quest) {
+  const reward = quest.reward ? `${esc(quest.reward.name)}${quest.reward.type === 'item' ? '' : ` <span class="soft">(${esc(quest.reward.type)})</span>`}` : 'Exp only';
+  return `<div class="panel"><h2>${esc(questTitle(quest))}</h2>
+    ${quest.request ? `<blockquote>“${speech(quest.request)}”</blockquote>` : '<p class="soft">The game code has no request text for this one.</p>'}
+    <dl><dt>Place</dt><dd>${quest.area ? areaLink(quest.area) : esc(quest.location)}</dd>
+    <dt>Listed at</dt><dd>${esc(quest.rankName)}</dd>
+    ${quest.rankSpan ? `<dt>Shown for</dt><dd>${esc(model.ranks[quest.rankSpan[0]].name)} to ${esc(model.ranks[quest.rankSpan[1]].name)}</dd>` : ''}
+    <dt>Reward</dt><dd>${reward}</dd>${quest.exp ? `<dt>Exp</dt><dd>${number(quest.exp)}${quest.repeatable ? ' each time' : ''}</dd>` : ''}
+    ${quest.classes ? `<dt>Classes</dt><dd>${quest.classes.map(esc).join(', ')}</dd>` : ''}
+    ${'rebirth' in quest ? `<dt>Rebirth</dt><dd>${quest.rebirth ? 'After rebirth' : 'Before rebirth'}</dd>` : ''}
+    ${quest.mentions.length ? `<dt>Mentions</dt><dd>${quest.mentions.map(areaLink).join(', ')}</dd>` : ''}</dl>
+    ${quest.kind === 'labyrinth' ? wikiLink(quest.giver.replace(/[IVX]+$/, roman => ({ I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12, XIII: 13, XIV: 14, XV: 15, XVI: 16, XVII: 17, XVIII: 18, XIX: 19, XX: 20 })[roman])) : ''}</div>`;
+}
+
+function quests(chosen) {
+  const filter = kept.quests;
+  main.innerHTML = `<h1>Quests</h1><div class="filters">
+    <label class="wide">Find<input id="q-text" type="search" value="${esc(filter.text)}" placeholder="Giver, place or reward"></label>
+    <label>Class<select id="q-cls">${options([['', 'Any class'], ...CLASSES.map(name => [name, name])], filter.cls)}</select></label>
+    <label>Rank<select id="q-from">${options([['', 'Any rank'], ...model.ranks.map(rank => [rank.rank, rank.name])], filter.from)}</select></label>
+    <label>Kind<select id="q-kind">${options([['', 'Everything'], ['quest', 'Quests'], ['labyrinth', 'Labyrinth'], ['trial', "Archon's Trial"], ['repeat', 'Repeatable']], filter.kind)}</select></label></div>
+    <div class="split"><div id="q-list"></div><aside class="side" id="q-side"></aside></div>`;
+  const draw = () => {
+    const found = questRows(), groups = Map.groupBy ? Map.groupBy(found, quest => quest.rankName) : found.reduce((map, quest) => map.set(quest.rankName, [...(map.get(quest.rankName) || []), quest]), new Map());
+    $('q-list').innerHTML = `<p class="count">${found.length} of ${model.quests.length} entries</p>` + [...groups].map(([rank, list]) =>
+      `<h2>${esc(rank)}</h2><ul class="rows">${list.map(quest => `<li><a href="#quest-${quest.id}"${quest.id === chosen ? ' aria-current="true"' : ''}>
+        <span><b>${esc(quest.goal || quest.giver)}</b><small>${esc(quest.goal ? quest.giver : quest.location)}</small></span>
+        <span class="mid">${quest.reward ? esc(quest.reward.name) : 'Exp only'}${quest.repeatable ? '<small>Repeatable</small>' : quest.rebirth ? '<small>After rebirth</small>' : ''}</span>
+        <span class="end">${quest.exp ? number(quest.exp) + ' exp' : ''}</span></a></li>`).join('')}</ul>`).join('');
+  };
+  for (const key of ['text', 'cls', 'from', 'kind']) $(`q-${key}`).addEventListener('input', event => { filter[key] = event.target.value; draw(); });
+  draw();
+  $('q-side').innerHTML = chosen ? questDetail(model.quest(chosen)) : '<div class="panel"><h2>Pick a quest</h2><p>You’ll see what the giver says, the places they mention and which classes can take it.</p></div>';
+}
+
+function areaDetail(area) {
+  const list = items => `<ul class="plain">${items.map(quest => `<li><a href="#quest-${quest.id}">${esc(questTitle(quest))}</a> <span class="soft">${esc(quest.rankName)}</span></li>`).join('')}</ul>`;
+  const [x1, y1, x2, y2] = area.boxes[0];
+  const houses = model.quests.filter(quest => quest.map && quest.area !== area && area.name.startsWith(quest.giver));
+  return `<div class="panel"><h2>${esc(area.name)}</h2>
+    <p class="soft">Around ${Math.round((x1 + x2) / 2)}, ${Math.round((y1 + y2) / 2)} in game coordinates</p>
+    ${area.quests.length ? `<h3>Quests here</h3>${list(area.quests)}` : ''}
+    ${houses.length ? `<h3>Lives here</h3>${list(houses)}` : ''}
+    ${area.mentions.length ? `<h3>Quests that mention it</h3>${list(area.mentions)}` : ''}
+    ${area.poles ? `<h3>Exploration poles</h3><p>${area.poles.exp.length} for about ${[...new Set(area.poles.exp)].map(number).join(', ')} exp${area.poles.rebirthPoles ? `, and ${area.poles.rebirthPoles} more after rebirth` : ''}</p>` : ''}
+    ${area.waypoints.length ? `<h3>Waypoints</h3><ul class="plain">${area.waypoints.map(point => `<li>${esc(point.name)}</li>`).join('')}</ul>` : ''}
+    ${wikiLink(area.name)}</div>`;
+}
+
+function map(chosen) {
+  const area = chosen && model.area(chosen);
+  main.innerHTML = `<h1>Map</h1><div class="filters"><label class="wide">Go to<input id="m-find" list="m-names" placeholder="Type an area name" value="${esc(area?.name)}"><datalist id="m-names">${model.areas.map(entry => `<option value="${esc(entry.name)}">`).join('')}</datalist></label></div>
+    <div class="split"><div><div id="atlas"></div>
+    <p class="key"><span><i style="background:#b9923c"></i>Town</span><span><i style="background:#f0d98a"></i>House or shop</span><span><i style="background:#3e7a55"></i>Wilds</span><span><i style="background:#8e2a2f"></i>Dungeon</span><span><i style="background:#6e4b9a"></i>Labyrinth</span><span><i style="background:#7fd0c4;border-radius:50%"></i>Waypoint</span></p>
+    <p class="soft">Drawn from the area boundaries in the game code. Dungeons sit beside the towns here because that is where the game stores them. Drag to move, scroll or pinch to zoom.</p></div>
+    <aside class="side">${area ? areaDetail(area) : `<div class="panel"><h2>Waypoints</h2><ul class="plain">${model.waypoints.map(point => `<li>${point.area ? `<a href="#area-${point.area.slug}">${esc(point.name)}</a>` : esc(point.name)}</li>`).join('')}</ul></div>`}</aside></div>`;
+  drawAtlas($('atlas'), model, { focus: area || null, onPick: pick => { location.hash = `area-${pick}`; } });
+  $('m-find').addEventListener('change', event => {
+    const found = model.area(event.target.value) || model.areas.find(entry => entry.name.toLowerCase().includes(event.target.value.toLowerCase()));
+    if (event.target.value && found) location.hash = `area-${found.slug}`;
+  });
+}
+
+function skills() {
+  main.innerHTML = `<h1>Skills</h1><div class="cards">${model.skills.map(skill => card(`skill-${skill.slug}`, '', esc(skill.name),
+    `<p>${esc(skill.description)}</p>`,
+    (skill.attributes.length ? `<p class="teal">${skill.attributes.map(esc).join(', ')}</p>` : '') +
+    (skill.variant ? `<p><b>${esc(skill.variant.name)}:</b> ${esc(skill.variant.description)}</p>` : '') +
+    (skill.teachers.length ? `<p class="soft">Taught by ${skill.teachers.map(quest => `<a href="#quest-${quest.id}">${esc(quest.giver)}</a>`).join(', ')}</p>` : ''))).join('')}</div>`;
+}
+
+function trees(chosen) {
+  const tree = model.trees.find(entry => entry.slug === chosen) || model.trees[0];
+  main.innerHTML = `<h1>Class trees</h1><div class="filters">${model.trees.map(entry =>
+    `<a class="tag" style="font-size:18px;padding:8px 12px;text-decoration:none;${entry === tree ? '' : 'background:var(--blood2);color:var(--ink)'}" href="#tree-${entry.slug}"${entry === tree ? ' aria-current="true"' : ''}>${esc(entry.name)}</a>`).join('')}</div>
+    <h2>${esc(tree.name)}</h2><div class="cards">${tree.nodes.map(entry => `<div class="node">${sprite(entry.icon)}<div><h3>${esc(entry.name)}</h3><p>${esc(entry.effect)}</p></div></div>`).join('')}</div>`;
+}
+
+function enchants() {
+  const gems = [...new Set(model.enchants.flatMap(entry => entry.gems || []))];
+  const slots = [...new Set(model.enchants.filter(entry => entry.gems).map(entry => entry.slot))];
+  const order = [...gems];
+  const show = entry => card(`enchant-${entry.id}`, entry.gems ? sprite(talismanSprite(entry.id)) : '', esc(entry.effect),
+    `<p>${entry.gems ? entry.gems.map(esc).join(' + ') : esc(entry.source || 'Not made from gems')}</p>`,
+    `<span class="tag">${esc(entry.slot || 'Any')}</span>${entry.twoHandedEffect ? `<p class="soft">On a two-hander: ${esc(entry.twoHandedEffect)}</p>` : ''}`);
+  main.innerHTML = `<h1>Enchantments</h1><p>Use two huge gems on a blank talisman. The order doesn’t matter.</p>
+    <div class="panel mix"><label>First gem<select id="g-0">${options(order.map(gem => [gem, gem]), kept.gems[0])}</select></label>
+    <label>Second gem<select id="g-1">${options(order.map(gem => [gem, gem]), kept.gems[1])}</select></label><output id="g-out"></output></div>
+    <div class="filters"><label class="wide">Find an effect<input id="e-text" type="search" value="${esc(kept.enchant.text)}" placeholder="Such as mana or crit"></label>
+    <label>Goes on<select id="e-slot">${options([['', 'Anything'], ...slots.map(slot => [slot, slot])], kept.enchant.slot)}</select></label></div><div id="e-list"></div>`;
+  const mix = () => {
+    const made = mixGems(model.enchants, ...kept.gems);
+    $('g-out').innerHTML = `<b>${esc(made.effect)}</b><br><span class="soft">${esc(made.slot)}</span>`;
+  };
+  const draw = () => {
+    const low = kept.enchant.text.toLowerCase();
+    const found = model.enchants.filter(entry => (!kept.enchant.slot || entry.slot === kept.enchant.slot) && (!low || `${entry.effect} ${(entry.gems || []).join(' ')}`.toLowerCase().includes(low)));
+    const made = found.filter(entry => entry.gems), other = found.filter(entry => !entry.gems);
+    $('e-list').innerHTML = `<p class="count">${found.length} enchantments</p><section><div class="cards">${made.map(show).join('')}</div></section>` +
+      (other.length ? `<section><h2>Not made from gems</h2><div class="cards">${other.map(show).join('')}</div></section>` : '');
+  };
+  [0, 1].forEach(index => $(`g-${index}`).addEventListener('input', event => { kept.gems[index] = event.target.value; mix(); }));
+  $('e-text').addEventListener('input', event => { kept.enchant.text = event.target.value; draw(); });
+  $('e-slot').addEventListener('input', event => { kept.enchant.slot = event.target.value; draw(); });
+  mix(); draw();
+}
+
+const corruptors = () => {
+  const names = [...model.trees.slice(0, 9).map(tree => `${tree.name} tree`), 'No tree'];
+  main.innerHTML = `<h1>Corruptors</h1><p>Most mirror a class tree node at a weaker strength.</p>` +
+    names.map((name, group) => {
+      const list = group < 9 ? model.corruptors.slice(group * 12, group * 12 + 12) : model.corruptors.slice(108);
+      return `<section><h2>${esc(name)}</h2><div class="cards">${list.map(row => card(`corruptor-${slug(row.name)}`, sprite(row.icon), esc(row.name), `<p>${esc(row.effect)}</p>`)).join('')}</div></section>`;
+    }).join('');
+};
+
+const tarot = () => {
+  main.innerHTML = `<h1>Tarot cards</h1><div class="cards">${model.tarot.map((entry, index) => `<article class="card" id="tarot-${slug(entry.name)}"><div><h3>${esc(entry.name)}</h3>
+    <div class="flip">${sprite(2800 + index)}<p>${esc(entry.upright.effect)}</p>${sprite(3800 + index)}<p><b>Reversed.</b> ${esc(entry.reversed.effect)}</p></div></div></article>`).join('')}</div>`;
+};
+
+const contracts = () => {
+  const list = rows => `<ul class="plain">${rows.map(row => `<li>${esc(row)}</li>`).join('')}</ul>`;
+  const data = model.contracts;
+  main.innerHTML = `<h1>Contracts</h1><p>X stands for a number that depends on the contract.</p><div class="cards">
+    <section class="panel"><h2>Objectives</h2>${list(data.objectives)}</section><section class="panel"><h2>Helpful modifiers</h2>${list(data.positive)}</section>
+    <section class="panel"><h2>Harmful modifiers</h2>${list(data.negative)}</section></div>
+    <h2 style="margin-top:28px">Unique modifiers</h2><div class="cards">${data.unique.map(row => card(`contract-${slug(row.name)}`, '', `Contract ${esc(row.name)}`, `<p>${esc(row.drawback)}</p><p>${esc(row.bonus)}</p>`)).join('')}</div>${wikiLink('Contracts')}`;
+};
+
+const items = () => {
+  const named = model.item_effects.filter(item => item.serverNote), rest = model.item_effects.filter(item => !item.serverNote);
+  const show = item => card(`item-${item.itemId}`, '', esc(item.serverNote || `Item ${item.itemId}`), `<p>${esc(item.effect)}</p>`, item.limitOne ? '<span class="tag">One at a time</span>' : '');
+  main.innerHTML = `<h1>Item effects</h1><p class="notice">The game code holds these effects but not most item names or stats. Names fill in once current item data is available.</p>
+    <section><h2>Known by name or note</h2><div class="cards">${named.map(show).join('')}</div></section>
+    <section><h2>Known by number only</h2><div class="cards">${rest.map(show).join('')}</div></section>`;
+};
+
+const talk = chosen => {
+  main.innerHTML = `<h1>NPC answers</h1><p>Say the words in gold near someone who knows the subject. Some answers are spoilers.</p>` +
+    model.topics.map(topic => `<details id="talk-${topic.slug}"${topic.slug === chosen ? ' open' : ''}><summary><b>${esc(topic.name)}</b> <span class="soft">${topic.answers.length}</span></summary>
+      ${topic.answers.map(answer => `<p><b style="color:var(--bright)">${answer.keywords.map(esc).join(' / ')}</b><br>${speech(answer.answer)}</p>`).join('')}</details>`).join('');
+};
+
+const ranks = () => {
+  main.innerHTML = `<h1>Ranks and stats</h1><div class="split"><section><h2>Exp for each rank</h2><table><thead><tr><th>Rank</th><th class="num">Total exp</th><th class="num">From the last</th></tr></thead><tbody>
+    ${model.ranks.map((rank, index) => `<tr><td>${esc(rank.name)}</td><td class="num">${number(rank.expRequired)}</td><td class="num">${index ? number(rank.expRequired - model.ranks[index - 1].expRequired) : ''}</td></tr>`).join('')}</tbody></table></section>
+    <section><h2>Season challenges</h2><ul class="plain">${model.challenges.map(row => `<li>${esc(row)}</li>`).join('')}</ul>
+    <h2>Shrines of Kwai</h2><ul class="plain">${model.exploration.shrinesOfKwai.map(row => `<li>${esc(row)}</li>`).join('')}</ul></section></div>
+    <section><h2>Exploration poles</h2><table><thead><tr><th>Area</th><th class="num">Poles</th><th class="num">Exp each, about</th></tr></thead><tbody>
+    ${model.exploration.poles.map(pole => { const area = model.area(pole.area); return `<tr><td>${area ? areaLink(area) : esc(pole.area)}</td><td class="num">${pole.exp.length}${pole.rebirthPoles ? ` + ${pole.rebirthPoles} after rebirth` : ''}</td><td class="num">${[...new Set(pole.exp)].map(number).join(', ')}</td></tr>`; }).join('')}</tbody></table></section>
+    <section><h2>Stats</h2><dl>${model.stats.map(stat => `<dt>${esc(stat.name)}</dt><dd>${esc(stat.description)}</dd>`).join('')}</dl></section>`;
+};
+
+const VIEWS = { home, quests, map, skills, trees, enchants, corruptors, tarot, contracts, items, talk, ranks };
+const DETAILS = {
+  quest: ['quests', id => quests(model.quest(Number(id)) ? Number(id) : null)], area: ['map', map], tree: ['trees', trees],
+  skill: ['skills', skills], enchant: ['enchants', () => { kept.enchant = { slot: '', text: '' }; enchants(); }],
+  corruptor: ['corruptors', corruptors], tarot: ['tarot', tarot], item: ['items', items], talk: ['talk', talk], contract: ['contracts', contracts],
+};
+let previous = '';
+
+function route() {
+  const hash = location.hash.slice(1) || 'home', [head, ...tail] = hash.split('-');
+  const detail = tail.length && DETAILS[head], section = detail ? detail[0] : VIEWS[hash] ? hash : 'home';
+  const scrolled = scrollY;
+  if (detail) detail[1](tail.join('-')); else VIEWS[section]();
+  $('nav').innerHTML = SECTIONS.map(([id, name]) => `<a href="#${id}"${id === section ? ' aria-current="page"' : ''}>${name}</a>`).join('');
+  $('nav').querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  const target = detail && $(hash);
+  if (target) { target.classList.add('hit'); target.scrollIntoView({ block: target.tagName === 'DETAILS' ? 'start' : 'center', behavior: 'instant' }); }
+  else if (section === previous && ['quests', 'trees'].includes(section) && innerWidth > 900) scrollTo({ top: scrolled, behavior: 'instant' });
+  else scrollTo({ top: 0, behavior: 'instant' });
+  document.title = section === 'home' ? 'The Last Gate companion' : `${SECTIONS.find(([id]) => id === section)[1]} · The Last Gate companion`;
+  previous = section;
+}
+
+function setUpSearch() {
+  const field = $('search'), panel = $('results');
+  let active = 0;
+  const close = () => { panel.hidden = true; };
+  const mark = () => panel.querySelectorAll('a').forEach((link, index) => {
+    link.classList.toggle('on', index === active);
+    if (index === active) link.scrollIntoView({ block: 'nearest' });
+  });
+  field.addEventListener('input', () => {
+    const found = search(model.index, field.value);
+    active = 0;
+    panel.hidden = !field.value.trim();
+    panel.innerHTML = found.map(row => `<a href="${row.href}"><small>${esc(row.type)}</small><br><b>${esc(row.title)}</b>${row.text ? `<br>${esc(row.text.slice(0, 110))}${row.text.length > 110 ? '…' : ''}` : ''}</a>`).join('') || '<p>Nothing matches. Try fewer words.</p>';
+    mark();
+  });
+  field.addEventListener('keydown', event => {
+    const count = panel.querySelectorAll('a').length;
+    if (event.key === 'Escape') close();
+    if (!count || !['ArrowDown', 'ArrowUp'].includes(event.key)) return;
+    event.preventDefault();
+    active = (active + (event.key === 'ArrowDown' ? 1 : count - 1)) % count;
+    mark();
+  });
+  $('search-form').addEventListener('submit', event => {
+    event.preventDefault();
+    const link = panel.querySelectorAll('a')[active];
+    if (link && !panel.hidden) { location.hash = link.getAttribute('href').slice(1); close(); field.blur(); }
+  });
+  panel.addEventListener('click', close);
+  document.addEventListener('pointerdown', event => { if (!$('search-form').contains(event.target)) close(); });
+  document.addEventListener('keydown', event => {
+    if (event.key === '/' && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { event.preventDefault(); field.focus(); field.select(); }
+  });
+}
+
+try {
+  const tables = Object.fromEntries(await Promise.all(TABLES.map(async name => {
+    const response = await fetch(`data/${name}.json`);
+    if (!response.ok) throw new Error(`${name}: ${response.status}`);
+    return [name, (await response.json()).data];
+  })));
+  model = buildModel(tables);
+  sprites = new Map(model.sprites.map((id, index) => [id, index]));
+  setUpSearch();
+  addEventListener('hashchange', route);
+  route();
+} catch (error) {
+  console.error(error);
+  main.innerHTML = '<h1>The data didn’t load</h1><p>Check your connection and reload. If you opened the file directly, run it from a web server instead: see the README.</p>';
+}
+try {
+  await navigator.serviceWorker?.register('sw.js');
+} catch {
+  // Private windows and embedded pages refuse offline storage; the app works online without it.
+}
