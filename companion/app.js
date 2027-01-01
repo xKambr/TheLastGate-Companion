@@ -7,6 +7,7 @@ const main = $('main');
 const esc = value => String(value ?? '').replace(/[&<>"']/g, mark => `&#${mark.charCodeAt(0)};`);
 const number = value => value.toLocaleString('en');
 const speech = text => esc(text).replaceAll('{name}', 'adventurer').replaceAll('{number}', 'some');
+const GROUPS = { World: ['quests', 'map', 'puzzles', 'talk'], Builds: ['skills', 'trees', 'enchants', 'corruptors', 'tarot', 'contracts'], Reference: ['items', 'ranks'] };
 const SECTIONS = [
   ['quests', 'Quests', 'Who wants what, and the reward'], ['map', 'Map', 'Named areas and waypoints'],
   ['skills', 'Skills', 'What each does and who teaches it'], ['trees', 'Class trees', 'Every node of every tree'],
@@ -40,7 +41,7 @@ const tipBox = tip => tip ? `<div class="tip"><h3>Player notes on ${esc(tip.give
   ${(tip.rewards || []).map(row => `<p>Reward: <b>${esc(row.reward)}</b>${row.place ? ` <span class="soft">(${esc(row.place)})</span>` : ''}</p>`).join('')}${LAZY}</div>` : '';
 
 function home() {
-  main.innerHTML = `<div class="hero"><div><h1>The Last Gate companion</h1>
+  main.innerHTML = `<div class="hero"><div><h1>The&nbsp;Last&nbsp;Gate companion</h1>
     <p>Look up quests, places, skills and enchantments. Search above, or press <b>/</b> from any page.</p>
     <p class="soft">Full item stats, monsters and the build planner are still to come.</p></div>
     <div id="atlas"></div></div>
@@ -213,7 +214,7 @@ function map(chosen) {
   const area = chosen && model.area(chosen);
   main.innerHTML = `<h1>Map</h1><div class="filters"><label class="wide">Go to<input id="m-find" list="m-names" placeholder="Type an area name" value="${esc(area?.name)}"><datalist id="m-names">${model.areas.map(entry => `<option value="${esc(entry.name)}">`).join('')}</datalist></label></div>
     <div class="split"><div><div id="atlas"></div>
-    <p class="key"><span><i style="background:#b9923c"></i>Town</span><span><i style="background:#f0d98a"></i>House or shop</span><span><i style="background:#3e7a55"></i>Wilds</span><span><i style="background:#8e2a2f"></i>Dungeon</span><span><i style="background:#6e4b9a"></i>Labyrinth</span><span><i style="background:#7fd0c4;border-radius:50%"></i>Waypoint</span></p>
+    <p class="key"><span><i class="town"></i>Town</span><span><i class="house"></i>House or shop</span><span><i class="wild"></i>Wilds</span><span><i class="deep"></i>Dungeon</span><span><i class="lab"></i>Labyrinth</span><span><i class="way"></i>Waypoint</span></p>
     <fieldset class="layers" aria-label="Player notes to show">${Object.entries(MARKS).map(([kind, [name, colour]]) =>
       `<label><input type="checkbox" id="layer-${kind}" value="${kind}"${kept.hidden.has(kind) ? '' : ' checked'}><i style="background:${colour}"></i>${esc(name)}</label>`).join('')}</fieldset>
     <p class="source">These marks come from LazyMap, map notes a community member shared on the Discord, and show once you zoom in.</p>
@@ -240,8 +241,8 @@ function skills() {
 
 function trees(chosen) {
   const tree = model.trees.find(entry => entry.slug === chosen) || model.trees[0];
-  main.innerHTML = `<h1>Class trees</h1><div class="filters">${model.trees.map(entry =>
-    `<a class="tag" style="font-size:18px;padding:8px 12px;text-decoration:none;${entry === tree ? '' : 'background:var(--blood2);color:var(--ink)'}" href="#tree-${entry.slug}"${entry === tree ? ' aria-current="true"' : ''}>${esc(entry.name)}</a>`).join('')}</div>
+  main.innerHTML = `<h1>Class trees</h1><div class="tabs">${model.trees.map(entry =>
+    `<a href="#tree-${entry.slug}"${entry === tree ? ' aria-current="true"' : ''}>${esc(entry.name)}</a>`).join('')}</div>
     <h2>${esc(tree.name)}</h2><div class="cards">${tree.nodes.map(entry => `<div class="node">${sprite(entry.icon)}<div><h3>${esc(entry.name)}</h3><p>${esc(entry.effect)}</p></div></div>`).join('')}</div>`;
 }
 
@@ -294,7 +295,7 @@ const contracts = () => {
   main.innerHTML = `<h1>Contracts</h1><p>X stands for a number that depends on the contract.</p><div class="cards">
     <section class="panel"><h2>Objectives</h2>${list(data.objectives)}</section><section class="panel"><h2>Helpful modifiers</h2>${list(data.positive)}</section>
     <section class="panel"><h2>Harmful modifiers</h2>${list(data.negative)}</section></div>
-    <h2 style="margin-top:28px">Unique modifiers</h2><div class="cards">${data.unique.map(row => card(`contract-${slug(row.name)}`, '', `Contract ${esc(row.name)}`, `<p>${esc(row.drawback)}</p><p>${esc(row.bonus)}</p>`)).join('')}</div>${wikiLink('Contracts')}`;
+    <h2 class="next">Unique modifiers</h2><div class="cards">${data.unique.map(row => card(`contract-${slug(row.name)}`, '', `Contract ${esc(row.name)}`, `<p>${esc(row.drawback)}</p><p>${esc(row.bonus)}</p>`)).join('')}</div>${wikiLink('Contracts')}`;
 };
 
 const amount = (stat, value) => stat.kind === 'Percent' ? `${value > 0 ? '+' : ''}${value / 10}%` : `${value > 0 && stat.kind !== 'Single' ? '+' : ''}${value}`;
@@ -307,10 +308,10 @@ const gear = item => card(`gear-${item.slug}`, item.sprite ? sprite(item.sprite)
   ${item.blessings.length ? `<p class="soft">Seen blessed by ${item.blessings.map(esc).join(', ')}.</p>` : ''}`);
 
 const puzzles = () => {
-  main.innerHTML = `<h1>Puzzles</h1><p>Gold squares are the solution, drawn as a player’s sheet has them.</p><div class="cards">${model.puzzles.map(puzzle => {
+  main.innerHTML = `<h1>Puzzles</h1><p>Highlighted squares are the solution, drawn as a player’s sheet has them.</p><div class="cards">${model.puzzles.map(puzzle => {
     const columns = Array.from({ length: puzzle.columns }, (_, index) => index + 1);
     return `<section class="panel"><h2>${esc(puzzle.name)}</h2><p class="end-mark">${esc(puzzle.top)}</p><table class="grid">${puzzle.rows.map(row =>
-      `<tr>${columns.map(column => row.includes(column) ? `<td class="hot">${puzzle.numbers ? column : '<span aria-label="Gold">●</span>'}</td>` : '<td></td>').join('')}</tr>`).join('')}</table><p class="end-mark">${esc(puzzle.bottom)}</p></section>`;
+      `<tr>${columns.map(column => row.includes(column) ? `<td class="hot">${puzzle.numbers ? column : '<span aria-label="Solution">●</span>'}</td>` : '<td></td>').join('')}</tr>`).join('')}</table><p class="end-mark">${esc(puzzle.bottom)}</p></section>`;
   }).join('')}</div><p class="source">Copied from a player’s candle and spike sheet, made in 2024. Not checked against the server.</p>`;
 };
 
@@ -325,9 +326,9 @@ const items = () => {
 };
 
 const talk = chosen => {
-  main.innerHTML = `<h1>NPC answers</h1><p>Say the words in gold near someone who knows the subject. Some answers are spoilers.</p>` +
+  main.innerHTML = `<h1>NPC answers</h1><p>Say the highlighted words near someone who knows the subject. Some answers are spoilers.</p>` +
     model.topics.map(topic => `<details id="talk-${topic.slug}"${topic.slug === chosen ? ' open' : ''}><summary><b>${esc(topic.name)}</b> <span class="soft">${topic.answers.length}</span></summary>
-      ${topic.answers.map(answer => `<p><b style="color:var(--bright)">${answer.keywords.map(esc).join(' / ')}</b><br>${speech(answer.answer)}</p>`).join('')}</details>`).join('');
+      ${topic.answers.map(answer => `<p><b class="say">${answer.keywords.map(esc).join(' / ')}</b><br>${speech(answer.answer)}</p>`).join('')}</details>`).join('');
 };
 
 const ranks = () => {
@@ -353,8 +354,10 @@ function route() {
   const detail = tail.length && DETAILS[head], section = detail ? detail[0] : VIEWS[hash] ? hash : 'home';
   const scrolled = scrollY;
   if (detail) detail[1](tail.join('-')); else VIEWS[section]();
-  $('nav').innerHTML = SECTIONS.map(([id, name]) => `<a href="#${id}"${id === section ? ' aria-current="page"' : ''}>${name}</a>`).join('');
-  $('nav').querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  $('nav').innerHTML = Object.entries(GROUPS).map(([group, ids]) => `<b>${group}</b>` + ids.map(id =>
+    `<a href="#${id}"${id === section ? ' aria-current="page"' : ''}>${SECTIONS.find(entry => entry[0] === id)[1]}</a>`).join('')).join('');
+  const here = $('nav').querySelector('[aria-current]');
+  if (here) $('nav').scrollLeft = here.offsetLeft - 16;
   const target = detail && $(hash);
   if (target) { target.classList.add('hit'); target.scrollIntoView({ block: target.tagName === 'DETAILS' ? 'start' : 'center', behavior: 'instant' }); }
   else if (section === previous && ['quests', 'trees'].includes(section) && innerWidth > 900) scrollTo({ top: scrolled, behavior: 'instant' });
